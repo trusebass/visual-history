@@ -7,8 +7,10 @@
 <meta property="og:title" content="Human History in 100 Depictions">
 <meta property="og:description" content="Paintings and photographs of the moments that shaped us, from the death of Socrates to Artemis II.">
 <meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root { --gap: 3px; --ink: #111; --mute: #777; --vh: 100vh; }
+:root { --mono: "Bale Mono", "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace; --gap: 3px; --ink: #111; --mute: #777; --vh: 100vh; }
 @supports (height: 100dvh) { :root { --vh: 100dvh; } }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; background: #fff; color: var(--ink);
@@ -18,13 +20,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* ---------- header & footer (gallery view) ---------- */
 #head { padding: clamp(40px, 9vh, 96px) clamp(18px, 4vw, 56px) clamp(26px, 5vh, 48px); max-width: 1100px; }
-#head h1 { margin: 0; font-size: clamp(30px, 5.2vw, 68px); line-height: 1.02; font-weight: 650; letter-spacing: -.035em; }
-#head p { margin: 16px 0 0; max-width: 640px; font-size: clamp(14px, 1.4vw, 17px); line-height: 1.5; color: #555; }
+#head { font-family: var(--mono); }
+#head h1 { margin: 0; font-size: clamp(26px, 4.2vw, 54px); line-height: 1.1; font-weight: 400; letter-spacing: -.02em; }
+#head p { margin: 18px 0 0; max-width: 680px; font-size: clamp(13px, 1.2vw, 15px); font-weight: 300; line-height: 1.6; color: #555; white-space: pre-line; }
 #head .stats { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 18px; font-size: 12px; color: var(--mute);
   text-transform: uppercase; letter-spacing: .08em; font-variant-numeric: tabular-nums; }
-#head .stats b { color: var(--ink); font-weight: 600; }
+#head .stats b { color: var(--ink); font-weight: 500; }
 @media (hover: none) { #head .stats .kb { display: none; } }
-#foot { text-align: center; font-size: 11px; color: #999; padding: 28px 16px calc(96px + env(safe-area-inset-bottom)); }
+#foot { font-family: var(--mono); text-align: center; font-size: 11px; color: #999; padding: 28px 16px calc(96px + env(safe-area-inset-bottom)); }
 #foot a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 #foot a:hover { color: var(--ink); }
 #foot .h { color: #e0245e; }
@@ -199,7 +202,7 @@ const byN = new Map(DATA.map(d => [d.n, d]));
   const art = DATA.filter(d => d.ty === "art").length, photo = DATA.length - art;
   const first = DATA[0], last = DATA[DATA.length - 1];
   $("#lede").textContent = `Images from moments in history that I find beautiful.\n`// + `From the death of Socrates in ${first.yl} to a crew looking back at Earth from behind the Moon in ${last.yl}: `
-    + `\n${art} paintings and ${photo} photographs of moments that have lead up to us: Wars and revolutions, voyages and discoveries, `
+    + `\n${art} paintings and ${photo} photographs of moments that have led up to us: Wars and revolutions, voyages and discoveries, `
   + `disasters, and our first looks at atoms, black holes and the early universe.`;
 
 const span = last.y - first.y - (first.y < 0 && last.y > 0 ? 1 : 0);   // there is no year 0
