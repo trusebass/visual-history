@@ -159,7 +159,7 @@ kbd { font: 12px ui-monospace, Menlo, monospace; background: #2a2a2a; border: 1p
   <div class="stats" id="stats"></div>
 </header>
 <div id="gallery"></div>
-<footer id="foot">Built with <span class="h" aria-label="love">&#9829;</span> using Opus 5.5 by <a href="https://thesunwilldie.com" target="_blank" rel="noopener">Seba</a></footer>
+<footer id="foot">Built with <span class="h" aria-label="love">&#9829;</span> by <a href="https://thesunwilldie.com" target="_blank" rel="noopener">Seba</a> using Opus 5.5</footer>
 <div id="timeline"><div id="track"><div id="axis"></div></div></div>
 <div id="bigyear"></div>
 <div class="legend"><span><i class="dot"></i>Artwork</span><span><i class="dot photo"></i>Photograph</span></div>
@@ -402,10 +402,18 @@ let idle; addEventListener("pointermove", e => { if (e.pointerType !== "mouse") 
   idle = setTimeout(() => $("#bar").classList.remove("awake"), 1800); });
 let galW = 0;
 new ResizeObserver(() => { const w = gal.clientWidth; if (w && w !== galW) { galW = w; if (state.view === "gallery") layoutGallery(); } }).observe(gal);
-let rz, lastW = innerWidth;
+let rz, lastW = innerWidth, lastH = innerHeight;
 addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => {
-  if (state.view === "gallery" && innerWidth === lastW) return;   // mobile URL-bar show/hide changes only the height
-  lastW = innerWidth; refresh(false);
+  const sameW = innerWidth === lastW, dH = Math.abs(innerHeight - lastH);
+  if (sameW && (state.view === "gallery" || dH < 2)) return;      // mobile URL-bar show/hide changes only the height
+  lastW = innerWidth; lastH = innerHeight;
+  if (state.view === "timeline") {
+    // the timeline sizes its images from the screen height, so a new height moves every image;
+    // keep the image that was in the centre in the centre
+    const i = centreIndex(), n = i >= 0 ? anchors[i].d.n : null;
+    refresh(false);
+    if (n !== null) centreCard(n, false);
+  } else refresh(false);
 }, 150); });
 
 /* ================= lightbox ================= */
