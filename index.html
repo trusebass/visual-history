@@ -15,6 +15,7 @@
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; background: #fff; color: var(--ink);
   font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+body { overflow-x: hidden; }
 body.tl { overflow: hidden; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
 
@@ -231,6 +232,8 @@ DATA.forEach(d => {
   setImg(img, d); el.appendChild(img);
   const gl = document.createElement("div"); gl.className = "glare"; el.appendChild(gl);
   el.onclick = () => openLB(d);
+  el.addEventListener("pointerdown", () => preload(d.f), { passive: true });
+  el.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") setTimeout(() => { if (el.matches(":hover")) preload(d.f); }, 120); });
   gal.appendChild(el); tiles.set(d.n, { el, d, s: 1, rx: 0, ry: 0, mx: .5, my: .5, x: 0, y: 0, w: 0, h: 0 });
 });
 const ROWF = [1.25, 0.85, 1.05, 1.45, 0.9, 1.15];   // rhythm of row heights
@@ -319,6 +322,7 @@ function layoutTimeline() {
     const cap = document.createElement("div"); cap.className = "cap";
     cap.innerHTML = `<b><i>${esc(d.yl)}</i>${esc(d.t)}</b><span>${esc(d.c)}</span>`;
     c.append(fr, cap); c.onclick = () => openLB(d);
+    c.addEventListener("pointerdown", () => preload(d.f), { passive: true });
     const ancX = x + 14;
     const dot = document.createElement("div"); dot.className = "dot" + (d.ty === "photo" ? " photo" : "");
     Object.assign(dot.style, { left: ancX + "px", top: ax + "px" });
@@ -396,6 +400,8 @@ function refresh(restore) {
 }
 let idle; addEventListener("pointermove", e => { if (e.pointerType !== "mouse") return; $("#bar").classList.add("awake"); clearTimeout(idle);
   idle = setTimeout(() => $("#bar").classList.remove("awake"), 1800); });
+let galW = 0;
+new ResizeObserver(() => { const w = gal.clientWidth; if (w && w !== galW) { galW = w; if (state.view === "gallery") layoutGallery(); } }).observe(gal);
 let rz, lastW = innerWidth;
 addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => {
   if (state.view === "gallery" && innerWidth === lastW) return;   // mobile URL-bar show/hide changes only the height
@@ -404,12 +410,21 @@ addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => {
 
 /* ================= lightbox ================= */
 let lbList = [], lbI = 0;
+const pre = new Map();
+function preload(src) { let im = pre.get(src); if (!im) { im = new Image(); im.decoding = "async"; im.src = src; pre.set(src, im); } return im; }
 const lb = $("#lb");
 function openLB(d) { lbList = visible(); lbI = Math.max(0, lbList.findIndex(x => x.n === d.n)); showLB(); lb.classList.add("open"); document.body.classList.add("lbo"); lb.scrollTop = 0; }
 function closeLB() { lb.classList.remove("open"); document.body.classList.remove("lbo"); }
 function showLB() {
   const d = lbList[lbI], img = $("#lbimg");
-  img.onerror = () => { img.onerror = null; img.src = d.tn; }; img.src = d.f; img.alt = d.t;
+  img.alt = d.t;
+  const hi = preload(d.f);
+  if (hi.complete && hi.naturalWidth) img.src = d.f;           // large version already cached: show it directly
+  else {
+    img.src = d.tn;                                             // preview is cached from the gallery: instant
+    hi.onload = () => { if (lbList[lbI] === d) img.src = d.f; };
+  }
+  [lbI - 1, lbI + 1].forEach(j => { const n = lbList[(j + lbList.length) % lbList.length]; if (n) { preload(n.tn); preload(n.f); } });
   const tags = [d.ty === "art" ? "Artwork" : "Photograph", ...d.th.map(t => THEMES[t])].join(" · ");
   const other = state.view === "gallery" ? "Show on the timeline" : "Show in the gallery";
   $("#lbinfo").innerHTML = `<div class="t">${esc(d.t)} <span>— ${esc(d.yl)}</span></div>
