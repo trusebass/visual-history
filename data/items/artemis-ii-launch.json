@@ -1,0 +1,36 @@
+{
+  "id": "artemis-ii-launch",
+  "title": "Artemis II Launch",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 2026,
+    "end": 2026,
+    "label": "2026",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Kennedy Space Center, Florida, USA",
+    "kind": "event",
+    "lat": 28.6272,
+    "lon": -80.6208
+  },
+  "image": {
+    "commons": "Artemis II Launch (NHQ202604010307, vertical crop).jpg",
+    "credit": "NASA",
+    "date": "1 Apr 2026",
+    "license": "Public domain",
+    "width": 3395,
+    "height": 4526
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Artemis_II",
+    "more": "https://en.wikipedia.org/wiki/Artemis_program"
+  },
+  "description": "In April 2026 NASA launched Artemis II, sending four astronauts, Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen, on a ten-day flight around the Moon. It was the first crewed mission beyond low Earth orbit since Apollo 17 in 1972 and a step towards landing people on the Moon again.",
+  "v1": 99,
+  "wikidata": "Q16947045"
+}

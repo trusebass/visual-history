@@ -1,0 +1,36 @@
+{
+  "id": "view-from-the-window-at-le-gras",
+  "title": "View from the Window at Le Gras",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1827,
+    "end": 1827,
+    "label": "1827",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Saint-Loup-de-Varennes, France",
+    "kind": "made",
+    "lat": 46.7269,
+    "lon": 4.8572
+  },
+  "image": {
+    "commons": "View from the Window at Le Gras, Joseph Nicéphore Niépce.jpg",
+    "credit": "Nicéphore Niépce",
+    "date": "c. 1827",
+    "license": "Public domain",
+    "width": 2597,
+    "height": 1805
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/History_of_photography",
+    "more": "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras"
+  },
+  "description": "Around 1827 Nicéphore Niépce exposed a pewter plate coated with bitumen in a camera at his window in Burgundy for many hours, or even days. The blurry view of rooftops is the oldest surviving photograph taken with a camera, the beginning of photography.",
+  "v1": 37,
+  "wikidata": "Q355472"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "first-reading-of-the-emancipation-proclamation",
+  "title": "First Reading of the Emancipation Proclamation",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1862,
+    "end": 1862,
+    "label": "1862",
+    "precision": "year"
+  },
+  "place": {
+    "name": "White House, Washington, D.C., USA",
+    "kind": "event",
+    "lat": 38.8977,
+    "lon": -77.0365
+  },
+  "image": {
+    "commons": "Emancipation proclamation.jpg",
+    "credit": "Francis Bicknell Carpenter",
+    "date": "1864",
+    "license": "Public domain",
+    "width": 1500,
+    "height": 915
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Emancipation_Proclamation",
+    "more": "https://en.wikipedia.org/wiki/First_Reading_of_the_Emancipation_Proclamation_of_President_Lincoln"
+  },
+  "description": "On 22 July 1862 President Abraham Lincoln read a draft of the Emancipation Proclamation to his cabinet. Issued on 1 January 1863, it declared enslaved people in the rebelling Confederate states free and made the Civil War a war against slavery. Carpenter spent six months in the White House painting the scene.",
+  "v1": 43,
+  "wikidata": "Q391358"
+}

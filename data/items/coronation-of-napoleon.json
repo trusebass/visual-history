@@ -1,0 +1,36 @@
+{
+  "id": "coronation-of-napoleon",
+  "title": "The Coronation of Napoleon",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1804,
+    "end": 1804,
+    "label": "1804",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Notre-Dame de Paris, France",
+    "kind": "event",
+    "lat": 48.853,
+    "lon": 2.3498
+  },
+  "image": {
+    "commons": "Jacques-Louis David - The Coronation of Napoleon (1805-1807).jpg",
+    "credit": "Jacques-Louis David",
+    "date": "1805–1807",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2415
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Coronation_of_Napoleon",
+    "more": "https://en.wikipedia.org/wiki/The_Coronation_of_Napoleon"
+  },
+  "description": "On 2 December 1804 Napoleon was crowned Emperor of the French in Notre-Dame in Paris, ending the First Republic. Rather than receive the crown from Pope Pius VII, he crowned himself and then his wife Joséphine, the moment David chose to paint.",
+  "v1": 31,
+  "wikidata": "Q973118"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "vera-c-rubin-observatory-first-look",
+  "title": "Vera C. Rubin Observatory First Look",
+  "type": "photo",
+  "themes": [
+    "space",
+    "science"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 2025,
+    "end": 2025,
+    "label": "2025",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Vera C. Rubin Observatory, Cerro Pachón, Chile",
+    "kind": "made",
+    "lat": -30.2446,
+    "lon": -70.7494
+  },
+  "image": {
+    "commons": "Trifid and Lagoon nebulae.jpg",
+    "credit": "NSF–DOE Vera C. Rubin Observatory",
+    "date": "23 Jun 2025",
+    "license": "CC BY 4.0",
+    "width": 3840,
+    "height": 2354
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Vera_C._Rubin_Observatory",
+    "more": "https://en.wikipedia.org/wiki/Lagoon_Nebula"
+  },
+  "description": "In June 2025 the Vera C. Rubin Observatory in Chile released its first images, including this view of the Trifid and Lagoon nebulae made from hundreds of exposures. Over ten years Rubin will photograph the entire southern sky every few nights, creating the most detailed time-lapse of the universe ever made.",
+  "v1": 98,
+  "wikidata": "Q672021"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "napoleon-crossing-the-alps",
+  "title": "Napoleon Crossing the Alps",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1800,
+    "end": 1800,
+    "label": "1800",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Great St Bernard Pass, Switzerland/Italy",
+    "kind": "event",
+    "lat": 45.8686,
+    "lon": 7.1706
+  },
+  "image": {
+    "commons": "David - Napoleon crossing the Alps - Malmaison1.jpg",
+    "credit": "Jacques-Louis David",
+    "date": "1800",
+    "license": "Public domain",
+    "width": 1169,
+    "height": 1371
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Marengo",
+    "more": "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps"
+  },
+  "description": "In May 1800 Napoleon Bonaparte led an army over the Great St Bernard Pass into Italy and defeated the Austrians at Marengo a few weeks later. In reality he crossed on a mule in fine weather; David's image of him on a rearing horse is deliberate propaganda.",
+  "v1": 30,
+  "wikidata": "Q273011"
+}

@@ -1,0 +1,10 @@
+[
+  { "key": "war",         "label": "War & Battles" },
+  { "key": "politics",    "label": "Politics & Society" },
+  { "key": "exploration", "label": "Exploration" },
+  { "key": "science",     "label": "Science & Technology" },
+  { "key": "space",       "label": "Space" },
+  { "key": "disaster",    "label": "Disasters" },
+  { "key": "culture",     "label": "Culture & Religion" },
+  { "key": "trade",       "label": "Trade & Daily Life" }
+]

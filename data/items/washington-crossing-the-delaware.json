@@ -1,0 +1,36 @@
+{
+  "id": "washington-crossing-the-delaware",
+  "title": "Washington Crossing the Delaware",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1776,
+    "end": 1776,
+    "label": "1776",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Washington Crossing, Delaware River, USA",
+    "kind": "event",
+    "lat": 40.3,
+    "lon": -74.8734
+  },
+  "image": {
+    "commons": "Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg",
+    "credit": "Emanuel Leutze",
+    "date": "1851",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2460
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/George_Washington's_crossing_of_the_Delaware_River",
+    "more": "https://en.wikipedia.org/wiki/Washington_Crossing_the_Delaware_(1851_paintings)"
+  },
+  "description": "On the night of 25 December 1776, George Washington led his army across the icy Delaware River and surprised the Hessian garrison at Trenton the next morning. After months of defeats, the small victory revived the American revolutionary cause. Leutze, a German-American, painted it in 1851.",
+  "v1": 24,
+  "wikidata": "Q7971587"
+}

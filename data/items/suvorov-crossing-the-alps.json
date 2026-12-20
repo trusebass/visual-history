@@ -1,0 +1,36 @@
+{
+  "id": "suvorov-crossing-the-alps",
+  "title": "Suvorov Crossing the Alps",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1799,
+    "end": 1799,
+    "label": "1799",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Gotthard Pass, Switzerland",
+    "kind": "event",
+    "lat": 46.5594,
+    "lon": 8.5617
+  },
+  "image": {
+    "commons": "Vasily Surikov - Suvorov Crossing the Alps in 1799 - Google Art Project.jpg",
+    "credit": "Vasily Surikov",
+    "date": "1899",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 5155
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Suvorov's_Swiss_campaign",
+    "more": "https://en.wikipedia.org/wiki/Suvorov_Crossing_the_Alps"
+  },
+  "description": "In 1799, during the War of the Second Coalition, the Russian general Alexander Suvorov led his army from Italy over the Swiss Alps, via the Gotthard and later the Panix Pass, to fight the French. The campaign failed strategically, but the march through snow and steep terrain became legendary in Russia. Surikov painted it for its centenary.",
+  "v1": 29,
+  "wikidata": "Q3558438"
+}

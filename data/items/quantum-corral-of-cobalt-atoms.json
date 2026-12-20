@@ -1,0 +1,36 @@
+{
+  "id": "quantum-corral-of-cobalt-atoms",
+  "title": "Quantum Corral of Cobalt Atoms",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 2004,
+    "end": 2004,
+    "label": "2004",
+    "precision": "year"
+  },
+  "place": {
+    "name": "IBM Almaden Research Center, San Jose, USA",
+    "kind": "made",
+    "lat": 37.2109,
+    "lon": -121.8079
+  },
+  "image": {
+    "commons": "Co ellipse.png",
+    "credit": "J. A. Stroscio, R. J. Celotta, S. R. Blankenship / NIST",
+    "date": "c. 2004",
+    "license": "Public domain",
+    "width": 841,
+    "height": 524
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Quantum_corral",
+    "more": "https://en.wikipedia.org/wiki/Scanning_tunneling_microscope"
+  },
+  "description": "A scanning tunnelling microscope can image individual atoms and push them around one at a time. Here scientists at NIST arranged cobalt atoms on a metal surface into an ellipse, a quantum corral; the patterns inside such corrals show electrons behaving as waves. Building structures atom by atom was first shown at IBM around 1990.",
+  "v1": 83,
+  "wikidata": "Q7269073"
+}

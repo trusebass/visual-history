@@ -1,0 +1,36 @@
+{
+  "id": "hindenburg-disaster",
+  "title": "The Hindenburg Disaster",
+  "type": "photo",
+  "themes": [
+    "disaster"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1937,
+    "end": 1937,
+    "label": "1937",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Lakehurst, New Jersey, USA",
+    "kind": "event",
+    "lat": 40.0304,
+    "lon": -74.3257
+  },
+  "image": {
+    "commons": "Hindenburg disaster.jpg",
+    "credit": "Sam Shere",
+    "date": "6 May 1937",
+    "license": "Public domain",
+    "width": 2560,
+    "height": 2046
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+    "more": "https://en.wikipedia.org/wiki/LZ_129_Hindenburg"
+  },
+  "description": "On 6 May 1937 the German passenger airship Hindenburg caught fire while landing at Lakehurst, New Jersey, and was destroyed in about half a minute; 36 people died. Filmed and photographed as it happened, the disaster ended the era of passenger airships.",
+  "v1": 60,
+  "wikidata": "Q3182723"
+}

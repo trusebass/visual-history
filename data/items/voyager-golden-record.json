@@ -1,0 +1,34 @@
+{
+  "id": "voyager-golden-record",
+  "title": "The Voyager Golden Record",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "global",
+  "date": {
+    "start": 1977,
+    "end": 1977,
+    "label": "1977",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Space (Voyager 1 and 2)",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
+    "credit": "NASA/JPL",
+    "date": "1977",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1920
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Voyager_program",
+    "more": "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+  },
+  "description": "The Voyager 1 and 2 probes, launched in 1977, each carry a gold-plated record with sounds and images of Earth, greetings in 55 languages and music, in case another civilisation ever finds them. The cover explains how to play it. Voyager 1 is now the most distant object ever made by humans.",
+  "v1": 73,
+  "wikidata": "Q155311"
+}

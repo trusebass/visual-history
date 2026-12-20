@@ -1,0 +1,36 @@
+{
+  "id": "scotland-forever-waterloo",
+  "title": "Scotland Forever! (Waterloo)",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1815,
+    "end": 1815,
+    "label": "1815",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Waterloo, Belgium",
+    "kind": "event",
+    "lat": 50.6781,
+    "lon": 4.4122
+  },
+  "image": {
+    "commons": "Scotland Forever!.jpg",
+    "credit": "Elizabeth Thompson, Lady Butler",
+    "date": "1881",
+    "license": "Public domain",
+    "width": 2995,
+    "height": 1516
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+    "more": "https://en.wikipedia.org/wiki/Scotland_Forever!"
+  },
+  "description": "On 18 June 1815 British, Dutch and Prussian armies defeated Napoleon at Waterloo, in present-day Belgium, ending his rule for good. Lady Butler shows the charge of the Royal Scots Greys head-on; she never saw a battle but studied horses and uniforms closely.",
+  "v1": 35,
+  "wikidata": "Q48314"
+}

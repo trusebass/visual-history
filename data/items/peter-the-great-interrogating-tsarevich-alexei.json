@@ -1,0 +1,36 @@
+{
+  "id": "peter-the-great-interrogating-tsarevich-alexei",
+  "title": "Peter the Great Interrogating Tsarevich Alexei",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1718,
+    "end": 1718,
+    "label": "1718",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Monplaisir Palace, Peterhof, Russia",
+    "kind": "event",
+    "lat": 59.8846,
+    "lon": 29.9087
+  },
+  "image": {
+    "commons": "Peter the Great Interrogating the Tsarevich Alexei Petrovich.jpg",
+    "credit": "Nikolai Ge",
+    "date": "1871",
+    "license": "Public domain",
+    "width": 2048,
+    "height": 1588
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Alexei_Petrovich,_Tsarevich_of_Russia",
+    "more": "https://en.wikipedia.org/wiki/Peter_the_Great"
+  },
+  "description": "Tsarevich Alexei, Peter the Great's son and heir, opposed his father's reforms and fled abroad. Lured back to Russia, he was tried for treason in 1718 and died in prison. Ge's painting shows the silent confrontation between father and son at the palace of Peterhof.",
+  "v1": 21,
+  "wikidata": "Q313319"
+}

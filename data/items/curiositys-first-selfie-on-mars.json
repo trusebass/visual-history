@@ -1,0 +1,34 @@
+{
+  "id": "curiositys-first-selfie-on-mars",
+  "title": "Curiosity's First Selfie on Mars",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "global",
+  "date": {
+    "start": 2012,
+    "end": 2012,
+    "label": "2012",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Gale crater, Mars",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "Curiosity rover first selfie at Rocknest Sol 85 (53095922486).jpg",
+    "credit": "NASA/JPL-Caltech/MSSS",
+    "date": "Oct 2012",
+    "license": "CC BY 2.0",
+    "width": 3840,
+    "height": 5120
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Curiosity_(rover)",
+    "more": "https://en.wikipedia.org/wiki/Mars_Science_Laboratory"
+  },
+  "description": "NASA's Curiosity rover landed in Gale Crater on Mars in August 2012 and took this self-portrait by combining images from a camera on its robotic arm. Curiosity found evidence that Mars once had lakes whose water could have supported microbial life.",
+  "v1": 87,
+  "wikidata": "Q48485"
+}

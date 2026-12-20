@@ -1,0 +1,36 @@
+{
+  "id": "rutli-oath",
+  "title": "The Rütli Oath",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1291,
+    "end": 1291,
+    "label": "1291",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Rütli meadow, Lake Lucerne, Switzerland",
+    "kind": "event",
+    "lat": 46.9689,
+    "lon": 8.5942
+  },
+  "image": {
+    "commons": "Johann Heinrich Füssli 018.jpg",
+    "credit": "Henry Fuseli",
+    "date": "1780",
+    "license": "Public domain",
+    "width": 1576,
+    "height": 2385
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/R%C3%BCtli_Oath",
+    "more": "https://en.wikipedia.org/wiki/Old_Swiss_Confederacy"
+  },
+  "description": "According to tradition, in 1291 representatives of Uri, Schwyz and Unterwalden swore an oath of mutual help on the Rütli meadow above Lake Lucerne. The oath is the founding legend of the Swiss Confederation; 1 August, the date of the Federal Charter of 1291, is Switzerland's national day.",
+  "v1": 10,
+  "wikidata": "Q674223"
+}

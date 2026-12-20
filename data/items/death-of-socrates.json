@@ -1,0 +1,36 @@
+{
+  "id": "death-of-socrates",
+  "title": "The Death of Socrates",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": -399,
+    "end": -399,
+    "label": "399 BC",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Athens, Greece",
+    "kind": "event",
+    "lat": 37.9722,
+    "lon": 23.7222
+  },
+  "image": {
+    "commons": "David - The Death of Socrates.jpg",
+    "credit": "Jacques-Louis David",
+    "date": "1787",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2522
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Trial_of_Socrates",
+    "more": "https://en.wikipedia.org/wiki/The_Death_of_Socrates"
+  },
+  "description": "Socrates, the Athenian philosopher, was found guilty of impiety and of corrupting the young, and sentenced to die by drinking hemlock. David shows him calmly teaching to the end, choosing his principles over escape. His death, recorded by his student Plato, became a founding story of Western philosophy.",
+  "v1": 1,
+  "wikidata": "Q3110066"
+}

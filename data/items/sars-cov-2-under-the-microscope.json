@@ -1,0 +1,37 @@
+{
+  "id": "sars-cov-2-under-the-microscope",
+  "title": "SARS-CoV-2 under the Microscope",
+  "type": "photo",
+  "themes": [
+    "science",
+    "disaster"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 2020,
+    "end": 2020,
+    "label": "2020",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Wuhan, China (where the outbreak was first identified)",
+    "kind": "event",
+    "lat": 30.595,
+    "lon": 114.2975
+  },
+  "image": {
+    "commons": "Novel Coronavirus SARS-CoV-2 (49597020648).jpg",
+    "credit": "NIAID",
+    "date": "2020",
+    "license": "CC BY 2.0",
+    "width": 1920,
+    "height": 1920
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+    "more": "https://en.wikipedia.org/wiki/SARS-CoV-2"
+  },
+  "description": "SARS-CoV-2, the virus that causes COVID-19, appeared in China at the end of 2019 and spread into a global pandemic in 2020. This coloured electron microscope image shows the virus particles with the crown of spikes that gives coronaviruses their name. The pandemic brought worldwide lockdowns and the fastest vaccine development in history.",
+  "v1": 91,
+  "wikidata": "Q81068910"
+}

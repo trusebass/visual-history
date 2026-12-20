@@ -1,0 +1,36 @@
+{
+  "id": "raising-the-flag-on-iwo-jima",
+  "title": "Raising the Flag on Iwo Jima",
+  "type": "photo",
+  "themes": [
+    "war"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1945,
+    "end": 1945,
+    "label": "1945",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Mount Suribachi, Iwo Jima, Japan",
+    "kind": "event",
+    "lat": 24.7517,
+    "lon": 141.2892
+  },
+  "image": {
+    "commons": "Raising the Flag on Iwo Jima, larger - edit1.jpg",
+    "credit": "Joe Rosenthal",
+    "date": "23 Feb 1945",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1454
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Iwo_Jima",
+    "more": "https://en.wikipedia.org/wiki/Raising_the_Flag_on_Iwo_Jima"
+  },
+  "description": "On 23 February 1945, during the Battle of Iwo Jima, six US Marines raised a flag on Mount Suribachi. Joe Rosenthal's photograph won the Pulitzer Prize and became one of the most reproduced images of the Second World War; the battle itself went on for another month.",
+  "v1": 63,
+  "wikidata": "Q180182"
+}

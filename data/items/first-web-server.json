@@ -1,0 +1,36 @@
+{
+  "id": "first-web-server",
+  "title": "The First Web Server",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1990,
+    "end": 1990,
+    "label": "1990",
+    "precision": "year"
+  },
+  "place": {
+    "name": "CERN, Meyrin, Switzerland",
+    "kind": "made",
+    "lat": 46.2333,
+    "lon": 6.0556
+  },
+  "image": {
+    "commons": "First Web Server.jpg",
+    "credit": "CERN",
+    "date": "1990",
+    "license": "CC BY-SA 3.0",
+    "width": 1920,
+    "height": 1440
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/World_Wide_Web",
+    "more": "https://en.wikipedia.org/wiki/CERN_httpd"
+  },
+  "description": "In 1990 at CERN in Geneva, Tim Berners-Lee used this NeXT computer as the first web server, hosting the first website. In 1993 CERN made the web software freely available to everyone, which allowed the World Wide Web to spread across the globe. The label on the machine warns not to switch it off.",
+  "v1": 79,
+  "wikidata": "Q466"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "pillars-of-creation",
+  "title": "Pillars of Creation",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "global",
+  "date": {
+    "start": 1995,
+    "end": 1995,
+    "label": "1995",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Space (Hubble Space Telescope)",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "Eagle nebula pillars.jpg",
+    "credit": "NASA / STScI",
+    "date": "1 Apr 1995",
+    "license": "Public domain",
+    "width": 2434,
+    "height": 2400
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Pillars_of_Creation",
+    "more": "https://en.wikipedia.org/wiki/Eagle_Nebula"
+  },
+  "description": "Released in 1995, Hubble's image of towering columns of gas and dust in the Eagle Nebula, about 6,500 light-years away, shows a region where new stars are being born. It became one of the most famous astronomical images ever taken.",
+  "v1": 81,
+  "wikidata": "Q573260"
+}

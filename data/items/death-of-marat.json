@@ -1,0 +1,36 @@
+{
+  "id": "death-of-marat",
+  "title": "The Death of Marat",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1793,
+    "end": 1793,
+    "label": "1793",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Paris, France",
+    "kind": "event",
+    "lat": 48.8517,
+    "lon": 2.3405
+  },
+  "image": {
+    "commons": "Death of Marat by David.jpg",
+    "credit": "Jacques-Louis David",
+    "date": "1793",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 4941
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Jean-Paul_Marat",
+    "more": "https://en.wikipedia.org/wiki/The_Death_of_Marat"
+  },
+  "description": "Jean-Paul Marat, a radical journalist of the French Revolution, was stabbed to death in his bath in July 1793 by Charlotte Corday, who blamed him for the persecution of moderates. His friend David painted him as a martyr, creating one of the most famous political images ever made.",
+  "v1": 28,
+  "wikidata": "Q122290"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "atlas-detector-at-the-lhc",
+  "title": "The ATLAS Detector at the LHC",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 2012,
+    "end": 2012,
+    "label": "2012",
+    "precision": "year"
+  },
+  "place": {
+    "name": "CERN, Meyrin, Switzerland",
+    "kind": "made",
+    "lat": 46.2353,
+    "lon": 6.0547
+  },
+  "image": {
+    "commons": "CERN ATLAS Detector.jpg",
+    "credit": "CERN",
+    "date": "2012",
+    "license": "CC BY-SA 4.0",
+    "width": 3840,
+    "height": 1920
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Higgs_boson",
+    "more": "https://en.wikipedia.org/wiki/Large_Hadron_Collider"
+  },
+  "description": "ATLAS is one of the two large detectors at CERN's Large Hadron Collider near Geneva, about 46 m long and 25 m tall. On 4 July 2012 the ATLAS and CMS experiments announced the discovery of the Higgs boson, the particle linked to how other particles get their mass. Peter Higgs and François Englert received the 2013 Nobel Prize.",
+  "v1": 86,
+  "wikidata": "Q402"
+}

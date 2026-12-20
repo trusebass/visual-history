@@ -1,0 +1,36 @@
+{
+  "id": "eruption-of-mount-st-helens",
+  "title": "Eruption of Mount St. Helens",
+  "type": "photo",
+  "themes": [
+    "disaster"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1980,
+    "end": 1980,
+    "label": "1980",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Mount St. Helens, Washington, USA",
+    "kind": "event",
+    "lat": 46.1912,
+    "lon": -122.1944
+  },
+  "image": {
+    "commons": "MSH80 eruption mount st helens 05-18-80-dramatic-edit.jpg",
+    "credit": "USGS",
+    "date": "18 May 1980",
+    "license": "Public domain",
+    "width": 2994,
+    "height": 4500
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens",
+    "more": "https://en.wikipedia.org/wiki/Mount_St._Helens"
+  },
+  "description": "On 18 May 1980 an earthquake under Mount St. Helens, Washington, set off the largest landslide in recorded history and a huge eruption that tore away the top of the mountain and killed 57 people. It became one of the most closely studied eruptions and changed how volcanoes are monitored.",
+  "v1": 74,
+  "wikidata": "Q778218"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "declaration-of-independence",
+  "title": "Declaration of Independence",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1776,
+    "end": 1776,
+    "label": "1776",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Independence Hall, Philadelphia, USA",
+    "kind": "event",
+    "lat": 39.9489,
+    "lon": -75.15
+  },
+  "image": {
+    "commons": "Declaration of Independence (1819), by John Trumbull.jpg",
+    "credit": "John Trumbull",
+    "date": "1819",
+    "license": "Public domain",
+    "width": 3000,
+    "height": 1970
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence",
+    "more": "https://en.wikipedia.org/wiki/Declaration_of_Independence_(painting)"
+  },
+  "description": "On 4 July 1776 the Continental Congress adopted the Declaration of Independence, announcing that the thirteen American colonies were breaking away from Britain. Trumbull shows the drafting committee presenting the document. Its claim that all men are created equal became one of the most quoted ideas in modern politics.",
+  "v1": 23,
+  "wikidata": "Q127912"
+}

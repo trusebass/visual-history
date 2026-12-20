@@ -1,0 +1,602 @@
+{
+  "a-man-on-the-moon-apollo-11": {
+    "commons": "A Man on the Moon, AS11-40-5903 (cropped).jpg",
+    "ar": 0.9884,
+    "color": "646061",
+    "src_bytes": 3822654
+  },
+  "artemis-ii-launch": {
+    "commons": "Artemis II Launch (NHQ202604010307, vertical crop).jpg",
+    "ar": 0.7501,
+    "color": "6d6d74",
+    "src_bytes": 1759640
+  },
+  "atlas-detector-at-the-lhc": {
+    "commons": "CERN ATLAS Detector.jpg",
+    "ar": 2.0,
+    "color": "696361",
+    "src_bytes": 2656405
+  },
+  "atomic-cloud-over-nagasaki": {
+    "commons": "Nagasakibomb.jpg",
+    "ar": 0.837,
+    "color": "686868",
+    "src_bytes": 1121847
+  },
+  "battle-of-alexander-at-issus": {
+    "commons": "Albrecht Altdorfer - Schlacht bei Issus (Alte Pinakothek, München) - Google Art Project.jpg",
+    "ar": 0.7654,
+    "color": "4b4644",
+    "src_bytes": 5227806
+  },
+  "battle-of-grunwald": {
+    "commons": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
+    "ar": 2.2522,
+    "color": "67594f",
+    "src_bytes": 2899503
+  },
+  "battle-of-issus-alexander-mosaic": {
+    "commons": "Battle of Issus mosaic - Museo Archeologico Nazionale - Naples 2013-05-16 16-25-06 BW.jpg",
+    "ar": 1.6699,
+    "color": "9a8e6c",
+    "src_bytes": 4100592
+  },
+  "battle-of-lepanto": {
+    "commons": "Battle of Lepanto 1571.jpg",
+    "ar": 1.8643,
+    "color": "727062",
+    "src_bytes": 365451
+  },
+  "battle-of-trafalgar": {
+    "commons": "Turner, The Battle of Trafalgar (1822).jpg",
+    "ar": 1.4184,
+    "color": "7f7b6c",
+    "src_bytes": 1034276
+  },
+  "bayeux-tapestry-battle-of-hastings": {
+    "commons": "Odo bayeux tapestry.png",
+    "ar": 1.3787,
+    "color": "b29d83",
+    "src_bytes": 3928233
+  },
+  "berlin-airlift-at-tempelhof": {
+    "commons": "C-54 landing at Tempelhof.jpg",
+    "ar": 1.0508,
+    "color": "a09f9d",
+    "src_bytes": 380055
+  },
+  "blue-marble": {
+    "commons": "The Earth seen from Apollo 17.jpg",
+    "ar": 0.9995,
+    "color": "565865",
+    "src_bytes": 811693
+  },
+  "boulevard-du-temple": {
+    "commons": "Boulevard du Temple by Daguerre.jpg",
+    "ar": 1.392,
+    "color": "848484",
+    "src_bytes": 3402919
+  },
+  "building-the-berlin-wall": {
+    "commons": "Bundesarchiv Bild 173-1321, Berlin, Mauerbau.jpg",
+    "ar": 1.4732,
+    "color": "8f8f8f",
+    "src_bytes": 73624
+  },
+  "chateau-wood-ypres": {
+    "commons": "Chateau Wood Ypres 1917.jpg",
+    "ar": 1.3569,
+    "color": "959595",
+    "src_bytes": 2187190
+  },
+  "chernobyl-from-orbit": {
+    "commons": "SPOT-1-1986-05-01-Tchernobyl-PAN.jpg",
+    "ar": 1.3108,
+    "color": "2c2c2c",
+    "src_bytes": 586662
+  },
+  "coronation-of-napoleon": {
+    "commons": "Jacques-Louis David - The Coronation of Napoleon (1805-1807).jpg",
+    "ar": 1.5901,
+    "color": "62512a",
+    "src_bytes": 2716394
+  },
+  "cosmic-cliffs-of-the-carina-nebula": {
+    "commons": "NASA’s Webb Reveals Cosmic Cliffs, Glittering Landscape of Star Birth.jpg",
+    "ar": 1.7266,
+    "color": "5b4850",
+    "src_bytes": 1761756
+  },
+  "crowds-outside-the-new-york-stock-exchange": {
+    "commons": "Crowds gathering outside New York Stock Exchange.jpg",
+    "ar": 1.2698,
+    "color": "7f7f7f",
+    "src_bytes": 669000
+  },
+  "curiositys-first-selfie-on-mars": {
+    "commons": "Curiosity rover first selfie at Rocknest Sol 85 (53095922486).jpg",
+    "ar": 0.75,
+    "color": "8d7562",
+    "src_bytes": 3433523
+  },
+  "day-the-earth-smiled": {
+    "commons": "The Day the Earth Smiled - PIA17172.jpg",
+    "ar": 2.572,
+    "color": "1a1d29",
+    "src_bytes": 278272
+  },
+  "death-of-caesar": {
+    "commons": "Jean-Léon Gérôme - The Death of Caesar - Walters 37884.jpg",
+    "ar": 1.701,
+    "color": "302b28",
+    "src_bytes": 1535881
+  },
+  "death-of-general-wolfe": {
+    "commons": "Benjamin West 005.jpg",
+    "ar": 1.5,
+    "color": "67544a",
+    "src_bytes": 4405151
+  },
+  "death-of-marat": {
+    "commons": "Death of Marat by David.jpg",
+    "ar": 0.7772,
+    "color": "5a492c",
+    "src_bytes": 3756599
+  },
+  "death-of-socrates": {
+    "commons": "David - The Death of Socrates.jpg",
+    "ar": 1.5226,
+    "color": "3d2e1f",
+    "src_bytes": 1173227
+  },
+  "declaration-of-independence": {
+    "commons": "Declaration of Independence (1819), by John Trumbull.jpg",
+    "ar": 1.5228,
+    "color": "514535",
+    "src_bytes": 6629823
+  },
+  "defence-of-rorkes-drift": {
+    "commons": "Elizabeth Southerden Butler, Lady Butler (1846-1933) - The Defence of Rorke's Drift - RCIN 405897 - Royal Collection.jpg",
+    "ar": 1.8087,
+    "color": "644529",
+    "src_bytes": 588993
+  },
+  "discovery-of-the-positron": {
+    "commons": "PositronDiscovery.jpg",
+    "ar": 1.0143,
+    "color": "c6c6c6",
+    "src_bytes": 699407
+  },
+  "dust-storm-approaching-stratford-texas": {
+    "commons": "Dust storm approaching Stratford, Texas.jpg",
+    "ar": 1.6016,
+    "color": "979797",
+    "src_bytes": 1941390
+  },
+  "earth-from-the-far-side-of-the-moon": {
+    "commons": "Taking a Peek at Earth from the Far Side of the Moon (art002e021283).jpg",
+    "ar": 1.5,
+    "color": "100f11",
+    "src_bytes": 958210
+  },
+  "earthrise": {
+    "commons": "NASA Earthrise AS08-14-2383 Apollo 8 1968-12-24.jpg",
+    "ar": 0.9982,
+    "color": "1f1f21",
+    "src_bytes": 604477
+  },
+  "east-and-west-shaking-hands-at-the-last-rail": {
+    "commons": "East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg",
+    "ar": 1.3142,
+    "color": "a28f81",
+    "src_bytes": 2042290
+  },
+  "eclipse-plate-confirming-general-relativity": {
+    "commons": "1919 eclipse negative.jpg",
+    "ar": 0.7786,
+    "color": "d8d8d8",
+    "src_bytes": 318971
+  },
+  "eiffel-tower-under-construction": {
+    "commons": "Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+    "ar": 0.786,
+    "color": "bba87e",
+    "src_bytes": 16333353
+  },
+  "endurance-trapped-in-the-pack-ice": {
+    "commons": "Endurance trapped in pack ice.jpg",
+    "ar": 1.3352,
+    "color": "737373",
+    "src_bytes": 469146
+  },
+  "entry-of-mehmed-ii-into-constantinople": {
+    "commons": "Benjamin-Constant-The Entry of Mahomet II into Constantinople-1876.jpg",
+    "ar": 0.7635,
+    "color": "807369",
+    "src_bytes": 10918354
+  },
+  "eruption-of-mount-st-helens": {
+    "commons": "MSH80 eruption mount st helens 05-18-80-dramatic-edit.jpg",
+    "ar": 0.6653,
+    "color": "5c5851",
+    "src_bytes": 2248900
+  },
+  "execution-of-emperor-maximilian": {
+    "commons": "Edouard Manet 022.jpg",
+    "ar": 1.1809,
+    "color": "7d6f65",
+    "src_bytes": 410192
+  },
+  "execution-of-lady-jane-grey": {
+    "commons": "PAUL DELAROCHE - Ejecución de Lady Jane Grey (National Gallery de Londres, 1834).jpg",
+    "ar": 1.197,
+    "color": "3a2e26",
+    "src_bytes": 1436595
+  },
+  "fall-of-the-berlin-wall": {
+    "commons": "BerlinWall-BrandenburgGate.jpg",
+    "ar": 0.6729,
+    "color": "898882",
+    "src_bytes": 2671583
+  },
+  "fighting-temeraire": {
+    "commons": "The Fighting Temeraire, JMW Turner, National Gallery.jpg",
+    "ar": 1.346,
+    "color": "8a7d68",
+    "src_bytes": 2304168
+  },
+  "first-flight-of-the-wright-flyer": {
+    "commons": "First flight2.jpg",
+    "ar": 1.5428,
+    "color": "aaa9a5",
+    "src_bytes": 2073310
+  },
+  "first-image-of-a-black-hole-m87": {
+    "commons": "Black hole - Messier 87 crop max res.jpg",
+    "ar": 1.0,
+    "color": "2c0e05",
+    "src_bytes": 203129
+  },
+  "first-image-of-an-exoplanet": {
+    "commons": "2M1207b - First image of an exoplanet.jpg",
+    "ar": 1.0661,
+    "color": "162021",
+    "src_bytes": 81236
+  },
+  "first-medical-x-ray": {
+    "commons": "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
+    "ar": 0.6954,
+    "color": "aea688",
+    "src_bytes": 11405922
+  },
+  "first-photograph-from-space": {
+    "commons": "First photo from space.jpg",
+    "ar": 1.265,
+    "color": "434343",
+    "src_bytes": 617795
+  },
+  "first-reading-of-the-emancipation-proclamation": {
+    "commons": "Emancipation proclamation.jpg",
+    "ar": 1.6393,
+    "color": "212119",
+    "src_bytes": 329202
+  },
+  "first-web-server": {
+    "commons": "First Web Server.jpg",
+    "ar": 1.3333,
+    "color": "50575d",
+    "src_bytes": 400285
+  },
+  "hannibal-and-his-army-crossing-the-alps": {
+    "commons": "Joseph Mallord William Turner 081.jpg",
+    "ar": 1.6306,
+    "color": "7c7868",
+    "src_bytes": 186335
+  },
+  "hindenburg-disaster": {
+    "commons": "Hindenburg disaster.jpg",
+    "ar": 1.2512,
+    "color": "78787a",
+    "src_bytes": 810902
+  },
+  "hubble-deep-field": {
+    "commons": "HubbleDeepField.800px.jpg",
+    "ar": 1.0207,
+    "color": "141418",
+    "src_bytes": 1340520
+  },
+  "into-the-jaws-of-death-d-day": {
+    "commons": "Into the Jaws of Death 23-0455M edit.jpg",
+    "ar": 1.2423,
+    "color": "606060",
+    "src_bytes": 3699829
+  },
+  "joan-of-arc-at-the-coronation-of-charles-vii": {
+    "commons": "Ingres coronation charles vii.jpg",
+    "ar": 0.7419,
+    "color": "52462e",
+    "src_bytes": 8798657
+  },
+  "july-days-on-nevsky-prospect": {
+    "commons": "19170704 Riot on Nevsky prosp Petrograd.jpg",
+    "ar": 1.5387,
+    "color": "76746c",
+    "src_bytes": 824245
+  },
+  "landing-of-columbus": {
+    "commons": "Landing of Columbus (2) (cropped).jpg",
+    "ar": 1.5058,
+    "color": "655a48",
+    "src_bytes": 6675362
+  },
+  "last-day-of-pompeii": {
+    "commons": "Karl Brullov - The Last Day of Pompeii - Google Art Project.jpg",
+    "ar": 1.4243,
+    "color": "473822",
+    "src_bytes": 2273287
+  },
+  "leif-erikson-discovers-america": {
+    "commons": "Leif Erikson Discovers America Hans Dahl.jpg",
+    "ar": 1.5238,
+    "color": "7e7474",
+    "src_bytes": 300434
+  },
+  "liberty-leading-the-people": {
+    "commons": "La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg",
+    "ar": 1.25,
+    "color": "635e5d",
+    "src_bytes": 2789270
+  },
+  "luther-at-the-diet-of-worms": {
+    "commons": "Luther at the Diet of Worms.jpg",
+    "ar": 1.8939,
+    "color": "6a614f",
+    "src_bytes": 90740
+  },
+  "march-on-washington": {
+    "commons": "March on Washington - Reflecting Pool.jpg",
+    "ar": 0.5985,
+    "color": "888888",
+    "src_bytes": 768117
+  },
+  "morning-of-the-streltsy-execution": {
+    "commons": "Surikov streltsi.jpg",
+    "ar": 1.7356,
+    "color": "6a6358",
+    "src_bytes": 1487037
+  },
+  "napoleon-crossing-the-alps": {
+    "commons": "David - Napoleon crossing the Alps - Malmaison1.jpg",
+    "ar": 0.8527,
+    "color": "6f6b56",
+    "src_bytes": 257119
+  },
+  "napoleons-retreat-from-moscow": {
+    "commons": "Napoleons retreat from Moscow by Adolph Northen.jpg",
+    "ar": 1.3123,
+    "color": "78726b",
+    "src_bytes": 145896
+  },
+  "pale-blue-dot": {
+    "commons": "PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd20200212.jpg",
+    "ar": 1.0105,
+    "color": "475165",
+    "src_bytes": 509903
+  },
+  "perseverance-lowered-by-the-sky-crane": {
+    "commons": "Perseverance sky crane (cropped).jpg",
+    "ar": 0.7309,
+    "color": "c68d71",
+    "src_bytes": 605200
+  },
+  "peter-the-great-interrogating-tsarevich-alexei": {
+    "commons": "Peter the Great Interrogating the Tsarevich Alexei Petrovich.jpg",
+    "ar": 1.2897,
+    "color": "433a36",
+    "src_bytes": 1529357
+  },
+  "pillars-of-creation": {
+    "commons": "Eagle nebula pillars.jpg",
+    "ar": 1.0142,
+    "color": "2c3626",
+    "src_bytes": 275927
+  },
+  "pluto-in-true-colour": {
+    "commons": "Pluto in True Color - High-Res.jpg",
+    "ar": 1.0,
+    "color": "5f5951",
+    "src_bytes": 2628931
+  },
+  "proclamation-of-the-german-empire": {
+    "commons": "A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg",
+    "ar": 1.351,
+    "color": "5b5755",
+    "src_bytes": 1275249
+  },
+  "quantum-corral-of-cobalt-atoms": {
+    "commons": "Co ellipse.png",
+    "ar": 1.605,
+    "color": "7ea8d8",
+    "src_bytes": 200104
+  },
+  "raft-of-the-medusa": {
+    "commons": "JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre, 1818-19).jpg",
+    "ar": 1.4651,
+    "color": "4c3e30",
+    "src_bytes": 3786582
+  },
+  "raising-the-flag-on-iwo-jima": {
+    "commons": "Raising the Flag on Iwo Jima, larger - edit1.jpg",
+    "ar": 1.3205,
+    "color": "b7b7b7",
+    "src_bytes": 574357
+  },
+  "ratification-of-the-treaty-of-munster": {
+    "commons": "The Ratification of the Treaty of Munster, Gerard Ter Borch (1648).jpg",
+    "ar": 1.3093,
+    "color": "231d12",
+    "src_bytes": 196469
+  },
+  "rutli-oath": {
+    "commons": "Johann Heinrich Füssli 018.jpg",
+    "ar": 0.6608,
+    "color": "4c362c",
+    "src_bytes": 209391
+  },
+  "sagittarius-a-the-milky-ways-black-hole": {
+    "commons": "Sag A*.jpg",
+    "ar": 1.0,
+    "color": "571d07",
+    "src_bytes": 296293
+  },
+  "san-francisco-earthquake-and-fire": {
+    "commons": "San Francisco Fire Sacramento Street 1906-04-18.jpg",
+    "ar": 1.681,
+    "color": "9e9e9e",
+    "src_bytes": 2534499
+  },
+  "sars-cov-2-under-the-microscope": {
+    "commons": "Novel Coronavirus SARS-CoV-2 (49597020648).jpg",
+    "ar": 1.0,
+    "color": "998f85",
+    "src_bytes": 1516024
+  },
+  "scotland-forever-waterloo": {
+    "commons": "Scotland Forever!.jpg",
+    "ar": 1.9756,
+    "color": "827364",
+    "src_bytes": 2740292
+  },
+  "smoke-over-lower-manhattan": {
+    "commons": "WTC smoking on 9-11.jpeg",
+    "ar": 1.3333,
+    "color": "647382",
+    "src_bytes": 160823
+  },
+  "space-shuttle-challenger-breakup": {
+    "commons": "Challenger explosion.jpg",
+    "ar": 1.2347,
+    "color": "2f2c2b",
+    "src_bytes": 484028
+  },
+  "sputnik-1": {
+    "commons": "Sputnik asm.jpg",
+    "ar": 1.221,
+    "color": "0d0c0c",
+    "src_bytes": 136665
+  },
+  "starship-booster-returning-to-the-tower": {
+    "commons": "Starship Booster Return on Final Approach (54063904149).jpg",
+    "ar": 0.7188,
+    "color": "967363",
+    "src_bytes": 691511
+  },
+  "storming-of-the-bastille": {
+    "commons": "Anonymous - Prise de la Bastille.jpg",
+    "ar": 1.2682,
+    "color": "6e6b61",
+    "src_bytes": 3493275
+  },
+  "surrender-of-breda": {
+    "commons": "Velazquez-The Surrender of Breda.jpg",
+    "ar": 1.2126,
+    "color": "676559",
+    "src_bytes": 9273612
+  },
+  "surrender-of-lord-cornwallis": {
+    "commons": "Surrender of Lord Cornwallis.jpg",
+    "ar": 1.5167,
+    "color": "7a7362",
+    "src_bytes": 4738255
+  },
+  "suvorov-crossing-the-alps": {
+    "commons": "Vasily Surikov - Suvorov Crossing the Alps in 1799 - Google Art Project.jpg",
+    "ar": 0.7449,
+    "color": "565066",
+    "src_bytes": 3827040
+  },
+  "tahrir-square": {
+    "commons": "Tahrir Square 29 January 2011 - \"The people and the army are one hand\" (40339040312).jpg",
+    "ar": 1.592,
+    "color": "767674",
+    "src_bytes": 285285
+  },
+  "tennis-court-oath": {
+    "commons": "Jacques Louis David - Le serment du Jeu de Paume - Google Art Project.jpg",
+    "ar": 1.8294,
+    "color": "b3a89a",
+    "src_bytes": 1436225
+  },
+  "thin-red-line-balaclava": {
+    "commons": "Robert Gibb - The Thin Red Line.jpg",
+    "ar": 2.0161,
+    "color": "736753",
+    "src_bytes": 321005
+  },
+  "third-of-may-1808": {
+    "commons": "El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg",
+    "ar": 1.2947,
+    "color": "483a2a",
+    "src_bytes": 2180200
+  },
+  "titanic-leaving-southampton": {
+    "commons": "Titanic leaving Southampton.png",
+    "ar": 1.6659,
+    "color": "bcb8b1",
+    "src_bytes": 3057520
+  },
+  "total-solar-eclipse": {
+    "commons": "2024 Total Solar Eclipse (NHQ202404080212).jpg",
+    "ar": 1.2129,
+    "color": "3b412a",
+    "src_bytes": 476623
+  },
+  "trinity-test-fireball": {
+    "commons": "Trinity Test Fireball 16ms.jpg",
+    "ar": 1.483,
+    "color": "353535",
+    "src_bytes": 219893
+  },
+  "valley-of-the-shadow-of-death": {
+    "commons": "Valley of the shadow of death.jpg",
+    "ar": 1.3052,
+    "color": "bdb3aa",
+    "src_bytes": 2829231
+  },
+  "vera-c-rubin-observatory-first-look": {
+    "commons": "Trifid and Lagoon nebulae.jpg",
+    "ar": 1.6313,
+    "color": "8c604c",
+    "src_bytes": 4930013
+  },
+  "vercingetorix-surrenders-to-caesar-at-alesia": {
+    "commons": "Lionel Royer - Vercingetorix Throwing down His Weapons at the feet of Julius Caesar.jpg",
+    "ar": 1.5003,
+    "color": "6b6555",
+    "src_bytes": 941694
+  },
+  "view-from-the-window-at-le-gras": {
+    "commons": "View from the Window at Le Gras, Joseph Nicéphore Niépce.jpg",
+    "ar": 1.4388,
+    "color": "7d7d7d",
+    "src_bytes": 1919463
+  },
+  "voyager-golden-record": {
+    "commons": "The Sounds of Earth Record Cover - GPN-2000-001978.jpg",
+    "ar": 1.0,
+    "color": "412c12",
+    "src_bytes": 767819
+  },
+  "washington-crossing-the-delaware": {
+    "commons": "Washington Crossing the Delaware by Emanuel Leutze, MMA-NYC, 1851.jpg",
+    "ar": 1.561,
+    "color": "686260",
+    "src_bytes": 2353051
+  },
+  "webbs-first-deep-field": {
+    "commons": "Webb's First Deep Field.jpg",
+    "ar": 0.9798,
+    "color": "1a1a1a",
+    "src_bytes": 1923917
+  }
+}

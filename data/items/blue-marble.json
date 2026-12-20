@@ -1,0 +1,34 @@
+{
+  "id": "blue-marble",
+  "title": "The Blue Marble",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "global",
+  "date": {
+    "start": 1972,
+    "end": 1972,
+    "label": "1972",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Space (Apollo 17)",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "The Earth seen from Apollo 17.jpg",
+    "credit": "Apollo 17 crew / NASA",
+    "date": "7 Dec 1972",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1921
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Apollo_17",
+    "more": "https://en.wikipedia.org/wiki/The_Blue_Marble"
+  },
+  "description": "On 7 December 1972 the crew of Apollo 17, the last crewed mission to the Moon, photographed the fully lit Earth from about 29,000 km away. The Blue Marble shows Africa and the Antarctic ice cap and is one of the most reproduced images in history.",
+  "v1": 72,
+  "wikidata": "Q180971"
+}

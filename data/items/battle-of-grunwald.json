@@ -1,0 +1,36 @@
+{
+  "id": "battle-of-grunwald",
+  "title": "Battle of Grunwald",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1410,
+    "end": 1410,
+    "label": "1410",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Grunwald, Poland",
+    "kind": "event",
+    "lat": 53.4861,
+    "lon": 20.1247
+  },
+  "image": {
+    "commons": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
+    "credit": "Jan Matejko",
+    "date": "1878",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 1705
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Grunwald",
+    "more": "https://en.wikipedia.org/wiki/Battle_of_Grunwald_(Matejko)"
+  },
+  "description": "In 1410 the allied armies of Poland and Lithuania crushed the Teutonic Knights at Grunwald, one of the largest battles of medieval Europe, breaking the power of the crusading order. Matejko painted it in 1878, when Poland had been divided among its neighbours, as a celebration of national strength.",
+  "v1": 11,
+  "wikidata": "Q33570"
+}

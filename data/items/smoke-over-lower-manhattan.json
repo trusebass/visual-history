@@ -1,0 +1,37 @@
+{
+  "id": "smoke-over-lower-manhattan",
+  "title": "Smoke over Lower Manhattan",
+  "type": "photo",
+  "themes": [
+    "politics",
+    "disaster"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 2001,
+    "end": 2001,
+    "label": "2001",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Lower Manhattan, New York, USA",
+    "kind": "event",
+    "lat": 40.7115,
+    "lon": -74.0134
+  },
+  "image": {
+    "commons": "WTC smoking on 9-11.jpeg",
+    "credit": "Michael Foran",
+    "date": "11 Sep 2001",
+    "license": "CC BY 2.0",
+    "width": 1600,
+    "height": 1200
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/September_11_attacks",
+    "more": "https://en.wikipedia.org/wiki/World_Trade_Center_(1973%E2%80%932001)"
+  },
+  "description": "On 11 September 2001 al-Qaeda terrorists hijacked four airliners. Two were flown into the World Trade Center in New York and one into the Pentagon; the fourth crashed in Pennsylvania. Nearly 3,000 people died. The attacks led to the war in Afghanistan and reshaped security policy worldwide.",
+  "v1": 82,
+  "wikidata": "Q10806"
+}

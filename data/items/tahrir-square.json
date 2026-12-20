@@ -1,0 +1,36 @@
+{
+  "id": "tahrir-square",
+  "title": "Tahrir Square",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "north-africa",
+  "date": {
+    "start": 2011,
+    "end": 2011,
+    "label": "2011",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Tahrir Square, Cairo, Egypt",
+    "kind": "event",
+    "lat": 30.0444,
+    "lon": 31.2357
+  },
+  "image": {
+    "commons": "Tahrir Square 29 January 2011 - \"The people and the army are one hand\" (40339040312).jpg",
+    "credit": "Alisdare Hickson",
+    "date": "29 Jan 2011",
+    "license": "CC BY-SA 2.0",
+    "width": 1920,
+    "height": 1206
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Egyptian_revolution_of_2011",
+    "more": "https://en.wikipedia.org/wiki/Arab_Spring"
+  },
+  "description": "On 25 January 2011 protests began in Cairo's Tahrir Square against President Hosni Mubarak, who had ruled Egypt for 30 years. After 18 days he resigned. The Egyptian revolution was a central event of the Arab Spring, the wave of uprisings across the Arab world.",
+  "v1": 85,
+  "wikidata": "Q29198"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "joan-of-arc-at-the-coronation-of-charles-vii",
+  "title": "Joan of Arc at the Coronation of Charles VII",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1429,
+    "end": 1429,
+    "label": "1429",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Reims Cathedral, France",
+    "kind": "event",
+    "lat": 49.2536,
+    "lon": 4.0339
+  },
+  "image": {
+    "commons": "Ingres coronation charles vii.jpg",
+    "credit": "Jean-Auguste-Dominique Ingres",
+    "date": "1854",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 5176
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+    "more": "https://en.wikipedia.org/wiki/Joan_of_Arc_at_the_Coronation_of_Charles_VII"
+  },
+  "description": "In 1429 Joan of Arc, a peasant girl who said she was guided by God, helped lift the English siege of Orléans and then led the uncrowned Charles VII to Reims to be crowned. The coronation turned the tide of the Hundred Years' War for France. Joan was captured and burned in 1431 and declared a saint in 1920.",
+  "v1": 12,
+  "wikidata": "Q7226"
+}

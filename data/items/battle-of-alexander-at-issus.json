@@ -1,0 +1,36 @@
+{
+  "id": "battle-of-alexander-at-issus",
+  "title": "The Battle of Alexander at Issus",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": -333,
+    "end": -333,
+    "label": "333 BC",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Issus, near İskenderun, Turkey",
+    "kind": "event",
+    "lat": 36.8379,
+    "lon": 36.2111
+  },
+  "image": {
+    "commons": "Albrecht Altdorfer - Schlacht bei Issus (Alte Pinakothek, München) - Google Art Project.jpg",
+    "credit": "Albrecht Altdorfer",
+    "date": "1529",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 5017
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Issus",
+    "more": "https://en.wikipedia.org/wiki/The_Battle_of_Alexander_at_Issus"
+  },
+  "description": "Altdorfer's version of the same battle sets the clash of thousands of soldiers beneath a vast, curving sky. Painted in 1529, the year the Ottoman army besieged Vienna, it is often read as a comment on Europe's own struggle with an eastern empire, and it is one of the first great landscape paintings.",
+  "v1": 3,
+  "wikidata": "Q201526"
+}

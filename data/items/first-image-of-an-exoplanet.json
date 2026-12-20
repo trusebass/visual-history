@@ -1,0 +1,37 @@
+{
+  "id": "first-image-of-an-exoplanet",
+  "title": "First Image of an Exoplanet",
+  "type": "photo",
+  "themes": [
+    "space",
+    "science"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 2004,
+    "end": 2004,
+    "label": "2004",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Paranal Observatory (VLT), Chile",
+    "kind": "made",
+    "lat": -24.6272,
+    "lon": -70.4042
+  },
+  "image": {
+    "commons": "2M1207b - First image of an exoplanet.jpg",
+    "credit": "ESO",
+    "date": "2004",
+    "license": "CC BY 4.0",
+    "width": 1920,
+    "height": 1801
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/2M1207b",
+    "more": "https://en.wikipedia.org/wiki/Methods_of_detecting_exoplanets"
+  },
+  "description": "In 2004 astronomers using ESO's Very Large Telescope in Chile took the first direct image of a planet outside our solar system: the faint red dot, 2M1207b, several times heavier than Jupiter, orbiting a brown dwarf about 170 light-years away. Until then exoplanets had only been detected indirectly.",
+  "v1": 84,
+  "wikidata": "Q735690"
+}

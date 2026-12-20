@@ -1,0 +1,5 @@
+[
+  { "key": "art",      "label": "Artwork",    "plural": "Art",         "short": "Art" },
+  { "key": "photo",    "label": "Photograph", "plural": "Photographs", "short": "Photos" },
+  { "key": "artefact", "label": "Artefact",   "plural": "Artefacts",   "short": "Finds" }
+]

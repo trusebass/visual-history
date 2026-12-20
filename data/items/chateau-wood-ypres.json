@@ -1,0 +1,36 @@
+{
+  "id": "chateau-wood-ypres",
+  "title": "Chateau Wood, Ypres",
+  "type": "photo",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1917,
+    "end": 1917,
+    "label": "1917",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Château Wood, near Ypres, Belgium",
+    "kind": "made",
+    "lat": 50.846,
+    "lon": 2.944
+  },
+  "image": {
+    "commons": "Chateau Wood Ypres 1917.jpg",
+    "credit": "Frank Hurley",
+    "date": "29 Oct 1917",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2830
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Passchendaele",
+    "more": "https://en.wikipedia.org/wiki/Western_Front_(World_War_I)"
+  },
+  "description": "The Battle of Passchendaele, near Ypres in Belgium, was fought from July to November 1917 in deep mud and cost hundreds of thousands of casualties for a few kilometres of ground. Frank Hurley photographed Australian soldiers on duckboards crossing the shattered Chateau Wood, a picture of the devastated Western Front.",
+  "v1": 54,
+  "wikidata": "Q426227"
+}

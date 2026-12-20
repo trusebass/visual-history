@@ -1,0 +1,36 @@
+{
+  "id": "discovery-of-the-positron",
+  "title": "Discovery of the Positron",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1932,
+    "end": 1932,
+    "label": "1932",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Caltech, Pasadena, California, USA",
+    "kind": "made",
+    "lat": 34.1377,
+    "lon": -118.1253
+  },
+  "image": {
+    "commons": "PositronDiscovery.jpg",
+    "credit": "Carl D. Anderson",
+    "date": "1932",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1893
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Positron",
+    "more": "https://en.wikipedia.org/wiki/Antimatter"
+  },
+  "description": "In 1932 Carl Anderson photographed a particle track in a cloud chamber that curved like an electron's, but the opposite way: a positively charged electron, the positron. It was the first antimatter ever observed, confirming a prediction by Paul Dirac, and won Anderson the Nobel Prize in 1936.",
+  "v1": 58,
+  "wikidata": "Q3229"
+}

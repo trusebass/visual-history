@@ -1,0 +1,37 @@
+{
+  "id": "east-and-west-shaking-hands-at-the-last-rail",
+  "title": "East and West Shaking Hands at the Last Rail",
+  "type": "photo",
+  "themes": [
+    "science",
+    "politics"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1869,
+    "end": 1869,
+    "label": "1869",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Promontory Summit, Utah, USA",
+    "kind": "event",
+    "lat": 41.6181,
+    "lon": -112.5511
+  },
+  "image": {
+    "commons": "East and West Shaking hands at the laying of last rail Union Pacific Railroad - Restoration.jpg",
+    "credit": "Andrew J. Russell",
+    "date": "10 May 1869",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2922
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/First_transcontinental_railroad",
+    "more": "https://en.wikipedia.org/wiki/Golden_spike"
+  },
+  "description": "On 10 May 1869 the tracks of the Union Pacific and Central Pacific railroads met at Promontory Summit, Utah, completing the first transcontinental railroad in the United States. Crossing the continent went from months to about a week, transforming the American West.",
+  "v1": 45,
+  "wikidata": "Q1753108"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "death-of-general-wolfe",
+  "title": "The Death of General Wolfe",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1759,
+    "end": 1759,
+    "label": "1759",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Plains of Abraham, Quebec City, Canada",
+    "kind": "event",
+    "lat": 46.8017,
+    "lon": -71.22
+  },
+  "image": {
+    "commons": "Benjamin West 005.jpg",
+    "credit": "Benjamin West",
+    "date": "1770",
+    "license": "Public domain",
+    "width": 3456,
+    "height": 2304
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_the_Plains_of_Abraham",
+    "more": "https://en.wikipedia.org/wiki/The_Death_of_General_Wolfe"
+  },
+  "description": "In 1759 British forces under General James Wolfe defeated the French on the Plains of Abraham outside Quebec City; Wolfe and the French commander Montcalm were both mortally wounded. The victory led to British control of Canada. West painted the soldiers in contemporary uniforms rather than classical robes, which changed how history painting showed recent events.",
+  "v1": 22,
+  "wikidata": "Q311726"
+}

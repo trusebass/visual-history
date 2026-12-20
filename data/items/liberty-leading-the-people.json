@@ -1,0 +1,36 @@
+{
+  "id": "liberty-leading-the-people",
+  "title": "Liberty Leading the People",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1830,
+    "end": 1830,
+    "label": "1830",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Paris, France",
+    "kind": "event",
+    "lat": 48.8566,
+    "lon": 2.3522
+  },
+  "image": {
+    "commons": "La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures RF 129 - après restauration 2024.jpg",
+    "credit": "Eugène Delacroix",
+    "date": "1830",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 3072
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/July_Revolution",
+    "more": "https://en.wikipedia.org/wiki/Liberty_Leading_the_People"
+  },
+  "description": "In July 1830 Parisians rose against King Charles X, who had suspended press freedom and dissolved parliament; after three days of street fighting he abdicated. Delacroix's Liberty, holding the tricolour and leading people of all classes, became a lasting symbol of the French Republic.",
+  "v1": 38,
+  "wikidata": "Q214028"
+}

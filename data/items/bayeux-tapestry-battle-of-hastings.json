@@ -1,0 +1,36 @@
+{
+  "id": "bayeux-tapestry-battle-of-hastings",
+  "title": "Bayeux Tapestry – Battle of Hastings",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1066,
+    "end": 1066,
+    "label": "1066",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Battle, East Sussex, England",
+    "kind": "event",
+    "lat": 50.9144,
+    "lon": 0.4878
+  },
+  "image": {
+    "commons": "Odo bayeux tapestry.png",
+    "credit": "Unknown embroiderers",
+    "date": "11th century",
+    "license": "Public domain",
+    "width": 1500,
+    "height": 1088
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Hastings",
+    "more": "https://en.wikipedia.org/wiki/Bayeux_Tapestry"
+  },
+  "description": "In 1066 William, Duke of Normandy, defeated the English king Harold Godwinson at the Battle of Hastings. The Norman Conquest transformed England's ruling class, language and law. The Bayeux Tapestry, an embroidery about 70 metres long, tells the story like a comic strip; this scene shows Bishop Odo, William's half-brother, rallying the troops.",
+  "v1": 9,
+  "wikidata": "Q83224"
+}

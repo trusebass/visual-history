@@ -1,0 +1,36 @@
+{
+  "id": "boulevard-du-temple",
+  "title": "Boulevard du Temple",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1838,
+    "end": 1838,
+    "label": "1838",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Boulevard du Temple, Paris, France",
+    "kind": "made",
+    "lat": 48.8656,
+    "lon": 2.3653
+  },
+  "image": {
+    "commons": "Boulevard du Temple by Daguerre.jpg",
+    "credit": "Louis Daguerre",
+    "date": "1838",
+    "license": "Public domain",
+    "width": 3441,
+    "height": 2472
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Daguerreotype",
+    "more": "https://en.wikipedia.org/wiki/Louis_Daguerre"
+  },
+  "description": "Louis Daguerre took this picture of a busy Paris boulevard from his window in 1838. The exposure lasted minutes, so the moving traffic left no trace. But a man having his boots polished at the lower left stood still long enough: he is probably the first person ever photographed.",
+  "v1": 40,
+  "wikidata": "Q179744"
+}

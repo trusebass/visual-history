@@ -1,0 +1,37 @@
+{
+  "id": "trinity-test-fireball",
+  "title": "Trinity Test Fireball",
+  "type": "photo",
+  "themes": [
+    "science",
+    "war"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1945,
+    "end": 1945,
+    "label": "1945",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Trinity Site, New Mexico, USA",
+    "kind": "event",
+    "lat": 33.6772,
+    "lon": -106.4753
+  },
+  "image": {
+    "commons": "Trinity Test Fireball 16ms.jpg",
+    "credit": "Berlyn Brixner",
+    "date": "16 Jul 1945",
+    "license": "Public domain",
+    "width": 1483,
+    "height": 1000
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)",
+    "more": "https://en.wikipedia.org/wiki/Manhattan_Project"
+  },
+  "description": "On 16 July 1945 the United States detonated the first nuclear weapon in the New Mexico desert, the Trinity test of the Manhattan Project. This photograph was taken 16 milliseconds after the explosion. It marked the beginning of the nuclear age.",
+  "v1": 62,
+  "wikidata": "Q207342"
+}

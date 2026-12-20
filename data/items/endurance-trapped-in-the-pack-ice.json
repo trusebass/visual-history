@@ -1,0 +1,36 @@
+{
+  "id": "endurance-trapped-in-the-pack-ice",
+  "title": "Endurance Trapped in the Pack Ice",
+  "type": "photo",
+  "themes": [
+    "exploration"
+  ],
+  "region": "global",
+  "date": {
+    "start": 1915,
+    "end": 1915,
+    "label": "1915",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Weddell Sea, Antarctica",
+    "kind": "event",
+    "lat": -68.698,
+    "lon": -52.444
+  },
+  "image": {
+    "commons": "Endurance trapped in pack ice.jpg",
+    "credit": "Frank Hurley",
+    "date": "1915",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1438
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
+    "more": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)"
+  },
+  "description": "Ernest Shackleton's expedition set out to cross Antarctica on foot, but its ship Endurance was trapped and later crushed by sea ice in 1915. The men survived on the ice and in small boats until Shackleton reached help on South Georgia; everyone survived. Frank Hurley took this picture at night by flash. The wreck was found in 2022.",
+  "v1": 53,
+  "wikidata": "Q1162294"
+}

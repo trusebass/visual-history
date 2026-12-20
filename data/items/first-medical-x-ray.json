@@ -1,0 +1,36 @@
+{
+  "id": "first-medical-x-ray",
+  "title": "First Medical X-ray",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1895,
+    "end": 1895,
+    "label": "1895",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Würzburg, Germany",
+    "kind": "made",
+    "lat": 49.782,
+    "lon": 9.9326
+  },
+  "image": {
+    "commons": "First medical X-ray by Wilhelm Röntgen of his wife Anna Bertha Ludwig's hand - 18951222.jpg",
+    "credit": "Wilhelm Röntgen",
+    "date": "22 Dec 1895",
+    "license": "Public domain",
+    "width": 3391,
+    "height": 4876
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/X-ray",
+    "more": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen"
+  },
+  "description": "In December 1895 Wilhelm Röntgen discovered X-rays and made this image of his wife's hand, showing her bones and wedding ring. Within months doctors were using X-rays to find fractures and bullets. Röntgen received the first Nobel Prize in Physics in 1901.",
+  "v1": 49,
+  "wikidata": "Q34777"
+}

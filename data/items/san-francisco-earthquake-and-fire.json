@@ -1,0 +1,36 @@
+{
+  "id": "san-francisco-earthquake-and-fire",
+  "title": "San Francisco Earthquake and Fire",
+  "type": "photo",
+  "themes": [
+    "disaster"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1906,
+    "end": 1906,
+    "label": "1906",
+    "precision": "year"
+  },
+  "place": {
+    "name": "San Francisco, California, USA",
+    "kind": "event",
+    "lat": 37.7749,
+    "lon": -122.4194
+  },
+  "image": {
+    "commons": "San Francisco Fire Sacramento Street 1906-04-18.jpg",
+    "credit": "Arnold Genthe",
+    "date": "18 Apr 1906",
+    "license": "Public domain",
+    "width": 3599,
+    "height": 2141
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake",
+    "more": "https://en.wikipedia.org/wiki/San_Francisco"
+  },
+  "description": "On 18 April 1906 an earthquake of about magnitude 7.9 struck San Francisco. The fires that followed burned for days and destroyed most of the city, and around 3,000 people died. Genthe photographed Sacramento Street as smoke rose over the city. The quake also advanced the science of earthquakes.",
+  "v1": 51,
+  "wikidata": "Q211386"
+}

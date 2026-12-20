@@ -1,0 +1,36 @@
+{
+  "id": "total-solar-eclipse",
+  "title": "Total Solar Eclipse",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 2024,
+    "end": 2024,
+    "label": "2024",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Dallas, Texas, USA",
+    "kind": "made",
+    "lat": 32.7767,
+    "lon": -96.797
+  },
+  "image": {
+    "commons": "2024 Total Solar Eclipse (NHQ202404080212).jpg",
+    "credit": "NASA / Bill Ingalls",
+    "date": "8 Apr 2024",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1583
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Solar_eclipse_of_April_8,_2024",
+    "more": "https://en.wikipedia.org/wiki/Solar_eclipse"
+  },
+  "description": "On 8 April 2024 a total solar eclipse crossed Mexico, the United States and Canada. When the Moon completely covers the Sun, its faint outer atmosphere, the corona, becomes visible. Tens of millions of people watched, and scientists used the eclipse to study the Sun.",
+  "v1": 96,
+  "wikidata": "Q2620078"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "battle-of-issus-alexander-mosaic",
+  "title": "Battle of Issus (Alexander Mosaic)",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": -333,
+    "end": -333,
+    "label": "333 BC",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Issus, near İskenderun, Turkey",
+    "kind": "event",
+    "lat": 36.8379,
+    "lon": 36.2111
+  },
+  "image": {
+    "commons": "Battle of Issus mosaic - Museo Archeologico Nazionale - Naples 2013-05-16 16-25-06 BW.jpg",
+    "credit": "Unknown Roman artist",
+    "date": "c. 100 BC",
+    "license": "Public domain",
+    "width": 3562,
+    "height": 2133
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Issus",
+    "more": "https://en.wikipedia.org/wiki/Alexander_Mosaic"
+  },
+  "description": "At Issus in 333 BC, Alexander the Great defeated the much larger Persian army of King Darius III, who fled the field. This Roman floor mosaic from Pompeii, probably copied from a lost Greek painting, captures the moment the two kings face each other. The victory opened the way to Alexander's conquest of the Persian Empire.",
+  "v1": 2,
+  "wikidata": "Q201526"
+}

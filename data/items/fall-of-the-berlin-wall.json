@@ -1,0 +1,36 @@
+{
+  "id": "fall-of-the-berlin-wall",
+  "title": "Fall of the Berlin Wall",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1989,
+    "end": 1989,
+    "label": "1989",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Brandenburg Gate, Berlin, Germany",
+    "kind": "event",
+    "lat": 52.5163,
+    "lon": 13.3777
+  },
+  "image": {
+    "commons": "BerlinWall-BrandenburgGate.jpg",
+    "credit": "Sue Ream",
+    "date": "Nov 1989",
+    "license": "CC BY 3.0",
+    "width": 1119,
+    "height": 1663
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall",
+    "more": "https://en.wikipedia.org/wiki/Revolutions_of_1989"
+  },
+  "description": "On 9 November 1989, after weeks of mass protests in East Germany, the border was suddenly opened, and Berliners climbed onto the Wall at the Brandenburg Gate. Germany was reunified in October 1990, and the fall of the Wall became the symbol of the end of the Cold War.",
+  "v1": 77,
+  "wikidata": "Q69163529"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "execution-of-lady-jane-grey",
+  "title": "The Execution of Lady Jane Grey",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1554,
+    "end": 1554,
+    "label": "1554",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Tower of London, England",
+    "kind": "event",
+    "lat": 51.5081,
+    "lon": -0.0759
+  },
+  "image": {
+    "commons": "PAUL DELAROCHE - Ejecución de Lady Jane Grey (National Gallery de Londres, 1834).jpg",
+    "credit": "Paul Delaroche",
+    "date": "1833",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 3208
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Lady_Jane_Grey",
+    "more": "https://en.wikipedia.org/wiki/The_Execution_of_Lady_Jane_Grey"
+  },
+  "description": "Lady Jane Grey was proclaimed Queen of England in 1553 but was deposed after nine days by Mary I. Still a teenager, she was beheaded in February 1554. Delaroche imagines the moment she is guided, blindfolded, to the block, making her a symbol of innocence caught in a power struggle.",
+  "v1": 16,
+  "wikidata": "Q162356"
+}

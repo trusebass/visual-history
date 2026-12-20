@@ -1,0 +1,34 @@
+{
+  "id": "day-the-earth-smiled",
+  "title": "The Day the Earth Smiled",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "global",
+  "date": {
+    "start": 2013,
+    "end": 2013,
+    "label": "2013",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Space (Cassini, at Saturn)",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "The Day the Earth Smiled - PIA17172.jpg",
+    "credit": "Cassini / NASA/JPL",
+    "date": "19 Jul 2013",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 1493
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/The_Day_the_Earth_Smiled",
+    "more": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens"
+  },
+  "description": "On 19 July 2013 the Cassini spacecraft photographed Saturn and its rings with the Sun behind the planet, and Earth as a tiny dot beneath them. People on Earth were told in advance and invited to wave. It is one of very few pictures of Earth taken from the outer solar system.",
+  "v1": 88,
+  "wikidata": "Q16965810"
+}

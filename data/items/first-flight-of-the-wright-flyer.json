@@ -1,0 +1,36 @@
+{
+  "id": "first-flight-of-the-wright-flyer",
+  "title": "First Flight of the Wright Flyer",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1903,
+    "end": 1903,
+    "label": "1903",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Kill Devil Hills, North Carolina, USA",
+    "kind": "event",
+    "lat": 36.0144,
+    "lon": -75.668
+  },
+  "image": {
+    "commons": "First flight2.jpg",
+    "credit": "John T. Daniels (photo)",
+    "date": "17 Dec 1903",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2489
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Wright_brothers",
+    "more": "https://en.wikipedia.org/wiki/Wright_Flyer"
+  },
+  "description": "On 17 December 1903 at Kitty Hawk, North Carolina, Orville Wright flew for 12 seconds over 37 metres, the first controlled, sustained flight of a powered aeroplane; his brother Wilbur runs alongside. Only 66 years later, humans landed on the Moon.",
+  "v1": 50,
+  "wikidata": "Q35820"
+}

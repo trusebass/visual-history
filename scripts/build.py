@@ -1,0 +1,150 @@
+#!/usr/bin/env python3
+"""Build the website into public/.
+
+    validate data/items  →  make image sizes (only for new/changed items)  →  write
+    public/data/index.json + public/data/details/<id>.json  →  copy src/ to public/
+
+Run:  python3 scripts/build.py              (normal build)
+      python3 scripts/build.py --no-images  (skip image work; fast, for page edits)
+
+Images: the source for item <id> is cache/originals/<id>.<ext>. If it is missing, the
+build downloads it from Wikimedia Commons. Results are recorded in data/derived/images.json
+(committed), so a fresh clone does not need the originals unless an image changes.
+"""
+import shutil, subprocess, sys, time
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import CACHE, DATA, PUBLIC, ROOT, SRC, load_items, load_json, write_json, sort_key, keys
+
+SIZES = (400, 900, 2000)          # longest side in pixels
+QUALITY = {400: 72, 900: 76, 2000: 80}
+DERIVED = DATA / "derived" / "images.json"
+
+def run_validate():
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "validate.py")])
+    if r.returncode:
+        sys.exit("validate.py failed: fix the items above, then build again.")
+
+def find_original(it):
+    for p in sorted(CACHE.glob(it["id"] + ".*")):
+        if not p.name.endswith(".part"):
+            return p
+    return None
+
+def fetch_original(it):
+    from fetch_commons import commons_info, download
+    info = commons_info(it["image"]["commons"], thumb_width=3840)
+    if info["nonfree"]:
+        raise SystemExit(f"{it['id']}: Commons marks this file as non-free")
+    url = info["thumb"] if info.get("thumb") and info["width"] > 3840 else info["url"]
+    ext = Path(url.split("?")[0]).suffix.lower() or ".jpg"
+    if ext in (".svg", ".tif", ".tiff", ".pdf", ".djvu"):   # use Commons' rendered JPEG/PNG instead
+        url = info["thumb"]; ext = Path(url).suffix.lower()
+    print(f"  downloading {it['id']} from Commons …", flush=True)
+    return download(url, CACHE / (it["id"] + ext))
+
+def make_images(it, src):
+    from PIL import Image, ImageOps
+    Image.MAX_IMAGE_PIXELS = None                     # some scans are > 500 megapixels
+    out = PUBLIC / "img" / it["id"]; out.mkdir(parents=True, exist_ok=True)
+    with Image.open(src) as im:
+        if im.format == "JPEG":
+            im.draft("RGB", (2600, 2600))                # decode huge JPEGs at a reduced size: much faster
+        im = ImageOps.exif_transpose(im)
+        if im.mode in ("RGBA", "LA", "P"):
+            im = im.convert("RGBA"); bg = Image.new("RGB", im.size, (255, 255, 255))
+            bg.paste(im, mask=im.split()[-1]); im = bg
+        else:
+            im = im.convert("RGB")
+        w, h = im.size
+        for L in sorted(SIZES, reverse=True):
+            s = min(1, L / max(w, h))
+            im = im.resize((max(1, round(w * s)), max(1, round(h * s))), Image.LANCZOS) if s < 1 else im
+            im.save(out / f"{L}.webp", "WEBP", quality=QUALITY[L], method=5)
+            w2, h2 = im.size; w, h = w2, h2
+        small = im.resize((1, 1), Image.BOX).getpixel((0, 0))
+    ar = it["image"]["width"] / it["image"]["height"]
+    return {"commons": it["image"]["commons"], "ar": round(ar, 4),
+            "color": "%02x%02x%02x" % small, "src_bytes": src.stat().st_size}
+
+def images(items, skip):
+    derived = load_json(DERIVED) if DERIVED.exists() else {}
+    changed = False
+    for it in items:
+        meta = derived.get(it["id"])
+        done = meta and meta["commons"] == it["image"]["commons"] and all(
+            (PUBLIC / "img" / it["id"] / f"{L}.webp").exists() for L in SIZES)
+        if done or skip:
+            if not done:
+                print(f"  ! {it['id']}: images missing (skipped with --no-images)")
+            continue
+        src = find_original(it) or fetch_original(it)
+        t = time.time()
+        derived[it["id"]] = make_images(it, src); changed = True
+        print(f"  ✓ {it['id']}  ({time.time() - t:.1f}s)", flush=True)
+    ids = {it["id"] for it in items}
+    for k in [k for k in derived if k not in ids]:           # item removed → drop its images
+        del derived[k]; shutil.rmtree(PUBLIC / "img" / k, ignore_errors=True); changed = True
+    for d in (PUBLIC / "img").glob("*"):
+        if d.is_dir() and d.name not in ids:
+            shutil.rmtree(d)
+    if changed:
+        write_json(DERIVED, dict(sorted(derived.items())))
+    return derived
+
+INDEX_FIELDS = ["id", "t", "ty", "th", "rg", "y", "s", "e", "yl", "la", "lo", "ar", "col", "c"]
+
+def index_record(it, meta, T, R, TY):
+    d, p = it["date"], it["place"]
+    space = p.get("kind") == "space"
+    return [it["id"], it.get("short", it["title"]), TY.index(it["type"]), [T.index(t) for t in it["themes"]],
+            R.index(it["region"]), d.get("sort", d["start"]), d["start"], d["end"], d["label"],
+            None if space else round(p["lat"], 3), None if space else round(p["lon"], 3),
+            meta["ar"] if meta else round(it["image"]["width"] / it["image"]["height"], 4),
+            meta["color"] if meta else "dddddd", it["image"]["credit"]]
+
+def details_record(it):
+    im, L = it["image"], it["links"]
+    out = {"title": it["title"], "ds": it["description"], "d": im.get("date", ""), "lic": im["license"],
+           "src": "https://commons.wikimedia.org/wiki/File:" + im["commons"].replace(" ", "_"),
+           "place": it["place"]["name"]}
+    for k in ("event", "more"):
+        if L.get(k): out[k] = L[k]
+    for k in ("culture", "note"):
+        if it.get(k): out[k] = it[k]
+    return out
+
+def copy_src():
+    for p in SRC.rglob("*"):
+        if p.is_file() and p.name != ".DS_Store":
+            dst = PUBLIC / p.relative_to(SRC); dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(p, dst)
+
+def main():
+    skip = "--no-images" in sys.argv
+    t0 = time.time()
+    print("1/4 validate"); run_validate()
+    items = sorted((it for _, it in load_items()), key=sort_key)
+    print(f"2/4 images ({len(items)} items)"); derived = images(items, skip)
+    print("3/4 data")
+    T, R, TY = keys("themes"), keys("regions"), keys("types")
+    used_t = sorted({t for it in items for t in it["themes"]}, key=T.index)
+    index = {"fields": INDEX_FIELDS, "types": load_json(DATA / "types.json"), "themes": load_json(DATA / "themes.json"),
+             "regions": load_json(DATA / "regions.json"), "sizes": list(SIZES),
+             "items": [index_record(it, derived.get(it["id"]), T, R, TY) for it in items]}
+    write_json(PUBLIC / "data" / "index.json", index, compact=True)
+    det = PUBLIC / "data" / "details"
+    shutil.rmtree(det, ignore_errors=True)
+    for it in items:
+        write_json(det / f"{it['id']}.json", details_record(it), compact=True)
+    print("4/4 page")
+    for p in PUBLIC.glob("*"):                                 # clear old page files, keep img/ and data/
+        if p.name not in ("img", "data"):
+            shutil.rmtree(p) if p.is_dir() else p.unlink()
+    copy_src()
+    size = (PUBLIC / "data" / "index.json").stat().st_size
+    print(f"done in {time.time() - t0:.1f}s: {len(items)} items, index.json {size / 1024:.1f} KB "
+          f"({size / max(1, len(items)):.0f} B/item), themes in use: {', '.join(used_t)}")
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,36 @@
+{
+  "id": "tennis-court-oath",
+  "title": "The Tennis Court Oath",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1789,
+    "end": 1789,
+    "label": "1789",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Jeu de Paume, Versailles, France",
+    "kind": "event",
+    "lat": 48.801,
+    "lon": 2.1239
+  },
+  "image": {
+    "commons": "Jacques Louis David - Le serment du Jeu de Paume - Google Art Project.jpg",
+    "credit": "Jacques-Louis David",
+    "date": "1790–1792",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2099
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Tennis_Court_Oath",
+    "more": "https://en.wikipedia.org/wiki/The_Tennis_Court_Oath_(David)"
+  },
+  "description": "On 20 June 1789, locked out of their assembly hall, the deputies of France's Third Estate met in a nearby indoor tennis court and swore not to disband until France had a constitution. By defying the king's authority, the oath became one of the first acts of the French Revolution.",
+  "v1": 26,
+  "wikidata": "Q60022"
+}

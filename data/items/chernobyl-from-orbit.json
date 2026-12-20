@@ -1,0 +1,36 @@
+{
+  "id": "chernobyl-from-orbit",
+  "title": "Chernobyl from Orbit",
+  "type": "photo",
+  "themes": [
+    "disaster"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1986,
+    "end": 1986,
+    "label": "1986",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Chernobyl, Ukraine",
+    "kind": "event",
+    "lat": 51.3894,
+    "lon": 30.0992
+  },
+  "image": {
+    "commons": "SPOT-1-1986-05-01-Tchernobyl-PAN.jpg",
+    "credit": "SPOT-1 satellite / CNES",
+    "date": "1 May 1986",
+    "license": "Licence Ouverte",
+    "width": 1746,
+    "height": 1332
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+    "more": "https://en.wikipedia.org/wiki/Chernobyl_Nuclear_Power_Plant"
+  },
+  "description": "On 26 April 1986 reactor 4 of the Chernobyl nuclear power plant in Soviet Ukraine exploded during a safety test, spreading radioactive material across Europe. This French SPOT satellite image from 1 May was the first public picture of the damaged plant. It remains the worst nuclear accident in history.",
+  "v1": 76,
+  "wikidata": "Q486"
+}

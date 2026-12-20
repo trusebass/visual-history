@@ -1,0 +1,36 @@
+{
+  "id": "entry-of-mehmed-ii-into-constantinople",
+  "title": "Entry of Mehmed II into Constantinople",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1453,
+    "end": 1453,
+    "label": "1453",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Constantinople (Istanbul), Turkey",
+    "kind": "event",
+    "lat": 41.03,
+    "lon": 28.935
+  },
+  "image": {
+    "commons": "Benjamin-Constant-The Entry of Mahomet II into Constantinople-1876.jpg",
+    "credit": "Jean-Joseph Benjamin-Constant",
+    "date": "1876",
+    "license": "Public domain",
+    "width": 3150,
+    "height": 4126
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Fall_of_Constantinople",
+    "more": "https://en.wikipedia.org/wiki/Mehmed_II"
+  },
+  "description": "On 29 May 1453 the Ottoman army of Sultan Mehmed II captured Constantinople after a seven-week siege, ending the Byzantine Empire, the last remnant of the Roman Empire. The city, today's Istanbul, became the Ottoman capital, and the date is often used to mark the end of the Middle Ages.",
+  "v1": 13,
+  "wikidata": "Q160077"
+}

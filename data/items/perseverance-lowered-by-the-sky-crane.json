@@ -1,0 +1,34 @@
+{
+  "id": "perseverance-lowered-by-the-sky-crane",
+  "title": "Perseverance Lowered by the Sky Crane",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "global",
+  "date": {
+    "start": 2021,
+    "end": 2021,
+    "label": "2021",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Jezero crater, Mars",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "Perseverance sky crane (cropped).jpg",
+    "credit": "NASA/JPL-Caltech",
+    "date": "18 Feb 2021",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2627
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Perseverance_(rover)",
+    "more": "https://en.wikipedia.org/wiki/Mars_2020"
+  },
+  "description": "On 18 February 2021 NASA's Perseverance rover landed in Jezero Crater on Mars. A camera on the descent stage photographed the rover hanging on cables moments before touchdown, the first such picture of a landing on another planet. Perseverance collects rock samples to search for signs of ancient life.",
+  "v1": 92,
+  "wikidata": "Q87749354"
+}

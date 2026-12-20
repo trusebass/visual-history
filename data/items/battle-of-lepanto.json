@@ -1,0 +1,36 @@
+{
+  "id": "battle-of-lepanto",
+  "title": "Battle of Lepanto",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1571,
+    "end": 1571,
+    "label": "1571",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Gulf of Patras, off Nafpaktos, Greece",
+    "kind": "event",
+    "lat": 38.2,
+    "lon": 21.3
+  },
+  "image": {
+    "commons": "Battle of Lepanto 1571.jpg",
+    "credit": "Unknown painter",
+    "date": "late 16th century",
+    "license": "Public domain",
+    "width": 2500,
+    "height": 1341
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Lepanto",
+    "more": "https://en.wikipedia.org/wiki/Holy_League_(1571)"
+  },
+  "description": "On 7 October 1571 the fleet of the Holy League, led by Spain, Venice and the Papacy, defeated the Ottoman navy near Lepanto in Greece. It was one of the largest naval battles ever fought with oared galleys and halted Ottoman naval expansion in the western Mediterranean.",
+  "v1": 17,
+  "wikidata": "Q165425"
+}

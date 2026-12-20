@@ -1,0 +1,36 @@
+{
+  "id": "surrender-of-lord-cornwallis",
+  "title": "Surrender of Lord Cornwallis",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1781,
+    "end": 1781,
+    "label": "1781",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Yorktown, Virginia, USA",
+    "kind": "event",
+    "lat": 37.2308,
+    "lon": -76.5025
+  },
+  "image": {
+    "commons": "Surrender of Lord Cornwallis.jpg",
+    "credit": "John Trumbull",
+    "date": "1820",
+    "license": "Public domain",
+    "width": 3000,
+    "height": 1978
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Siege_of_Yorktown",
+    "more": "https://en.wikipedia.org/wiki/Surrender_of_Lord_Cornwallis"
+  },
+  "description": "In October 1781 the British army of Lord Cornwallis surrendered at Yorktown, Virginia, to American and French forces after a three-week siege. It was the last major battle of the American Revolutionary War and pushed Britain to negotiate; it recognised American independence in 1783.",
+  "v1": 25,
+  "wikidata": "Q459447"
+}

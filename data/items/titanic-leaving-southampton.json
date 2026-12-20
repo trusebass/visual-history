@@ -1,0 +1,36 @@
+{
+  "id": "titanic-leaving-southampton",
+  "title": "Titanic Leaving Southampton",
+  "type": "photo",
+  "themes": [
+    "disaster"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1912,
+    "end": 1912,
+    "label": "1912",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Southampton, England",
+    "kind": "event",
+    "lat": 50.8998,
+    "lon": -1.4043
+  },
+  "image": {
+    "commons": "Titanic leaving Southampton.png",
+    "credit": "Unknown photographer",
+    "date": "10 Apr 1912",
+    "license": "Public domain",
+    "width": 2732,
+    "height": 1640
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "more": "https://en.wikipedia.org/wiki/Titanic"
+  },
+  "description": "On 10 April 1912 the Titanic, then the largest ship in the world, left Southampton on her maiden voyage. Five days later she struck an iceberg and sank; about 1,500 people died. The disaster led to the first international rules for safety at sea, including enough lifeboats for everyone on board.",
+  "v1": 52,
+  "wikidata": "Q2577588"
+}

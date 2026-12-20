@@ -1,0 +1,36 @@
+{
+  "id": "landing-of-columbus",
+  "title": "Landing of Columbus",
+  "type": "art",
+  "themes": [
+    "exploration"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1492,
+    "end": 1492,
+    "label": "1492",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Guanahani (San Salvador Island), Bahamas",
+    "kind": "event",
+    "lat": 24.05,
+    "lon": -74.5
+  },
+  "image": {
+    "commons": "Landing of Columbus (2) (cropped).jpg",
+    "credit": "John Vanderlyn",
+    "date": "1847",
+    "license": "Public domain",
+    "width": 2968,
+    "height": 1971
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
+    "more": "https://en.wikipedia.org/wiki/Landing_of_Columbus"
+  },
+  "description": "On 12 October 1492 Christopher Columbus landed on an island in the Bahamas, believing he had reached Asia. His voyages began lasting contact between Europe and the Americas, bringing global trade and exchange but also conquest, epidemics and the devastation of Indigenous peoples.",
+  "v1": 14,
+  "wikidata": "Q18578423"
+}

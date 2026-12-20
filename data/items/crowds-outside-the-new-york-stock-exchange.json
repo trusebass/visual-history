@@ -1,0 +1,36 @@
+{
+  "id": "crowds-outside-the-new-york-stock-exchange",
+  "title": "Crowds outside the New York Stock Exchange",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1929,
+    "end": 1929,
+    "label": "1929",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Wall Street, New York, USA",
+    "kind": "event",
+    "lat": 40.7069,
+    "lon": -74.0113
+  },
+  "image": {
+    "commons": "Crowds gathering outside New York Stock Exchange.jpg",
+    "credit": "Unknown photographer",
+    "date": "Oct 1929",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1512
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+    "more": "https://en.wikipedia.org/wiki/Great_Depression"
+  },
+  "description": "In October 1929 share prices on the New York Stock Exchange collapsed, with panic selling on Black Thursday (24 October) and Black Tuesday (29 October) as crowds gathered on Wall Street. The crash marked the start of the Great Depression, the worst economic downturn in the history of the industrialised world.",
+  "v1": 57,
+  "wikidata": "Q201684"
+}

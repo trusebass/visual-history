@@ -1,0 +1,36 @@
+{
+  "id": "dust-storm-approaching-stratford-texas",
+  "title": "Dust Storm Approaching Stratford, Texas",
+  "type": "photo",
+  "themes": [
+    "disaster"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1935,
+    "end": 1935,
+    "label": "1935",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Stratford, Texas, USA",
+    "kind": "event",
+    "lat": 36.3364,
+    "lon": -102.0716
+  },
+  "image": {
+    "commons": "Dust storm approaching Stratford, Texas.jpg",
+    "credit": "NOAA George E. Marsh Album",
+    "date": "18 Apr 1935",
+    "license": "Public domain",
+    "width": 3248,
+    "height": 2028
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Dust_Bowl",
+    "more": "https://en.wikipedia.org/wiki/Great_Depression"
+  },
+  "description": "In the 1930s drought and over-ploughed soil on the US Great Plains led to enormous dust storms, known as the Dust Bowl. This one reached Stratford, Texas, on 18 April 1935. Hundreds of thousands of people left the region, and the crisis led to new ways of protecting soil.",
+  "v1": 59,
+  "wikidata": "Q726501"
+}

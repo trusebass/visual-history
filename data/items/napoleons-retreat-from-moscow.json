@@ -1,0 +1,36 @@
+{
+  "id": "napoleons-retreat-from-moscow",
+  "title": "Napoleon's Retreat from Moscow",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1812,
+    "end": 1812,
+    "label": "1812",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Old Smolensk Road (Vyazma), Russia",
+    "kind": "event",
+    "lat": 55.21,
+    "lon": 34.29
+  },
+  "image": {
+    "commons": "Napoleons retreat from Moscow by Adolph Northen.jpg",
+    "credit": "Adolph Northen",
+    "date": "1851",
+    "license": "Public domain",
+    "width": 1000,
+    "height": 762
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
+    "more": "https://en.wikipedia.org/wiki/Napoleon"
+  },
+  "description": "In 1812 Napoleon invaded Russia with an army of around half a million men. After taking a burned and abandoned Moscow, he retreated through the winter, and his army was destroyed by cold, hunger and constant attacks. The catastrophe broke his power in Europe.",
+  "v1": 34,
+  "wikidata": "Q179250"
+}

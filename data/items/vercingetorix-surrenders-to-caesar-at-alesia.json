@@ -1,0 +1,36 @@
+{
+  "id": "vercingetorix-surrenders-to-caesar-at-alesia",
+  "title": "Vercingetorix Surrenders to Caesar at Alesia",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": -52,
+    "end": -52,
+    "label": "52 BC",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Alesia (Alise-Sainte-Reine), France",
+    "kind": "event",
+    "lat": 47.5372,
+    "lon": 4.5003
+  },
+  "image": {
+    "commons": "Lionel Royer - Vercingetorix Throwing down His Weapons at the feet of Julius Caesar.jpg",
+    "credit": "Lionel Royer",
+    "date": "1899",
+    "license": "Public domain",
+    "width": 2204,
+    "height": 1469
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Alesia",
+    "more": "https://en.wikipedia.org/wiki/Vercingetorix"
+  },
+  "description": "After the siege of Alesia in 52 BC, the Gallic leader Vercingetorix surrendered to Julius Caesar. His defeat ended organised Gallic resistance and completed Rome's conquest of Gaul. In 19th-century France he was rediscovered as a national hero.",
+  "v1": 5,
+  "wikidata": "Q131386"
+}

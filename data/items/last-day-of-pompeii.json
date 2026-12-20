@@ -1,0 +1,36 @@
+{
+  "id": "last-day-of-pompeii",
+  "title": "The Last Day of Pompeii",
+  "type": "art",
+  "themes": [
+    "disaster"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 79,
+    "end": 79,
+    "label": "79 AD",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Pompeii, Italy",
+    "kind": "event",
+    "lat": 40.7486,
+    "lon": 14.4847
+  },
+  "image": {
+    "commons": "Karl Brullov - The Last Day of Pompeii - Google Art Project.jpg",
+    "credit": "Karl Bryullov",
+    "date": "1830–1833",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2696
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Eruption_of_Mount_Vesuvius_in_79_AD",
+    "more": "https://en.wikipedia.org/wiki/The_Last_Day_of_Pompeii"
+  },
+  "description": "In 79 AD Mount Vesuvius erupted and buried the Roman towns of Pompeii and Herculaneum under ash and pumice. Thousands died, but the towns were preserved almost intact, giving archaeologists an unmatched snapshot of everyday Roman life. Bryullov painted the scene after visiting the excavations.",
+  "v1": 7,
+  "wikidata": "Q2411998"
+}

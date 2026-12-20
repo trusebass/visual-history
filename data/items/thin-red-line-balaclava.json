@@ -1,0 +1,36 @@
+{
+  "id": "thin-red-line-balaclava",
+  "title": "The Thin Red Line (Balaclava)",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1854,
+    "end": 1854,
+    "label": "1854",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Balaklava, Crimea",
+    "kind": "event",
+    "lat": 44.5718,
+    "lon": 33.5731
+  },
+  "image": {
+    "commons": "Robert Gibb - The Thin Red Line.jpg",
+    "credit": "Robert Gibb",
+    "date": "1881",
+    "license": "Public domain",
+    "width": 2000,
+    "height": 992
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Balaclava",
+    "more": "https://en.wikipedia.org/wiki/Thin_Red_Line_(Battle_of_Balaclava)"
+  },
+  "description": "At the Battle of Balaclava in 1854, during the Crimean War, the 93rd Highlanders, a line of Scottish infantry, held their ground against a charge of Russian cavalry. A war correspondent described them as a thin red streak, and the thin red line became an expression for a small force that holds out against the odds.",
+  "v1": 41,
+  "wikidata": "Q464512"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "leif-erikson-discovers-america",
+  "title": "Leif Erikson Discovers America",
+  "type": "art",
+  "themes": [
+    "exploration"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1000,
+    "end": 1000,
+    "label": "c. 1000",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "L'Anse aux Meadows, Newfoundland, Canada",
+    "kind": "event",
+    "lat": 51.5958,
+    "lon": -55.5331
+  },
+  "image": {
+    "commons": "Leif Erikson Discovers America Hans Dahl.jpg",
+    "credit": "Hans Dahl",
+    "date": "",
+    "license": "Public domain",
+    "width": 1440,
+    "height": 945
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Norse_colonization_of_North_America",
+    "more": "https://en.wikipedia.org/wiki/Leif_Erikson"
+  },
+  "description": "Around the year 1000 the Norse explorer Leif Erikson sailed west from Greenland and reached a land he called Vinland, in North America. The remains of a Norse settlement at L'Anse aux Meadows in Newfoundland confirm that Europeans reached the Americas almost five centuries before Columbus.",
+  "v1": 8,
+  "wikidata": "Q582948"
+}

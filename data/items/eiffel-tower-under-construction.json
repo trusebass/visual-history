@@ -1,0 +1,36 @@
+{
+  "id": "eiffel-tower-under-construction",
+  "title": "The Eiffel Tower under Construction",
+  "type": "photo",
+  "themes": [
+    "science"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1888,
+    "end": 1888,
+    "label": "1888",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Champ de Mars, Paris, France",
+    "kind": "made",
+    "lat": 48.8583,
+    "lon": 2.2945
+  },
+  "image": {
+    "commons": "Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+    "credit": "Louis-Émile Durandelle",
+    "date": "1888",
+    "license": "Public domain",
+    "width": 3277,
+    "height": 4169
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Exposition_Universelle_(1889)",
+    "more": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  },
+  "description": "The Eiffel Tower was built in about two years as the entrance to the 1889 World's Fair in Paris, held for the centenary of the French Revolution. At 300 metres it was the tallest structure in the world until 1930. This photograph shows it in 1888, halfway up.",
+  "v1": 48,
+  "wikidata": "Q957317"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "a-man-on-the-moon-apollo-11",
+  "title": "A Man on the Moon (Apollo 11)",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "global",
+  "date": {
+    "start": 1969,
+    "end": 1969,
+    "label": "1969",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Sea of Tranquillity, Moon",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "A Man on the Moon, AS11-40-5903 (cropped).jpg",
+    "credit": "Neil Armstrong (photo)",
+    "date": "20 Jul 1969",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 3885
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Apollo_11",
+    "more": "https://en.wikipedia.org/wiki/Moon_landing"
+  },
+  "description": "On 20 July 1969 Apollo 11 landed on the Moon, the first time humans walked on another world. Neil Armstrong took this photograph of Buzz Aldrin; Armstrong and the lunar module are reflected in Aldrin's visor.",
+  "v1": 71,
+  "wikidata": "Q43653"
+}

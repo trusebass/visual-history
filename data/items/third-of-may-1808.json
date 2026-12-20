@@ -1,0 +1,36 @@
+{
+  "id": "third-of-may-1808",
+  "title": "The Third of May 1808",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1808,
+    "end": 1808,
+    "label": "1808",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Príncipe Pío hill, Madrid, Spain",
+    "kind": "event",
+    "lat": 40.4213,
+    "lon": -3.7206
+  },
+  "image": {
+    "commons": "El Tres de Mayo, by Francisco de Goya, from Prado thin black margin.jpg",
+    "credit": "Francisco Goya",
+    "date": "1814",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2966
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Dos_de_Mayo_Uprising",
+    "more": "https://en.wikipedia.org/wiki/The_Third_of_May_1808"
+  },
+  "description": "On 2 May 1808 the people of Madrid rose against the French occupation; the next day French troops shot hundreds of the rebels. Goya's firing squad facing a man with raised arms is one of the first great anti-war images, showing war from the side of its victims.",
+  "v1": 33,
+  "wikidata": "Q181146"
+}

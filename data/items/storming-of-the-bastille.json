@@ -1,0 +1,36 @@
+{
+  "id": "storming-of-the-bastille",
+  "title": "Storming of the Bastille",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1789,
+    "end": 1789,
+    "label": "1789",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Bastille, Paris, France",
+    "kind": "event",
+    "lat": 48.8531,
+    "lon": 2.3692
+  },
+  "image": {
+    "commons": "Anonymous - Prise de la Bastille.jpg",
+    "credit": "Unknown painter",
+    "date": "c. 1789",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 3028
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille",
+    "more": "https://en.wikipedia.org/wiki/French_Revolution"
+  },
+  "description": "On 14 July 1789 crowds in Paris stormed the Bastille, a royal fortress and prison that stood for the king's arbitrary power. Its fall showed the people of Paris taking up arms for the Revolution. 14 July is France's national day.",
+  "v1": 27,
+  "wikidata": "Q6539"
+}

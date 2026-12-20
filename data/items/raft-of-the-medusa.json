@@ -1,0 +1,36 @@
+{
+  "id": "raft-of-the-medusa",
+  "title": "The Raft of the Medusa",
+  "type": "art",
+  "themes": [
+    "disaster"
+  ],
+  "region": "west-africa",
+  "date": {
+    "start": 1816,
+    "end": 1816,
+    "label": "1816",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Bank of Arguin, off Mauritania",
+    "kind": "event",
+    "lat": 19.9,
+    "lon": -16.75
+  },
+  "image": {
+    "commons": "JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre, 1818-19).jpg",
+    "credit": "Théodore Géricault",
+    "date": "1818–1819",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2621
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/French_frigate_M%C3%A9duse_(1810)",
+    "more": "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa"
+  },
+  "description": "In 1816 the French frigate Méduse ran aground off West Africa. About 150 people were set adrift on a makeshift raft; after 13 days of starvation, violence and cannibalism, only 15 were rescued. The captain owed his post to political favour, and Géricault's huge painting turned the scandal into a political statement.",
+  "v1": 36,
+  "wikidata": "Q1572828"
+}

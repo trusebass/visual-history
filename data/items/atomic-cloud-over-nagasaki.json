@@ -1,0 +1,36 @@
+{
+  "id": "atomic-cloud-over-nagasaki",
+  "title": "Atomic Cloud over Nagasaki",
+  "type": "photo",
+  "themes": [
+    "war"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1945,
+    "end": 1945,
+    "label": "1945",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Nagasaki, Japan",
+    "kind": "event",
+    "lat": 32.7737,
+    "lon": 129.8636
+  },
+  "image": {
+    "commons": "Nagasakibomb.jpg",
+    "credit": "Charles Levy",
+    "date": "9 Aug 1945",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 2294
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+    "more": "https://en.wikipedia.org/wiki/Fat_Man"
+  },
+  "description": "On 9 August 1945, three days after Hiroshima, the United States dropped an atomic bomb on Nagasaki, killing tens of thousands of people. Japan announced its surrender six days later, ending the Second World War. These two bombs remain the only nuclear weapons ever used in war.",
+  "v1": 64,
+  "wikidata": "Q488"
+}

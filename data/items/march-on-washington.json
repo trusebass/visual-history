@@ -1,0 +1,36 @@
+{
+  "id": "march-on-washington",
+  "title": "March on Washington",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1963,
+    "end": 1963,
+    "label": "1963",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Lincoln Memorial, Washington, D.C., USA",
+    "kind": "event",
+    "lat": 38.8893,
+    "lon": -77.0502
+  },
+  "image": {
+    "commons": "March on Washington - Reflecting Pool.jpg",
+    "credit": "US National Archives",
+    "date": "28 Aug 1963",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 3208
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/March_on_Washington_for_Jobs_and_Freedom",
+    "more": "https://en.wikipedia.org/wiki/Civil_rights_movement"
+  },
+  "description": "On 28 August 1963 about 250,000 people gathered in Washington, D.C., for the March on Washington for Jobs and Freedom, where Martin Luther King Jr. gave his I Have a Dream speech. It built support for the Civil Rights Act of 1964 and the Voting Rights Act of 1965.",
+  "v1": 69,
+  "wikidata": "Q1128871"
+}

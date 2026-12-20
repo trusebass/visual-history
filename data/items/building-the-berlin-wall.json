@@ -1,0 +1,36 @@
+{
+  "id": "building-the-berlin-wall",
+  "title": "Building the Berlin Wall",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1961,
+    "end": 1961,
+    "label": "1961",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Berlin, Germany",
+    "kind": "event",
+    "lat": 52.5044,
+    "lon": 13.4411
+  },
+  "image": {
+    "commons": "Bundesarchiv Bild 173-1321, Berlin, Mauerbau.jpg",
+    "credit": "Bundesarchiv",
+    "date": "Aug 1961",
+    "license": "CC BY-SA 3.0 de",
+    "width": 797,
+    "height": 541
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Berlin_Wall",
+    "more": "https://en.wikipedia.org/wiki/Cold_War"
+  },
+  "description": "On 13 August 1961 East Germany sealed the border in Berlin and began building a wall to stop its citizens fleeing to the West. For 28 years the Berlin Wall divided the city and stood as the symbol of a Europe divided by the Cold War.",
+  "v1": 68,
+  "wikidata": "Q5086"
+}

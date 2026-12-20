@@ -1,0 +1,36 @@
+{
+  "id": "defence-of-rorkes-drift",
+  "title": "The Defence of Rorke's Drift",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "southern-africa",
+  "date": {
+    "start": 1879,
+    "end": 1879,
+    "label": "1879",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Rorke's Drift, KwaZulu-Natal, South Africa",
+    "kind": "event",
+    "lat": -28.358,
+    "lon": 30.5366
+  },
+  "image": {
+    "commons": "Elizabeth Southerden Butler, Lady Butler (1846-1933) - The Defence of Rorke's Drift - RCIN 405897 - Royal Collection.jpg",
+    "credit": "Elizabeth Thompson, Lady Butler",
+    "date": "1880",
+    "license": "Public domain",
+    "width": 2250,
+    "height": 1244
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Rorke's_Drift",
+    "more": "https://en.wikipedia.org/wiki/The_Defence_of_Rorke's_Drift"
+  },
+  "description": "In January 1879, during the Anglo-Zulu War, about 150 British and colonial soldiers defended the mission station at Rorke's Drift for a night and a day against several thousand Zulu warriors. The defence came hours after the British disaster at Isandlwana and was celebrated in Britain.",
+  "v1": 47,
+  "wikidata": "Q1123353"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "proclamation-of-the-german-empire",
+  "title": "Proclamation of the German Empire",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1871,
+    "end": 1871,
+    "label": "1871",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Hall of Mirrors, Versailles, France",
+    "kind": "event",
+    "lat": 48.8049,
+    "lon": 2.1204
+  },
+  "image": {
+    "commons": "A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg",
+    "credit": "Anton von Werner",
+    "date": "1885",
+    "license": "Public domain",
+    "width": 1482,
+    "height": 1097
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Proclamation_of_the_German_Empire",
+    "more": "https://en.wikipedia.org/wiki/Unification_of_Germany"
+  },
+  "description": "On 18 January 1871, at the end of the Franco-Prussian War, King Wilhelm I of Prussia was proclaimed German Emperor in the Hall of Mirrors at Versailles. The German states were united into one empire under Prussian leadership; staging it in the palace of defeated France deepened French resentment.",
+  "v1": 46,
+  "wikidata": "Q10354157"
+}

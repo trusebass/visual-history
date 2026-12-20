@@ -1,0 +1,35 @@
+{
+  "id": "first-image-of-a-black-hole-m87",
+  "title": "First Image of a Black Hole (M87*)",
+  "type": "photo",
+  "themes": [
+    "space",
+    "science"
+  ],
+  "region": "global",
+  "date": {
+    "start": 2019,
+    "end": 2019,
+    "label": "2019",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Space (Event Horizon Telescope, worldwide)",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "Black hole - Messier 87 crop max res.jpg",
+    "credit": "Event Horizon Telescope",
+    "date": "10 Apr 2019",
+    "license": "CC BY 4.0",
+    "width": 3840,
+    "height": 3840
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+    "more": "https://en.wikipedia.org/wiki/Messier_87"
+  },
+  "description": "On 10 April 2019 the Event Horizon Telescope, a network of radio telescopes around the globe acting as one Earth-sized telescope, released the first image of a black hole: the dark shadow of the giant black hole at the centre of the galaxy M87, surrounded by a ring of glowing gas.",
+  "v1": 90,
+  "wikidata": "Q3944788"
+}

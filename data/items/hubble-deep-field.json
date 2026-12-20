@@ -1,0 +1,35 @@
+{
+  "id": "hubble-deep-field",
+  "title": "Hubble Deep Field",
+  "type": "photo",
+  "themes": [
+    "space",
+    "science"
+  ],
+  "region": "global",
+  "date": {
+    "start": 1995,
+    "end": 1995,
+    "label": "1995",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Space (Hubble Space Telescope)",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "HubbleDeepField.800px.jpg",
+    "credit": "NASA / STScI",
+    "date": "1995",
+    "license": "Public domain",
+    "width": 1920,
+    "height": 1881
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Hubble_Deep_Field",
+    "more": "https://en.wikipedia.org/wiki/Hubble_Space_Telescope"
+  },
+  "description": "In December 1995 the Hubble Space Telescope stared for ten days at a patch of sky that looked empty, about the size of a grain of sand held at arm's length. It revealed around 3,000 galaxies, some seen as they were billions of years ago, showing how vast the universe is.",
+  "v1": 80,
+  "wikidata": "Q741255"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "hannibal-and-his-army-crossing-the-alps",
+  "title": "Hannibal and his Army Crossing the Alps",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": -218,
+    "end": -218,
+    "label": "218 BC",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Western Alps (exact pass uncertain)",
+    "kind": "event",
+    "lat": 45.6803,
+    "lon": 6.8839
+  },
+  "image": {
+    "commons": "Joseph Mallord William Turner 081.jpg",
+    "credit": "J. M. W. Turner",
+    "date": "1810–1812",
+    "license": "Public domain",
+    "width": 1536,
+    "height": 942
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Hannibal's_crossing_of_the_Alps",
+    "more": "https://en.wikipedia.org/wiki/Snow_Storm:_Hannibal_and_his_Army_Crossing_the_Alps"
+  },
+  "description": "In 218 BC the Carthaginian general Hannibal led his army, including war elephants, over the Alps to invade Italy during the Second Punic War against Rome. The crossing became legendary for its daring. Turner turns it into a storm that seems about to swallow the army.",
+  "v1": 4,
+  "wikidata": "Q1337302"
+}

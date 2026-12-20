@@ -1,0 +1,36 @@
+{
+  "id": "surrender-of-breda",
+  "title": "The Surrender of Breda",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1625,
+    "end": 1625,
+    "label": "1625",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Breda, Netherlands",
+    "kind": "event",
+    "lat": 51.5833,
+    "lon": 4.7833
+  },
+  "image": {
+    "commons": "Velazquez-The Surrender of Breda.jpg",
+    "credit": "Diego Velázquez",
+    "date": "c. 1635",
+    "license": "Public domain",
+    "width": 3051,
+    "height": 2516
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Siege_of_Breda_(1624)",
+    "more": "https://en.wikipedia.org/wiki/The_Surrender_of_Breda"
+  },
+  "description": "In 1625, after a siege of about ten months, the Dutch city of Breda surrendered to the Spanish army of Ambrogio Spinola during the Eighty Years' War. Velázquez shows Spinola receiving the city's keys and stopping the Dutch commander from kneeling, a rare image of respect between enemies.",
+  "v1": 18,
+  "wikidata": "Q431488"
+}

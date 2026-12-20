@@ -1,0 +1,36 @@
+{
+  "id": "july-days-on-nevsky-prospect",
+  "title": "July Days on Nevsky Prospect",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1917,
+    "end": 1917,
+    "label": "1917",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Nevsky Prospect, Petrograd (Saint Petersburg), Russia",
+    "kind": "event",
+    "lat": 59.9343,
+    "lon": 30.3351
+  },
+  "image": {
+    "commons": "19170704 Riot on Nevsky prosp Petrograd.jpg",
+    "credit": "Viktor Bulla",
+    "date": "4 Jul 1917",
+    "license": "Public domain",
+    "width": 1828,
+    "height": 1188
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/July_Days",
+    "more": "https://en.wikipedia.org/wiki/Russian_Revolution"
+  },
+  "description": "On 4 July 1917 in Petrograd, government troops opened fire on demonstrators demanding all power to the Soviets, and the crowd on Nevsky Prospect scattered. The July Days were put down, but four months later the Bolsheviks seized power in the October Revolution.",
+  "v1": 55,
+  "wikidata": "Q1322251"
+}

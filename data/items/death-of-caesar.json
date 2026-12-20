@@ -1,0 +1,36 @@
+{
+  "id": "death-of-caesar",
+  "title": "The Death of Caesar",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": -44,
+    "end": -44,
+    "label": "44 BC",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Theatre of Pompey, Rome, Italy",
+    "kind": "event",
+    "lat": 41.8953,
+    "lon": 12.4769
+  },
+  "image": {
+    "commons": "Jean-Léon Gérôme - The Death of Caesar - Walters 37884.jpg",
+    "credit": "Jean-Léon Gérôme",
+    "date": "1859–1867",
+    "license": "Public domain",
+    "width": 1798,
+    "height": 1057
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Assassination_of_Julius_Caesar",
+    "more": "https://en.wikipedia.org/wiki/The_Death_of_Caesar_(G%C3%A9r%C3%B4me)"
+  },
+  "description": "On the Ides of March 44 BC, a group of senators stabbed Julius Caesar to death, fearing he would make himself king. Instead of saving the Republic, the murder set off civil wars that ended with Caesar's heir Octavian becoming Rome's first emperor, Augustus.",
+  "v1": 6,
+  "wikidata": "Q1025466"
+}

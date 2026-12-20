@@ -1,0 +1,36 @@
+{
+  "id": "sputnik-1",
+  "title": "Sputnik 1",
+  "type": "photo",
+  "themes": [
+    "space"
+  ],
+  "region": "central-asia",
+  "date": {
+    "start": 1957,
+    "end": 1957,
+    "label": "1957",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Baikonur Cosmodrome, Kazakhstan (launch site)",
+    "kind": "event",
+    "lat": 45.92,
+    "lon": 63.342
+  },
+  "image": {
+    "commons": "Sputnik asm.jpg",
+    "credit": "NSSDC / NASA",
+    "date": "4 Oct 1957",
+    "license": "Public domain",
+    "width": 1094,
+    "height": 896
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Sputnik_1",
+    "more": "https://en.wikipedia.org/wiki/Space_Race"
+  },
+  "description": "On 4 October 1957 the Soviet Union launched Sputnik 1, the first artificial satellite, a metal sphere 58 cm across that broadcast simple radio beeps. Its launch shocked the United States and started the Space Race, leading to the founding of NASA in 1958.",
+  "v1": 67,
+  "wikidata": "Q80811"
+}

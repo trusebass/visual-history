@@ -1,0 +1,37 @@
+{
+  "id": "eclipse-plate-confirming-general-relativity",
+  "title": "Eclipse Plate Confirming General Relativity",
+  "type": "photo",
+  "themes": [
+    "science",
+    "space"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1919,
+    "end": 1919,
+    "label": "1919",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Sobral, Brazil",
+    "kind": "made",
+    "lat": -3.6886,
+    "lon": -40.3497
+  },
+  "image": {
+    "commons": "1919 eclipse negative.jpg",
+    "credit": "Frank Dyson & Arthur Eddington",
+    "date": "29 May 1919",
+    "license": "Public domain",
+    "width": 700,
+    "height": 899
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Eddington_experiment",
+    "more": "https://en.wikipedia.org/wiki/Tests_of_general_relativity"
+  },
+  "description": "During a total solar eclipse in May 1919, British expeditions organised by Frank Dyson and Arthur Eddington photographed the stars near the darkened Sun. The stars appeared shifted by the amount Einstein's general theory of relativity predicted for light bent by gravity. The result made Einstein world-famous.",
+  "v1": 56,
+  "wikidata": "Q65041294"
+}

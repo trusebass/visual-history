@@ -1,0 +1,36 @@
+{
+  "id": "valley-of-the-shadow-of-death",
+  "title": "The Valley of the Shadow of Death",
+  "type": "photo",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1855,
+    "end": 1855,
+    "label": "1855",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Near Sevastopol, Crimea",
+    "kind": "made",
+    "lat": 44.556,
+    "lon": 33.65
+  },
+  "image": {
+    "commons": "Valley of the shadow of death.jpg",
+    "credit": "Roger Fenton",
+    "date": "1855",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2942
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Crimean_War",
+    "more": "https://en.wikipedia.org/wiki/Roger_Fenton"
+  },
+  "description": "Roger Fenton was sent to photograph the Crimean War in 1855, making him one of the first war photographers. This empty road scattered with cannonballs is one of the earliest photographs of a battlefield; the dead could not be shown, so the landscape speaks for them.",
+  "v1": 42,
+  "wikidata": "Q254106"
+}

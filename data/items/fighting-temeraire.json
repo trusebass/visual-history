@@ -1,0 +1,36 @@
+{
+  "id": "fighting-temeraire",
+  "title": "The Fighting Temeraire",
+  "type": "art",
+  "themes": [
+    "science"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1838,
+    "end": 1838,
+    "label": "1838",
+    "precision": "year"
+  },
+  "place": {
+    "name": "River Thames, Rotherhithe, London",
+    "kind": "event",
+    "lat": 51.5005,
+    "lon": -0.0511
+  },
+  "image": {
+    "commons": "The Fighting Temeraire, JMW Turner, National Gallery.jpg",
+    "credit": "J. M. W. Turner",
+    "date": "1839",
+    "license": "Public domain",
+    "width": 3840,
+    "height": 2853
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/HMS_Temeraire_(1798)",
+    "more": "https://en.wikipedia.org/wiki/The_Fighting_Temeraire"
+  },
+  "description": "In 1838 the warship Temeraire, which had fought at Trafalgar, was towed up the Thames by a steam tug to be broken up. Turner turned it into an image of the end of the age of sail and the arrival of steam. In 2005 it was voted Britain's favourite painting.",
+  "v1": 39,
+  "wikidata": "Q1565509"
+}

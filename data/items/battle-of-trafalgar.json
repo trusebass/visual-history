@@ -1,0 +1,36 @@
+{
+  "id": "battle-of-trafalgar",
+  "title": "The Battle of Trafalgar",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1805,
+    "end": 1805,
+    "label": "1805",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Off Cape Trafalgar, Spain",
+    "kind": "event",
+    "lat": 36.25,
+    "lon": -6.2
+  },
+  "image": {
+    "commons": "Turner, The Battle of Trafalgar (1822).jpg",
+    "credit": "J. M. W. Turner",
+    "date": "1822–1824",
+    "license": "Public domain",
+    "width": 1800,
+    "height": 1269
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Trafalgar",
+    "more": "https://en.wikipedia.org/wiki/The_Battle_of_Trafalgar_(Turner)"
+  },
+  "description": "On 21 October 1805 the British fleet under Admiral Nelson defeated the combined French and Spanish fleets off Cape Trafalgar, in southern Spain; Nelson was killed during the battle. The victory ended Napoleon's plans to invade Britain and secured British command of the seas for a century.",
+  "v1": 32,
+  "wikidata": "Q171416"
+}

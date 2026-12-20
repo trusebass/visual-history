@@ -1,0 +1,35 @@
+{
+  "id": "sagittarius-a-the-milky-ways-black-hole",
+  "title": "Sagittarius A*, the Milky Way's Black Hole",
+  "type": "photo",
+  "themes": [
+    "space",
+    "science"
+  ],
+  "region": "global",
+  "date": {
+    "start": 2022,
+    "end": 2022,
+    "label": "2022",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Space (Event Horizon Telescope, worldwide)",
+    "kind": "space"
+  },
+  "image": {
+    "commons": "Sag A*.jpg",
+    "credit": "Event Horizon Telescope",
+    "date": "12 May 2022",
+    "license": "CC BY 4.0",
+    "width": 3840,
+    "height": 3840
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Sagittarius_A%2A",
+    "more": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope"
+  },
+  "description": "In May 2022 the Event Horizon Telescope released the first image of Sagittarius A*, the giant black hole at the centre of our own galaxy, about 27,000 light-years away and around four million times the mass of the Sun.",
+  "v1": 95,
+  "wikidata": "Q237284"
+}

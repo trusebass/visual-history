@@ -1,0 +1,19 @@
+[
+  { "key": "north-africa",   "label": "North Africa & Nile",       "continent": "Africa" },
+  { "key": "west-africa",    "label": "West Africa",               "continent": "Africa" },
+  { "key": "east-africa",    "label": "East Africa & Horn",        "continent": "Africa" },
+  { "key": "central-africa", "label": "Central Africa",            "continent": "Africa" },
+  { "key": "southern-africa","label": "Southern Africa",           "continent": "Africa" },
+  { "key": "west-asia",      "label": "West Asia & Mesopotamia",   "continent": "Asia" },
+  { "key": "central-asia",   "label": "Central Asia & Steppe",     "continent": "Asia" },
+  { "key": "south-asia",     "label": "South Asia",                "continent": "Asia" },
+  { "key": "east-asia",      "label": "East Asia",                 "continent": "Asia" },
+  { "key": "southeast-asia", "label": "Southeast Asia",            "continent": "Asia" },
+  { "key": "europe",         "label": "Europe",                    "continent": "Europe" },
+  { "key": "north-america",  "label": "North America",             "continent": "Americas" },
+  { "key": "mesoamerica",    "label": "Mesoamerica & Caribbean",   "continent": "Americas" },
+  { "key": "south-america",  "label": "South America",             "continent": "Americas" },
+  { "key": "oceania",        "label": "Oceania & Pacific",         "continent": "Oceania" },
+  { "key": "australia",      "label": "Australia",                 "continent": "Oceania" },
+  { "key": "global",         "label": "Global & Space",            "continent": "Global" }
+]

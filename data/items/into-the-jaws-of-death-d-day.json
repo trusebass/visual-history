@@ -1,0 +1,36 @@
+{
+  "id": "into-the-jaws-of-death-d-day",
+  "title": "Into the Jaws of Death (D-Day)",
+  "type": "photo",
+  "themes": [
+    "war"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1944,
+    "end": 1944,
+    "label": "1944",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Omaha Beach, Normandy, France",
+    "kind": "event",
+    "lat": 49.3694,
+    "lon": -0.8711
+  },
+  "image": {
+    "commons": "Into the Jaws of Death 23-0455M edit.jpg",
+    "credit": "Robert F. Sargent (photo)",
+    "date": "6 Jun 1944",
+    "license": "Public domain",
+    "width": 2963,
+    "height": 2385
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Normandy_landings",
+    "more": "https://en.wikipedia.org/wiki/Into_the_Jaws_of_Death"
+  },
+  "description": "On 6 June 1944, D-Day, Allied troops landed on the beaches of Normandy in the largest seaborne invasion in history. This photograph shows American soldiers wading ashore at Omaha Beach. The landings opened a western front that, together with the Soviet advance from the east, defeated Nazi Germany.",
+  "v1": 61,
+  "wikidata": "Q16470"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "morning-of-the-streltsy-execution",
+  "title": "The Morning of the Streltsy Execution",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1698,
+    "end": 1698,
+    "label": "1698",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Red Square, Moscow, Russia",
+    "kind": "event",
+    "lat": 55.7539,
+    "lon": 37.6208
+  },
+  "image": {
+    "commons": "Surikov streltsi.jpg",
+    "credit": "Vasily Surikov",
+    "date": "1881",
+    "license": "Public domain",
+    "width": 2048,
+    "height": 1180
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Streltsy_uprising",
+    "more": "https://en.wikipedia.org/wiki/The_Morning_of_the_Streltsy_Execution"
+  },
+  "description": "In 1698 the streltsy, Moscow's musketeer regiments, rebelled while Tsar Peter the Great was travelling in Western Europe. Peter rushed back and had hundreds of them executed. Surikov shows the morning of the executions in Red Square; crushing the streltsy cleared the way for Peter's modernising reforms.",
+  "v1": 20,
+  "wikidata": "Q243587"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "berlin-airlift-at-tempelhof",
+  "title": "Berlin Airlift at Tempelhof",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1948,
+    "end": 1948,
+    "label": "1948",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Tempelhof Airport, Berlin, Germany",
+    "kind": "event",
+    "lat": 52.4731,
+    "lon": 13.4039
+  },
+  "image": {
+    "commons": "C-54 landing at Tempelhof.jpg",
+    "credit": "US Air Force",
+    "date": "1948",
+    "license": "Public domain",
+    "width": 766,
+    "height": 729
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Berlin_Blockade",
+    "more": "https://en.wikipedia.org/wiki/Berlin_Tempelhof_Airport"
+  },
+  "description": "In June 1948 the Soviet Union cut all land routes to West Berlin. For almost a year the Western Allies supplied the city by air, landing planes at Tempelhof every few minutes with food and coal. The blockade was lifted in May 1949; it was one of the first crises of the Cold War.",
+  "v1": 66,
+  "wikidata": "Q151349"
+}

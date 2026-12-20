@@ -1,0 +1,36 @@
+{
+  "id": "ratification-of-the-treaty-of-munster",
+  "title": "Ratification of the Treaty of Münster",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "europe",
+  "date": {
+    "start": 1648,
+    "end": 1648,
+    "label": "1648",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Münster, Germany",
+    "kind": "event",
+    "lat": 51.9622,
+    "lon": 7.6281
+  },
+  "image": {
+    "commons": "The Ratification of the Treaty of Munster, Gerard Ter Borch (1648).jpg",
+    "credit": "after Gerard ter Borch",
+    "date": "1648",
+    "license": "Public domain",
+    "width": 1600,
+    "height": 1222
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Peace_of_M%C3%BCnster",
+    "more": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+  },
+  "description": "In 1648 Spain and the Dutch Republic swore to the Peace of Münster, part of the Peace of Westphalia that ended the Thirty Years' War and the Eighty Years' War. Spain recognised Dutch independence, and the Westphalian treaties are often seen as the start of the modern system of sovereign states. Ter Borch was in the room and painted the delegates taking the oath.",
+  "v1": 19,
+  "wikidata": "Q681800"
+}

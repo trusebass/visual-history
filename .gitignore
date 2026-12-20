@@ -1,1 +1,8 @@
 .DS_Store
+__pycache__/
+*.pyc
+# full-resolution downloads: a cache, can always be fetched again from Commons
+cache/
+# test output (screenshots, synthetic data)
+tests/out/
+node_modules/
