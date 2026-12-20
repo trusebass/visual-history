@@ -1,8 +1,0 @@
-// Cloudflare configuration for history.truijens.ch, kept in the repo so it is visible and versioned.
-// The site is fully static: Cloudflare serves the files in public/ (made by scripts/build.py).
-// NOTE: "name" must match the Worker's name in the Cloudflare dashboard (Workers & Pages).
-{
-  "name": "visual-history",
-  "compatibility_date": "2025-06-01",
-  "assets": { "directory": "./public" }
-}
