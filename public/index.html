@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Human History in 100 Depictions</title>
+<meta property="og:title" content="Human History in 100 Depictions">
+<meta property="og:description" content="Paintings and photographs of the moments that shaped us, from the death of Socrates to Artemis II.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://history.truijens.ch/">
+<meta property="og:site_name" content="history.truijens.ch">
+<meta property="og:image" content="https://history.truijens.ch/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Leif Erikson Discovers America, painting by Hans Dahl">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://history.truijens.ch/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="data/index.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="modulepreload" href="js/state.js">
+<link rel="modulepreload" href="js/data.js">
+<link rel="modulepreload" href="js/scale.js">
+<link rel="modulepreload" href="js/gallery.js">
+<link rel="modulepreload" href="js/timeline.js">
+<link rel="modulepreload" href="js/lightbox.js">
+<link rel="modulepreload" href="js/controls.js">
+</head>
+<body>
+<header id="head">
+  <h1>Human history in 100 depictions</h1>
+  <p id="lede"></p>
+  <div class="stats" id="stats"></div>
+</header>
+<div id="gallery"></div>
+<footer id="foot">Built with <span class="h" aria-label="love">&#9829;</span> by <a href="https://thesunwilldie.com" target="_blank" rel="noopener">Seba</a> using Opus 5.5</footer>
+<div id="timeline"><div id="track"><div id="axis"></div></div></div>
+<div id="bigyear"></div>
+<div id="mini" aria-label="Timeline overview: tap or drag to move through history"><div id="miniTicks"></div><div id="miniLabels"></div><div id="miniWin"></div><div id="miniTip"></div></div>
+<div class="legend" id="legend"></div>
+
+<div id="mapView" aria-label="Map"><div id="map"></div>
+  <div id="mapTime" aria-label="Time window: drag the window or its handles">
+    <div id="mtTicks"></div><div id="mtLabels"></div>
+    <div id="mtWin"><i class="h l" data-h="l"></i><i class="h r" data-h="r"></i></div>
+    <div id="mtRange"></div>
+  </div>
+  <div id="mapLegend" class="mlegend"></div>
+  <button id="spaceBtn" hidden></button>
+  <div id="mapCard" hidden></div>
+  <div id="mapMsg" hidden></div>
+</div>
+
+<div id="bar">
+  <div class="seg" id="view"><button data-v="gallery" class="on" title="Gallery (G)">Gallery</button><button data-v="timeline" title="Timeline (T)">Timeline</button><button data-v="map" title="Map (M)">Map</button></div>
+  <div class="sep"></div>
+  <div class="seg" id="type"></div>
+  <div class="sep"></div>
+  <button id="topicsBtn">Topics<span id="tcount"></span> ▾</button>
+  <div id="themes"></div>
+  <span id="count"></span>
+  <button id="helpBtn" title="Keyboard shortcuts (?)">?</button>
+</div>
+
+<div id="lb"><button class="nav" id="prev" aria-label="Previous">‹</button><button class="nav" id="next" aria-label="Next">›</button>
+  <button id="close" aria-label="Close">×</button><img id="lbimg" alt=""><div id="lbinfo"></div></div>
+
+<div id="help"><div><h3>Keyboard shortcuts</h3><table id="helpTable"></table></div></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
