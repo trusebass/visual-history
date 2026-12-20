@@ -80,10 +80,27 @@ body.tl #bigyear { display: block; }
 .card.down .cap { bottom: calc(100% + 8px); }
 .dot { position: absolute; width: 9px; height: 9px; border-radius: 50%; background: #111; transform: translate(-50%,-50%); }
 .dot.photo { background: #fbfaf7; border: 2px solid #111; }
-.legend { position: fixed; left: 16px; top: calc(14px + env(safe-area-inset-top)); font-size: 11px; color: var(--mute); display: none; gap: 14px; z-index: 10; }
+.legend { position: fixed; left: 16px; top: calc(66px + env(safe-area-inset-top)); font-size: 11px; color: var(--mute); display: none; gap: 14px; z-index: 10; }
 body.tl .legend { display: flex; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .legend .dot { position: static; transform: none; }
+
+/* ---------- timeline overview (mini-map) ---------- */
+#mini { position: fixed; left: 16px; right: 16px; top: calc(10px + env(safe-area-inset-top)); height: 48px; z-index: 20;
+  display: none; touch-action: none; cursor: pointer; user-select: none; -webkit-user-select: none; }
+body.tl #mini { display: block; }
+#mini::before { content: ""; position: absolute; left: 0; right: 0; top: 18px; height: 1px; background: #1113; }
+.mt { position: absolute; top: 12px; width: 2px; height: 13px; margin-left: -1px; border-radius: 1px; background: #111; opacity: .8; }
+.mt.photo { opacity: .3; }
+#miniWin { position: absolute; top: 3px; height: 31px; border: 1.5px solid #111; border-radius: 7px; background: rgba(17,17,17,.05);
+  pointer-events: none; box-sizing: border-box; min-width: 12px; }
+.ml { position: absolute; top: 35px; transform: translateX(-50%); font-size: 10px; color: var(--mute); white-space: nowrap;
+  font-variant-numeric: tabular-nums; pointer-events: none; }
+.ml.first { transform: none; } .ml.last { transform: translateX(-100%); }
+#miniTip { position: absolute; top: 40px; transform: translateX(-50%); background: #111; color: #fff; font-size: 11px; padding: 4px 8px;
+  border-radius: 6px; white-space: nowrap; pointer-events: none; display: none; }
+#mini.tip #miniTip { display: block; }
+#mini.tip .ml { opacity: 0; }
 
 /* ---------- controls ---------- */
 #bar { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
@@ -170,6 +187,7 @@ kbd { font: 12px ui-monospace, Menlo, monospace; background: #2a2a2a; border: 1p
 <footer id="foot">Built with <span class="h" aria-label="love">&#9829;</span> by <a href="https://thesunwilldie.com" target="_blank" rel="noopener">Seba</a> using Opus 5.5</footer>
 <div id="timeline"><div id="track"><div id="axis"></div></div></div>
 <div id="bigyear"></div>
+<div id="mini" aria-label="Timeline overview: tap or drag to move through history"><div id="miniTicks"></div><div id="miniLabels"></div><div id="miniWin"></div><div id="miniTip"></div></div>
 <div class="legend"><span><i class="dot"></i>Artwork</span><span><i class="dot photo"></i>Photograph</span></div>
 
 <div id="bar">
@@ -315,7 +333,7 @@ function layoutTimeline() {
   cards = new Map(); anchors = [];
   const list = visible(), H = tl.clientHeight || innerHeight, small = innerWidth < 620;
   const ax = Math.round(H * 0.5);
-  const avail = ax - OFF - (small ? 54 : 70);   // space above the lane (legend) / below (control bar)
+  const avail = ax - OFF - (small ? 96 : 104);   // keep clear of the overview strip and legend   // space above the lane (legend) / below (control bar)
   const cardH = [Math.round(Math.min(avail, H * 0.27)), Math.round(Math.min(avail * .85, H * 0.22))];
   let cursor = Math.round(innerWidth * (small ? 0.06 : 0.12)), laneEnd = [-1e9, -1e9];
   list.forEach((d, i) => {
@@ -343,6 +361,7 @@ function layoutTimeline() {
   track.style.width = end + "px";
   Object.assign(axis.style, { top: ax + "px", width: end + "px" });
   updateBig();
+  buildMini();
 }
 function centreIndex() {
   const mid = tl.scrollLeft + innerWidth / 2; let bi = -1, bd = 1e12;
@@ -357,7 +376,57 @@ function centreCard(n, smooth) {
 tl.addEventListener("wheel", e => {
   if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { tl.scrollLeft += e.deltaY; e.preventDefault(); }
 }, { passive: false });
-tl.addEventListener("scroll", () => requestAnimationFrame(updateBig), { passive: true });
+tl.addEventListener("scroll", () => requestAnimationFrame(() => { updateBig(); updateMini(); }), { passive: true });
+
+/* overview strip: every event is a tick at the same relative position it has on the timeline */
+const mini = $("#mini"), miniWin = $("#miniWin"), miniTip = $("#miniTip");
+let miniPts = [];
+function buildMini() {
+  const tw = track.scrollWidth || 1, W = mini.clientWidth || innerWidth - 32;
+  miniPts = anchors.map(a => { const c = cards.get(a.d.n); return { x: (c.x + c.w / 2) / tw * W, d: a.d }; });
+  $("#miniTicks").innerHTML = miniPts.map(p => `<i class="mt ${p.d.ty}" style="left:${p.x.toFixed(1)}px"></i>`).join("");
+  // a few year labels: first, some round years, last; skip any that would crowd its neighbour
+  const labels = [];
+  if (miniPts.length) {
+    const marks = [1000, 1500, 1800, 1900, 1950, 2000];
+    labels.push({ x: 0, t: miniPts[0].d.yl, cls: "first" });
+    for (const Y of marks) { const p = miniPts.find(p => p.d.y >= Y); if (p) labels.push({ x: p.x, t: String(Y) }); }
+    labels.push({ x: W, t: miniPts[miniPts.length - 1].d.yl, cls: "last" });
+  }
+  const minGap = W < 500 ? 46 : 60, kept = [];
+  labels.forEach((l, i) => {
+    const isLast = i === labels.length - 1;
+    if (kept.length && l.x - kept[kept.length - 1].x < minGap) { if (isLast) kept.pop(); else return; }
+    kept.push(l);
+  });
+  $("#miniLabels").innerHTML = kept.map(l => `<span class="ml ${l.cls || ""}" style="left:${l.x.toFixed(1)}px">${esc(l.t)}</span>`).join("");
+  updateMini();
+}
+function updateMini() {
+  const tw = track.scrollWidth || 1, W = mini.clientWidth;
+  miniWin.style.left = (tl.scrollLeft / tw * W) + "px";
+  miniWin.style.width = (Math.min(1, innerWidth / tw) * W) + "px";
+}
+function miniX(e) { const r = mini.getBoundingClientRect(); return Math.min(r.width, Math.max(0, e.clientX - r.left)); }
+function miniSeek(e) {                       // put the tapped point in the middle of the screen
+  const W = mini.clientWidth;
+  tl.scrollLeft = miniX(e) / W * track.scrollWidth - innerWidth / 2;
+}
+function miniHover(e) {                      // desktop: name the event under the cursor
+  if (!miniPts.length) return;
+  const x = miniX(e); let best = miniPts[0];
+  for (const p of miniPts) if (Math.abs(p.x - x) < Math.abs(best.x - x)) best = p;
+  miniTip.textContent = `${best.d.yl} · ${best.d.t}`;
+  const half = Math.min(miniTip.offsetWidth / 2, 160), W = mini.clientWidth;
+  miniTip.style.left = Math.min(W - half, Math.max(half, best.x)) + "px";
+  mini.classList.add("tip");
+}
+let miniDrag = false;
+mini.addEventListener("pointerdown", e => { miniDrag = true; mini.setPointerCapture(e.pointerId); miniSeek(e); e.preventDefault(); });
+mini.addEventListener("pointermove", e => { if (miniDrag) miniSeek(e); if (e.pointerType === "mouse") miniHover(e); });
+const miniEnd = () => { miniDrag = false; };
+mini.addEventListener("pointerup", miniEnd); mini.addEventListener("pointercancel", miniEnd);
+mini.addEventListener("pointerleave", () => mini.classList.remove("tip"));
 let drag = null;                                // drag-to-scroll with the mouse (touch scrolls natively)
 tl.addEventListener("pointerdown", e => { if (e.pointerType === "mouse" && e.button === 0) drag = { x: e.clientX, s: tl.scrollLeft, moved: false }; });
 addEventListener("pointermove", e => { if (drag) { const dx = e.clientX - drag.x; if (Math.abs(dx) > 4) drag.moved = true; tl.scrollLeft = drag.s - dx; } });
