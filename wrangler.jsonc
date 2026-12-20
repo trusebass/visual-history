@@ -3,9 +3,6 @@
 // NOTE: "name" must match the Worker's name in the Cloudflare dashboard (Workers & Pages).
 {
   "name": "visual-history",
-  "compatibility_date": "2026-12-01",
-  "assets": {
-    "directory": "./public",
-    "not_found_handling": "404-page"
-  }
+  "compatibility_date": "2025-06-01",
+  "assets": { "directory": "./public" }
 }
