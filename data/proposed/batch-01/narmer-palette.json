@@ -1,0 +1,34 @@
+{
+  "id": "narmer-palette",
+  "title": "Narmer Palette",
+  "type": "artefact",
+  "themes": [
+    "politics"
+  ],
+  "region": "north-africa",
+  "date": {
+    "start": -3100,
+    "end": -3100,
+    "label": "c. 3100 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Hierakonpolis (Nekhen), Egypt",
+    "kind": "found",
+    "lat": 25.0972,
+    "lon": 32.7794
+  },
+  "image": {
+    "commons": "Narmer Palette.jpg",
+    "credit": "Unknown photographer",
+    "date": "c. 3100 BC",
+    "license": "Public domain",
+    "width": 2566,
+    "height": 1808
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Narmer_Palette"
+  },
+  "description": "This carved stone palette, found at Hierakonpolis in Upper Egypt, shows King Narmer wearing the crowns of both Upper and Lower Egypt and striking a kneeling enemy. Made around 3100 BC, it is often read as a record of the unification of Egypt under one ruler. It carries some of the earliest hieroglyphs ever found.",
+  "wikidata": "Q368138"
+}

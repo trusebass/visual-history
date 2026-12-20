@@ -1,0 +1,35 @@
+{
+  "id": "teotihuacan",
+  "title": "Teotihuacan",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 100,
+    "end": 550,
+    "label": "c. AD 100–550",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Teotihuacan, State of Mexico, Mexico",
+    "kind": "made",
+    "lat": 19.6925,
+    "lon": -98.8438
+  },
+  "image": {
+    "commons": "ZA77 Teotihuacán edo de mex Herberto de la rosa.jpg",
+    "credit": "Photo: Hdlrosa",
+    "date": "c. AD 100–550",
+    "license": "CC BY-SA 4.0",
+    "width": 3008,
+    "height": 2000
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Teotihuacan"
+  },
+  "description": "Teotihuacan, north-east of today's Mexico City, was one of the largest cities in the world around AD 400, with perhaps 100,000 inhabitants. Its Avenue of the Dead is lined by the Pyramids of the Sun and the Moon. The Aztecs found the city in ruins centuries later and gave it its name, 'the place where the gods were created'.",
+  "wikidata": "Q172613"
+}

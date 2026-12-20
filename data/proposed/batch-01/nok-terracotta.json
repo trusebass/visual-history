@@ -1,0 +1,36 @@
+{
+  "id": "nok-terracotta",
+  "title": "Nok Terracotta Sculpture",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "science"
+  ],
+  "region": "west-africa",
+  "date": {
+    "start": -900,
+    "end": -1,
+    "label": "c. 900 BC – AD 1",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Nok, Kaduna State, Nigeria",
+    "kind": "found",
+    "lat": 9.48,
+    "lon": 8.0
+  },
+  "image": {
+    "commons": "Africa Nok Male Figure Kimbell.jpg",
+    "credit": "Photo: FA2010",
+    "date": "c. 900 BC – AD 1",
+    "license": "Public domain",
+    "width": 1918,
+    "height": 3198
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Nok_culture"
+  },
+  "description": "The Nok culture of central Nigeria made large terracotta figures of people with finely styled hair and distinctive triangular eyes, roughly between 900 BC and the start of our era. They are the oldest known figurative sculptures in Africa south of the Sahara. The Nok people were also among the first in West Africa to smelt iron.",
+  "note": "Many Nok figures were dug up illegally in recent decades; their export from Nigeria is restricted.",
+  "wikidata": "Q927291"
+}

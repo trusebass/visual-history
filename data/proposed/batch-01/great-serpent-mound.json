@@ -1,0 +1,34 @@
+{
+  "id": "great-serpent-mound",
+  "title": "Great Serpent Mound",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": -300,
+    "end": 1070,
+    "label": "c. 300 BC or c. AD 1070",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Peebles, Ohio, USA",
+    "kind": "made",
+    "lat": 39.0253,
+    "lon": -83.4303
+  },
+  "image": {
+    "commons": "Serpent Mound, Peebles, Ohio 04.jpg",
+    "credit": "Photo: Stephanie A. Terry",
+    "date": "c. 300 BC or c. AD 1070",
+    "license": "CC BY-SA 4.0",
+    "width": 960,
+    "height": 639
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Serpent_Mound"
+  },
+  "description": "The Great Serpent Mound in Ohio is an earthwork about 400 metres long in the shape of an uncoiling snake. Its age is debated: some dates point to the Adena culture around 300 BC, others to the Fort Ancient culture around AD 1070. It is the largest known serpent effigy in the world.",
+  "wikidata": "Q968802"
+}

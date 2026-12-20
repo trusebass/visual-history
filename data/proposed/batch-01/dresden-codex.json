@@ -1,0 +1,35 @@
+{
+  "id": "dresden-codex",
+  "title": "Dresden Codex",
+  "type": "artefact",
+  "themes": [
+    "science",
+    "culture"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1200,
+    "end": 1250,
+    "label": "c. 1200–1250",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Yucatán Peninsula, Mexico (probably Chichén Itzá)",
+    "kind": "made",
+    "lat": 20.6843,
+    "lon": -88.5678
+  },
+  "image": {
+    "commons": "Dresden Codex pp.58-62 78.jpg",
+    "credit": "Maya scribes",
+    "date": "13th century",
+    "license": "Public domain",
+    "width": 2667,
+    "height": 1008
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Dresden_Codex"
+  },
+  "description": "The Dresden Codex is the oldest surviving book from the Americas, painted on bark paper by Maya scribes around the 13th century. Its pages hold astronomical tables, including a precise calendar of the movements of Venus and of eclipses. Only four Maya books survived the burning of manuscripts by Spanish missionaries in the 16th century.",
+  "wikidata": "Q200944"
+}

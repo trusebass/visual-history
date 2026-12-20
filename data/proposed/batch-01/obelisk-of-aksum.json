@@ -1,0 +1,35 @@
+{
+  "id": "obelisk-of-aksum",
+  "title": "Obelisk of Aksum",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "trade"
+  ],
+  "region": "east-africa",
+  "date": {
+    "start": 300,
+    "end": 400,
+    "label": "4th century",
+    "precision": "century"
+  },
+  "place": {
+    "name": "Aksum, Ethiopia",
+    "kind": "made",
+    "lat": 14.1311,
+    "lon": 38.7194
+  },
+  "image": {
+    "commons": "Aksum, stele 2 (stele di roma) 07.jpg",
+    "credit": "Photo: Sailko",
+    "date": "4th century AD",
+    "license": "CC BY 3.0",
+    "width": 3352,
+    "height": 5408
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Obelisk_of_Axum"
+  },
+  "description": "This 24-metre granite stela was carved and raised in the 4th century AD at Aksum, capital of the Aksumite Kingdom in today's Ethiopia. Aksum was a major trading power between the Roman Empire and India, minted its own coins and was one of the first states to adopt Christianity. Italian troops took the stela to Rome in 1937; it was returned and re-erected in Aksum in 2008.",
+  "wikidata": "Q2308606"
+}

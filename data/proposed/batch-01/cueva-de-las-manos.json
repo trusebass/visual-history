@@ -1,0 +1,34 @@
+{
+  "id": "cueva-de-las-manos",
+  "title": "Cueva de las Manos",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": -7300,
+    "end": 700,
+    "label": "c. 7300 BC – AD 700",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Río Pinturas, Santa Cruz, Argentina",
+    "kind": "made",
+    "lat": -47.15,
+    "lon": -70.6667
+  },
+  "image": {
+    "commons": "SantaCruz-CuevaManos-P2210651b.jpg",
+    "credit": "Photo: Mariano",
+    "date": "c. 7300 BC – AD 700",
+    "license": "Public domain",
+    "width": 1600,
+    "height": 1200
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+  },
+  "description": "Hundreds of stencilled hands, mostly left hands, cover the walls of the Cueva de las Manos in Patagonia, Argentina, together with scenes of hunting guanacos. The oldest paintings were made about 9,000 years ago by early hunter-gatherers, and people kept adding to them for thousands of years. The site holds one of the oldest art traditions of South America.",
+  "wikidata": "Q223385"
+}

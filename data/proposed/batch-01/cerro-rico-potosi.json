@@ -1,0 +1,35 @@
+{
+  "id": "cerro-rico-potosi",
+  "title": "Cerro Rico of Potosí",
+  "type": "artefact",
+  "themes": [
+    "trade",
+    "politics"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1545,
+    "end": 1545,
+    "label": "1545",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Cerro Rico, Potosí, Bolivia",
+    "kind": "event",
+    "lat": -19.6197,
+    "lon": -65.7494
+  },
+  "image": {
+    "commons": "Vista de la Villa Imperial de Potosí.jpg",
+    "credit": "Photo: Parallelepiped09",
+    "date": "since 1545",
+    "license": "CC BY-SA 4.0",
+    "width": 1736,
+    "height": 976
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Potos%C3%AD"
+  },
+  "description": "In 1545 huge silver deposits were found in the Cerro Rico above Potosí, in today's Bolivia. Worked by Indigenous labourers forced to serve under the mita system, often in deadly conditions, the mine produced a large share of the world's silver for two centuries. Potosí silver paid for the Spanish Empire and flowed through trade as far as China.",
+  "wikidata": "Q35045"
+}

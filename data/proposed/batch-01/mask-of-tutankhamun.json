@@ -1,0 +1,34 @@
+{
+  "id": "mask-of-tutankhamun",
+  "title": "Mask of Tutankhamun",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "north-africa",
+  "date": {
+    "start": -1323,
+    "end": -1323,
+    "label": "c. 1323 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Tomb KV62, Valley of the Kings, Egypt",
+    "kind": "found",
+    "lat": 25.7404,
+    "lon": 32.6014
+  },
+  "image": {
+    "commons": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+    "credit": "Photo: Roland Unger",
+    "date": "c. 1323 BC",
+    "license": "Public domain",
+    "width": 1600,
+    "height": 2000
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Mask_of_Tutankhamun"
+  },
+  "description": "This gold mask, inlaid with coloured glass and semi-precious stones, was made for the burial of the young pharaoh Tutankhamun, who died around 1323 BC. Howard Carter's team found it in 1925 in tomb KV62 in the Valley of the Kings, the only royal tomb there found almost untouched. It has become the best-known object of ancient Egypt.",
+  "wikidata": "Q9048095"
+}

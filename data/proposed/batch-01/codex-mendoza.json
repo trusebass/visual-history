@@ -1,0 +1,35 @@
+{
+  "id": "codex-mendoza",
+  "title": "Codex Mendoza",
+  "type": "art",
+  "themes": [
+    "politics",
+    "trade"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1541,
+    "end": 1541,
+    "label": "c. 1541",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Mexico City, New Spain",
+    "kind": "made",
+    "lat": 19.4326,
+    "lon": -99.1332
+  },
+  "image": {
+    "commons": "CodexMendoza01.jpg",
+    "credit": "Indigenous painters, Mexico City",
+    "date": "c. 1541",
+    "license": "Public domain",
+    "width": 2541,
+    "height": 3706
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Codex_Mendoza"
+  },
+  "description": "The Codex Mendoza was painted by Indigenous artists in Mexico City around 1541, about twenty years after the Spanish conquest, for the Spanish viceroy. It records the history of the Aztec rulers and their conquests, the tribute paid by each province, and the life of the Mexica from birth to old age. Its first page shows the founding of Tenochtitlan with an eagle on a cactus, the image on Mexico's flag today.",
+  "wikidata": "Q1106099"
+}

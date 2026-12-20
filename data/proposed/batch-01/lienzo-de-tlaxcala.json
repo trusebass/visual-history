@@ -1,0 +1,35 @@
+{
+  "id": "lienzo-de-tlaxcala",
+  "title": "Lienzo de Tlaxcala",
+  "type": "art",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1550,
+    "end": 1560,
+    "label": "c. 1550s",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Tlaxcala, Mexico",
+    "kind": "made",
+    "lat": 19.3139,
+    "lon": -98.2404
+  },
+  "image": {
+    "commons": "Lienzo de tlaxcala full SD.jpg",
+    "credit": "Tlaxcalan painters (reconstruction: Byron Ellsworth Hamann, Mesolore)",
+    "date": "c. 1550s",
+    "license": "Public domain",
+    "width": 2459,
+    "height": 5400
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Lienzo_de_Tlaxcala"
+  },
+  "description": "The Lienzo de Tlaxcala was painted around 1550 by the Tlaxcalans, an Indigenous people who had allied with Hernán Cortés against the Aztecs. Its scenes show the conquest from their point of view, with Tlaxcalan warriors fighting beside the Spanish. The original is lost and survives through later copies.",
+  "wikidata": "Q128597278"
+}

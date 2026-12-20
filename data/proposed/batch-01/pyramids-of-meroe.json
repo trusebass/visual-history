@@ -1,0 +1,35 @@
+{
+  "id": "pyramids-of-meroe",
+  "title": "Pyramids of Meroë",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "north-africa",
+  "date": {
+    "start": -300,
+    "end": 350,
+    "label": "c. 300 BC – AD 350",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Meroë, Sudan",
+    "kind": "made",
+    "lat": 16.9383,
+    "lon": 33.7489
+  },
+  "image": {
+    "commons": "NubianMeroePyramids30sep2005(2).jpg",
+    "credit": "Photo: Wufei07",
+    "date": "c. 300 BC – AD 350",
+    "license": "Public domain",
+    "width": 796,
+    "height": 382
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Mero%C3%AB"
+  },
+  "description": "Nearly 200 steep pyramids stand at Meroë, the royal burial ground of the Kingdom of Kush between about 300 BC and AD 350. Kushite kings had once ruled Egypt, and they kept building pyramids long after the Egyptians had stopped. Meroë was also a centre of iron-working and of trade between inner Africa and the Mediterranean.",
+  "wikidata": "Q5780"
+}

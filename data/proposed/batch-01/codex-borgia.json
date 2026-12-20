@@ -1,0 +1,34 @@
+{
+  "id": "codex-borgia",
+  "title": "Codex Borgia",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1400,
+    "end": 1500,
+    "label": "before 1500",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Puebla–Tlaxcala region, Mexico (probably)",
+    "kind": "made",
+    "lat": 19.0633,
+    "lon": -98.3064
+  },
+  "image": {
+    "commons": "Codex Borgia page 71.jpg",
+    "credit": "Unknown Mesoamerican painters",
+    "date": "15th century",
+    "license": "Public domain",
+    "width": 1624,
+    "height": 1624
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Codex_Borgia"
+  },
+  "description": "The Codex Borgia is one of the few pre-Hispanic Mexican books to survive the Spanish conquest. Painted on deerskin folded like a screen, probably in the Puebla–Tlaxcala region before 1500, it is an almanac for the 260-day ritual calendar. Its colourful gods and symbols are a key source for understanding Mesoamerican religion.",
+  "wikidata": "Q2319342"
+}

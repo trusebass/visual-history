@@ -1,0 +1,35 @@
+{
+  "id": "moche-portrait-vessel",
+  "title": "Moche Portrait Vessel",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "politics"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 100,
+    "end": 700,
+    "label": "c. AD 100–700",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Moche Valley, La Libertad, Peru",
+    "kind": "made",
+    "lat": -8.1333,
+    "lon": -78.9917
+  },
+  "image": {
+    "commons": "Moche portrait ceramic Quai Branly 71.1930.19.162 n1.jpg",
+    "credit": "Photo: Patrick Charpiat",
+    "date": "c. AD 100–700",
+    "license": "CC BY 3.0",
+    "width": 1536,
+    "height": 2048
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Moche_portrait_vessel"
+  },
+  "description": "The Moche, who lived on the north coast of Peru from about AD 100 to 700, made ceramic vessels shaped as strikingly lifelike human heads. Each portrait seems to show a specific person, perhaps a ruler or warrior, sometimes at different ages. Without any writing, these pots are the closest we have to the faces of Moche society.",
+  "wikidata": "Q3010303"
+}

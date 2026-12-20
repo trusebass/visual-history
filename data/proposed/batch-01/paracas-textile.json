@@ -1,0 +1,34 @@
+{
+  "id": "paracas-textile",
+  "title": "Paracas Textile",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": -300,
+    "end": -100,
+    "label": "c. 300–100 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Paracas Peninsula, Ica, Peru",
+    "kind": "found",
+    "lat": -13.86,
+    "lon": -76.31
+  },
+  "image": {
+    "commons": "Paracas textile, British Museum.jpg",
+    "credit": "Photo: Mike Peel",
+    "date": "c. 300–100 BC",
+    "license": "CC BY-SA 4.0",
+    "width": 2251,
+    "height": 2371
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Paracas_textiles"
+  },
+  "description": "The Paracas culture on the south coast of Peru made large embroidered mantles that the dry desert has preserved for more than 2,000 years. Woven from cotton and alpaca wool in many colours, they show flying figures, animals and masked beings in repeated patterns. They are among the finest textiles of the ancient world.",
+  "wikidata": "Q3519372"
+}

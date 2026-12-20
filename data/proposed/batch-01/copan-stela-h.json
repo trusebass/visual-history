@@ -1,0 +1,34 @@
+{
+  "id": "copan-stela-h",
+  "title": "Stela H, Copán",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 730,
+    "end": 730,
+    "label": "730",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Copán, Honduras",
+    "kind": "made",
+    "lat": 14.8378,
+    "lon": -89.1422
+  },
+  "image": {
+    "commons": "Copan-18-Stele H-1980-gje.jpg",
+    "credit": "Photo: Gerd Eichmann",
+    "date": "AD 730",
+    "license": "CC BY-SA 4.0",
+    "width": 1769,
+    "height": 2416
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Stela_A_%28Cop%C3%A1n%29"
+  },
+  "description": "Stela H at Copán, in today's Honduras, shows the Maya king Uaxaclajuun Ub'aah K'awiil in elaborate ritual dress and was dedicated in AD 730. Copán's kings set up many such carved stone portraits in the city's Great Plaza, with hieroglyphic texts recording dates and royal rituals. Copán is famous for this sculpture and for its Hieroglyphic Stairway, the longest known Maya text."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "nazca-lines",
+  "title": "Nazca Lines",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": -500,
+    "end": 500,
+    "label": "c. 500 BC – AD 500",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Nazca Desert, Peru",
+    "kind": "made",
+    "lat": -14.739,
+    "lon": -75.13
+  },
+  "image": {
+    "commons": "Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 49.JPG",
+    "credit": "Photo: Diego Delso",
+    "date": "c. 500 BC – AD 500",
+    "license": "CC BY-SA 4.0",
+    "width": 6894,
+    "height": 4587
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Nazca_lines"
+  },
+  "description": "In the desert of southern Peru, the Nazca people created huge lines and figures, such as a hummingbird, a monkey and a spider, by removing the reddish surface stones, between about 500 BC and AD 500. Many can be seen properly only from the air or the surrounding hills. Their purpose is debated: paths for rituals, signs linked to water and fertility, or astronomy.",
+  "wikidata": "Q2620036"
+}

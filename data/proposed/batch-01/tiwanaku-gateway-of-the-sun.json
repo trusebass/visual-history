@@ -1,0 +1,35 @@
+{
+  "id": "tiwanaku-gateway-of-the-sun",
+  "title": "Gateway of the Sun, Tiwanaku",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 500,
+    "end": 1000,
+    "label": "c. AD 500–1000",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Tiwanaku, near Lake Titicaca, Bolivia",
+    "kind": "made",
+    "lat": -16.5547,
+    "lon": -68.6733
+  },
+  "image": {
+    "commons": "PUERTA DEL SOL TIWANAKU.jpg",
+    "credit": "Photo: CLAUDIOLD",
+    "date": "c. AD 500–1000",
+    "license": "CC BY-SA 4.0",
+    "width": 4000,
+    "height": 3200
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Tiwanaku"
+  },
+  "description": "Tiwanaku, near Lake Titicaca in today's Bolivia, was the capital of a state that dominated the southern Andes from about AD 500 to 1000. Its Gateway of the Sun, carved from a single block of andesite, shows a central figure holding staffs, surrounded by winged attendants. Tiwanaku's farmers fed the city with raised fields that worked even at almost 3,850 metres altitude.",
+  "wikidata": "Q61750"
+}

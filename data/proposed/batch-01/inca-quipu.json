@@ -1,0 +1,35 @@
+{
+  "id": "inca-quipu",
+  "title": "Inca Quipu",
+  "type": "artefact",
+  "themes": [
+    "science",
+    "politics"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1400,
+    "end": 1532,
+    "label": "c. 1400–1532",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Cusco, Peru (Inca Empire)",
+    "kind": "made",
+    "lat": -13.532,
+    "lon": -71.9675
+  },
+  "image": {
+    "commons": "Inca Quipu.jpg",
+    "credit": "Photo: Lyndsaruell",
+    "date": "15th–16th century",
+    "license": "CC BY-SA 3.0",
+    "width": 625,
+    "height": 380
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Quipu"
+  },
+  "description": "The Inca had no writing, but they recorded numbers on quipus: cords of cotton or camelid fibre with knots tied in a decimal system. Specialised officials used them to keep census data, tribute and stores across an empire of millions of people. Some quipus may also have recorded stories or names, but they have not been deciphered.",
+  "wikidata": "Q185292"
+}

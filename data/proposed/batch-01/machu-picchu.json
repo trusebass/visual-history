@@ -1,0 +1,35 @@
+{
+  "id": "machu-picchu",
+  "title": "Machu Picchu",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1450,
+    "end": 1450,
+    "label": "c. 1450",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Machu Picchu, Cusco Region, Peru",
+    "kind": "made",
+    "lat": -13.1631,
+    "lon": -72.545
+  },
+  "image": {
+    "commons": "Machu Picchu, 2023 (012).jpg",
+    "credit": "Photo: Draceane",
+    "date": "c. 1450",
+    "license": "CC BY-SA 4.0",
+    "width": 6960,
+    "height": 4640
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Machu_Picchu"
+  },
+  "description": "Machu Picchu was built around 1450 as a royal estate for the Inca ruler Pachacuti, on a ridge high above the Urubamba valley in Peru. Its walls of precisely cut stone fit together without mortar and have survived centuries of earthquakes. The Spanish never found it, and it became widely known abroad only after 1911.",
+  "wikidata": "Q676203"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "laas-geel-rock-paintings",
+  "title": "Rock Paintings of Laas Geel",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "trade"
+  ],
+  "region": "east-africa",
+  "date": {
+    "start": -3500,
+    "end": -2500,
+    "label": "c. 3500–2500 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Laas Geel, near Hargeisa, Somaliland",
+    "kind": "found",
+    "lat": 9.7803,
+    "lon": 44.4433
+  },
+  "image": {
+    "commons": "Laas Geel.jpg",
+    "credit": "Photo: Abdullah Geelah",
+    "date": "c. 3500–2500 BC",
+    "license": "CC BY-SA 3.0",
+    "width": 500,
+    "height": 333
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Laas_Geel"
+  },
+  "description": "The rock shelters of Laas Geel near Hargeisa in Somaliland are decorated with some of the best-preserved early rock paintings in Africa, made roughly 5,000 years ago. Most show cattle with decorated necks, often with people raising their arms beside them. They are a record of the early herding societies of the Horn of Africa.",
+  "wikidata": "Q1799347"
+}

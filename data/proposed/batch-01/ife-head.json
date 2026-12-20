@@ -1,0 +1,35 @@
+{
+  "id": "ife-head",
+  "title": "Ife Head",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "politics"
+  ],
+  "region": "west-africa",
+  "date": {
+    "start": 1100,
+    "end": 1450,
+    "label": "12th–15th century",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Ile-Ife, Osun State, Nigeria",
+    "kind": "found",
+    "lat": 7.4824,
+    "lon": 4.5603
+  },
+  "image": {
+    "commons": "Arte yoruba, nigeria, testa da ife, 12-15mo secolo.JPG",
+    "credit": "Photo: Sailko",
+    "date": "12th–15th century",
+    "license": "CC BY-SA 3.0",
+    "width": 1084,
+    "height": 2364
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Bronze_Head_from_Ife"
+  },
+  "description": "This life-size head cast in copper alloy was made in Ile-Ife, the sacred city of the Yoruba, between the 12th and 15th centuries, and probably shows a ruler (Ooni) of Ife. Its naturalistic style surprised European scholars when Ife heads became known in the 20th century. It challenged their prejudices about African art.",
+  "wikidata": "Q15409979"
+}

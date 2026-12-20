@@ -1,0 +1,34 @@
+{
+  "id": "ishango-bone",
+  "title": "Ishango Bone",
+  "type": "artefact",
+  "themes": [
+    "science"
+  ],
+  "region": "central-africa",
+  "date": {
+    "start": -18000,
+    "end": -18000,
+    "label": "c. 20,000 years ago",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Ishango, Lake Edward, DR Congo",
+    "kind": "found",
+    "lat": -0.1486,
+    "lon": 29.55
+  },
+  "image": {
+    "commons": "Ishango bone (cropped).jpg",
+    "credit": "Photo: Joeykentin",
+    "date": "c. 20,000 years ago",
+    "license": "CC BY-SA 4.0",
+    "width": 891,
+    "height": 1230
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ishango_bone"
+  },
+  "description": "This baboon bone with groups of carved notches was found at Ishango, on the shore of Lake Edward in today's DR Congo, and is about 20,000 years old. The notches are arranged in columns, and some researchers read them as a tally, a simple number system or a lunar calendar. Whatever its exact purpose, it is one of the oldest known objects used for counting.",
+  "wikidata": "Q1077717"
+}

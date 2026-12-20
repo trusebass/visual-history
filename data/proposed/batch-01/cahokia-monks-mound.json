@@ -1,0 +1,35 @@
+{
+  "id": "cahokia-monks-mound",
+  "title": "Cahokia",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1050,
+    "end": 1350,
+    "label": "c. 1050–1350",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Cahokia, Illinois, USA",
+    "kind": "made",
+    "lat": 38.6553,
+    "lon": -90.0617
+  },
+  "image": {
+    "commons": "Monks Mound - Summer 2024.jpg",
+    "credit": "Photo: Skubasteve834",
+    "date": "c. 1050–1350",
+    "license": "CC BY 4.0",
+    "width": 6550,
+    "height": 4367
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Cahokia"
+  },
+  "description": "Cahokia, near today's St. Louis, was the largest city north of Mexico before European contact, with perhaps 10,000 to 20,000 people around AD 1100. Its central earthwork, Monks Mound, is the largest prehistoric earthen structure in the Americas. The city was the centre of the Mississippian culture, which built mound towns across the river valleys of eastern North America.",
+  "wikidata": "Q333661"
+}

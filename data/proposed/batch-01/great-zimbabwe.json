@@ -1,0 +1,35 @@
+{
+  "id": "great-zimbabwe",
+  "title": "Great Zimbabwe",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "trade"
+  ],
+  "region": "southern-africa",
+  "date": {
+    "start": 1100,
+    "end": 1450,
+    "label": "c. 1100–1450",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Great Zimbabwe, near Masvingo, Zimbabwe",
+    "kind": "made",
+    "lat": -20.2675,
+    "lon": 30.9339
+  },
+  "image": {
+    "commons": "Conical Tower - Great Enclosure III (33736918448).jpg",
+    "credit": "Photo: Andrew Moore",
+    "date": "11th–15th century",
+    "license": "CC BY-SA 2.0",
+    "width": 5472,
+    "height": 3648
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Great_Zimbabwe"
+  },
+  "description": "Great Zimbabwe was the capital of a Shona kingdom that controlled the gold trade between the interior of southern Africa and the Swahili coast, from about the 11th to the 15th century. Its curved granite walls, built without mortar, form the largest ancient stone structure south of the Sahara. Colonial authorities long denied that Africans had built it; the country of Zimbabwe later took its name from the site.",
+  "wikidata": "Q209217"
+}

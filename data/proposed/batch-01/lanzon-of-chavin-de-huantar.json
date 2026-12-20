@@ -1,0 +1,34 @@
+{
+  "id": "lanzon-of-chavin-de-huantar",
+  "title": "Lanzón of Chavín de Huántar",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": -900,
+    "end": -500,
+    "label": "c. 900–500 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Chavín de Huántar, Ancash, Peru",
+    "kind": "made",
+    "lat": -9.5925,
+    "lon": -77.1772
+  },
+  "image": {
+    "commons": "Chavin lanzon stela2 cyark.jpg",
+    "credit": "Photo: CyArk",
+    "date": "c. 900–500 BC",
+    "license": "CC BY-SA 3.0",
+    "width": 1146,
+    "height": 858
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Lanz%C3%B3n"
+  },
+  "description": "The Lanzón is a 4.5-metre granite pillar carved with a fanged deity, standing deep inside the temple of Chavín de Huántar in the Peruvian Andes. Chavín was a religious centre that drew pilgrims from across the Andes between about 900 and 500 BC. Its art style spread widely and shaped later Andean cultures.",
+  "wikidata": "Q1444526"
+}

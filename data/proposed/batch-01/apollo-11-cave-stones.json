@@ -1,0 +1,34 @@
+{
+  "id": "apollo-11-cave-stones",
+  "title": "Painted Stones of Apollo 11 Cave",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "southern-africa",
+  "date": {
+    "start": -25500,
+    "end": -23500,
+    "label": "c. 27,500–25,500 years ago",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Apollo 11 Cave, Huns Mountains, Namibia",
+    "kind": "found",
+    "lat": -27.75,
+    "lon": 17.1
+  },
+  "image": {
+    "commons": "Apollo 11 Cave painting 1.jpg",
+    "credit": "Photo: Thilo Parg",
+    "date": "c. 27,000 years ago",
+    "license": "CC BY-SA 4.0",
+    "width": 4000,
+    "height": 3000
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Apollo_11_Cave"
+  },
+  "description": "Seven stone slabs painted with animals in charcoal and ochre were found in the Apollo 11 Cave in the Huns Mountains of southern Namibia. Dated to roughly 27,500 to 25,500 years ago, they are the oldest known figurative art in Africa. The cave got its modern name because it was excavated in 1969, when Apollo 11 landed on the Moon.",
+  "wikidata": "Q14755864"
+}

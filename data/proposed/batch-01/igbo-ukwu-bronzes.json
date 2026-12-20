@@ -1,0 +1,35 @@
+{
+  "id": "igbo-ukwu-bronzes",
+  "title": "Igbo-Ukwu Bronzes",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "trade"
+  ],
+  "region": "west-africa",
+  "date": {
+    "start": 850,
+    "end": 950,
+    "label": "9th–10th century",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Igbo-Ukwu, Anambra State, Nigeria",
+    "kind": "found",
+    "lat": 6.0167,
+    "lon": 7.0167
+  },
+  "image": {
+    "commons": "Bronze ornamental staff head, 9th century, Igbo-Ukwu.JPG",
+    "credit": "Photo: Ochiwar",
+    "date": "9th–10th century",
+    "license": "CC BY-SA 3.0",
+    "width": 2200,
+    "height": 3000
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Igbo-Ukwu"
+  },
+  "description": "Bronze vessels and ornaments of astonishing detail were found at Igbo-Ukwu in south-eastern Nigeria, first by a man digging a cistern in 1938. Made in the 9th or 10th century with the lost-wax technique, they are the oldest known bronze castings of West Africa. Glass beads buried with them came from as far as Egypt and India, a sign of long-distance trade.",
+  "wikidata": "Q1024641"
+}

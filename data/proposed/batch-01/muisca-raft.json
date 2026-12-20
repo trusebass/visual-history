@@ -1,0 +1,35 @@
+{
+  "id": "muisca-raft",
+  "title": "Muisca Raft",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "politics"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1295,
+    "end": 1410,
+    "label": "c. 1300–1400",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Pasca, Cundinamarca, Colombia",
+    "kind": "found",
+    "lat": 4.3075,
+    "lon": -74.3008
+  },
+  "image": {
+    "commons": "Balsa Muisca BOG 03 2018 8506.jpg",
+    "credit": "Photo: Mariordo (Mario Roberto Durán Ortiz)",
+    "date": "c. 1295–1410",
+    "license": "CC BY-SA 4.0",
+    "width": 4200,
+    "height": 2806
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Muisca_raft"
+  },
+  "description": "This small gold raft with a chief surrounded by attendants was found in 1969 in a cave near Pasca, Colombia. Made by the Muisca around 1300–1400, it shows the ceremony at Lake Guatavita in which a new ruler, covered in gold dust, offered gold to the lake. Spanish accounts of this ritual gave rise to the legend of El Dorado.",
+  "wikidata": "Q1276292"
+}

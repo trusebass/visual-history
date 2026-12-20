@@ -1,0 +1,36 @@
+{
+  "id": "benin-bronzes",
+  "title": "Benin Bronzes",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "west-africa",
+  "date": {
+    "start": 1500,
+    "end": 1700,
+    "label": "16th–17th century",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Benin City, Nigeria",
+    "kind": "made",
+    "lat": 6.335,
+    "lon": 5.627
+  },
+  "image": {
+    "commons": "Benin brass plaque 03 (cropped).jpg",
+    "credit": "Photo: Michel wal",
+    "date": "16th–17th century",
+    "license": "CC BY-SA 3.0",
+    "width": 2362,
+    "height": 3288
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Benin_Bronzes"
+  },
+  "description": "The Benin Bronzes are thousands of brass plaques and sculptures made for the royal palace of the Kingdom of Benin, in today's southern Nigeria, mostly from the 16th century onwards. The plaques record court life, ceremonies and the kingdom's contacts with Portuguese traders. British troops looted them when they sacked Benin City in 1897.",
+  "note": "Taken in the British punitive expedition of 1897 and scattered among museums worldwide; several countries have started to return them to Nigeria.",
+  "wikidata": "Q248101"
+}

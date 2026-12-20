@@ -1,0 +1,35 @@
+{
+  "id": "cliff-palace-mesa-verde",
+  "title": "Cliff Palace, Mesa Verde",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "trade"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1190,
+    "end": 1260,
+    "label": "c. 1190–1260",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Mesa Verde, Colorado, USA",
+    "kind": "made",
+    "lat": 37.1678,
+    "lon": -108.4733
+  },
+  "image": {
+    "commons": "Cliff Palace-Colorado-Mesa Verde NP.jpg",
+    "credit": "Photo: Tobi 87",
+    "date": "c. 1190–1260",
+    "license": "CC BY-SA 4.0",
+    "width": 4000,
+    "height": 2279
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Cliff_Palace"
+  },
+  "description": "Cliff Palace, built into an alcove of the canyon walls at Mesa Verde in Colorado, has about 150 rooms and 23 kivas, round ceremonial rooms. Ancestral Puebloans built it between about 1190 and 1260 and left the region by around 1300, probably after long droughts. Their descendants include today's Hopi, Zuni and other Pueblo peoples.",
+  "wikidata": "Q2979068"
+}

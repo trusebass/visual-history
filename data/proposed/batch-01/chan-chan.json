@@ -1,0 +1,35 @@
+{
+  "id": "chan-chan",
+  "title": "Chan Chan",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 850,
+    "end": 1470,
+    "label": "c. 850–1470",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Chan Chan, near Trujillo, Peru",
+    "kind": "made",
+    "lat": -8.1058,
+    "lon": -79.0744
+  },
+  "image": {
+    "commons": "Chan chan view1.jpg",
+    "credit": "Photo: Håkan Svensson",
+    "date": "c. 850–1470",
+    "license": "CC BY-SA 3.0",
+    "width": 1766,
+    "height": 1181
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Chan_Chan"
+  },
+  "description": "Chan Chan, on the north coast of Peru, was the capital of the Chimú kingdom and the largest adobe city of the Americas, covering about 20 square kilometres. Its walled palace compounds are decorated with reliefs of fish, birds and waves. The Inca conquered the Chimú around 1470 and took many of their metalworkers to Cusco.",
+  "wikidata": "Q277540"
+}

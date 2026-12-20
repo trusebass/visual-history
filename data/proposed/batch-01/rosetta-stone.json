@@ -1,0 +1,36 @@
+{
+  "id": "rosetta-stone",
+  "title": "Rosetta Stone",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "science"
+  ],
+  "region": "north-africa",
+  "date": {
+    "start": -196,
+    "end": -196,
+    "label": "196 BC",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Rashid (Rosetta), Nile Delta, Egypt",
+    "kind": "found",
+    "lat": 31.4397,
+    "lon": 30.3894
+  },
+  "image": {
+    "commons": "Rosetta Stone.JPG",
+    "credit": "Photo: Hans Hillewaert",
+    "date": "196 BC",
+    "license": "CC BY-SA 4.0",
+    "width": 3665,
+    "height": 4288
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Rosetta_Stone"
+  },
+  "description": "The Rosetta Stone carries the same decree of King Ptolemy V from 196 BC in three scripts: Egyptian hieroglyphs, Demotic and ancient Greek. French soldiers found it at Rashid (Rosetta) in the Nile Delta in 1799. Because the Greek text could be read, it helped Jean-François Champollion to decipher hieroglyphs in 1822.",
+  "note": "British forces took the stone from the French in 1801; it has been in the British Museum since 1802, and Egypt has asked for its return.",
+  "wikidata": "Q48584"
+}

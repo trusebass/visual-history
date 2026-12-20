@@ -1,0 +1,34 @@
+{
+  "id": "akan-goldweights",
+  "title": "Akan Goldweights",
+  "type": "artefact",
+  "themes": [
+    "trade"
+  ],
+  "region": "west-africa",
+  "date": {
+    "start": 1400,
+    "end": 1900,
+    "label": "c. 1400–1900",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Akan region (Kumasi), Ghana",
+    "kind": "made",
+    "lat": 6.6885,
+    "lon": -1.6244
+  },
+  "image": {
+    "commons": "Ashanti goldweights.JPG",
+    "credit": "Photo: Geni",
+    "date": "15th–19th century",
+    "license": "CC BY-SA 4.0",
+    "width": 2328,
+    "height": 2552
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Akan_goldweights"
+  },
+  "description": "The Akan peoples of today's Ghana and Côte d'Ivoire cast small brass weights to measure gold dust, the currency of their trade, from about the 15th to the late 19th century. Many are tiny sculptures of animals, people and objects that refer to proverbs. They are a record of a rich trading economy linked to the Sahara and the Atlantic coast.",
+  "wikidata": "Q4291228"
+}

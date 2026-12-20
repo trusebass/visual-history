@@ -1,0 +1,34 @@
+{
+  "id": "church-of-saint-george-lalibela",
+  "title": "Church of Saint George, Lalibela",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "east-africa",
+  "date": {
+    "start": 1190,
+    "end": 1250,
+    "label": "c. 1200",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Lalibela, Ethiopia",
+    "kind": "made",
+    "lat": 12.0317,
+    "lon": 39.0411
+  },
+  "image": {
+    "commons": "Lalibela, san giorgio, esterno 24.jpg",
+    "credit": "Photo: Sailko",
+    "date": "c. 1200",
+    "license": "CC BY 3.0",
+    "width": 6748,
+    "height": 5848
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Church_of_Saint_George%2C_Lalibela"
+  },
+  "description": "The Church of Saint George is one of eleven churches carved down into solid volcanic rock at Lalibela in Ethiopia, traditionally under King Gebre Mesqel Lalibela around 1200. Cut from the top downwards in the shape of a cross, it stands in a pit about 12 metres deep. Lalibela was meant as a 'New Jerusalem' and is still a place of pilgrimage.",
+  "wikidata": "Q7971367"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "golden-rhinoceros-of-mapungubwe",
+  "title": "Golden Rhinoceros of Mapungubwe",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "trade"
+  ],
+  "region": "southern-africa",
+  "date": {
+    "start": 1220,
+    "end": 1290,
+    "label": "c. 1220–1290",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Mapungubwe Hill, Limpopo, South Africa",
+    "kind": "found",
+    "lat": -22.1931,
+    "lon": 29.2389
+  },
+  "image": {
+    "commons": "UP rhino.JPG",
+    "credit": "Photo: Sian Tiley-Nel",
+    "date": "c. 1220–1290",
+    "license": "CC BY-SA 4.0",
+    "width": 800,
+    "height": 571
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Golden_Rhinoceros_of_Mapungubwe"
+  },
+  "description": "This small rhinoceros of gold foil over a wooden core was found in 1933 on Mapungubwe Hill, near where South Africa, Botswana and Zimbabwe meet. Mapungubwe was the centre of the first kingdom in southern Africa around 1220–1290, rich from trading gold and ivory towards the Indian Ocean. The rhino has become a symbol of that early African state.",
+  "wikidata": "Q28223155"
+}

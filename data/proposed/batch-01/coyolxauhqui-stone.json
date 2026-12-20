@@ -1,0 +1,34 @@
+{
+  "id": "coyolxauhqui-stone",
+  "title": "Coyolxauhqui Stone",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1473,
+    "end": 1473,
+    "label": "c. 1473",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Templo Mayor, Mexico City, Mexico",
+    "kind": "found",
+    "lat": 19.435,
+    "lon": -99.1314
+  },
+  "image": {
+    "commons": "Mexico-3980 - Coyolxauhqui Stone (2508259597).jpg",
+    "credit": "Photo: Dennis G. Jarvis",
+    "date": "c. 1473",
+    "license": "CC BY-SA 2.0",
+    "width": 2383,
+    "height": 2269
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Coyolxauhqui_Stone"
+  },
+  "description": "This large round stone shows the moon goddess Coyolxauhqui after her defeat by her brother, the war god Huitzilopochtli. It lay at the foot of the Templo Mayor, the main temple of the Aztec capital Tenochtitlan, and was carved around 1473. Electricity workers found it in 1978, which led to the excavation of the whole temple in the centre of Mexico City.",
+  "wikidata": "Q3903548"
+}

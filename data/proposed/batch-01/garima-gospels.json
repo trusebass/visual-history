@@ -1,0 +1,34 @@
+{
+  "id": "garima-gospels",
+  "title": "Garima Gospels",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "east-africa",
+  "date": {
+    "start": 400,
+    "end": 650,
+    "label": "c. 5th–7th century",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Abba Garima Monastery, near Adwa, Ethiopia",
+    "kind": "made",
+    "lat": 14.17,
+    "lon": 38.93
+  },
+  "image": {
+    "commons": "Illumination-from-Abba-Garima-gospel.jpg",
+    "credit": "Unknown Ethiopian scribes (photo of the manuscript)",
+    "date": "c. AD 400–650",
+    "license": "Public domain",
+    "width": 600,
+    "height": 900
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Garima_Gospels"
+  },
+  "description": "Kept for centuries at the Abba Garima monastery in northern Ethiopia, these Gospel books in the Ge'ez language are among the oldest surviving illustrated Christian manuscripts anywhere. Radiocarbon dating places them between roughly the 5th and 7th centuries. They show how early Christianity took root in the Kingdom of Aksum.",
+  "wikidata": "Q5523330"
+}

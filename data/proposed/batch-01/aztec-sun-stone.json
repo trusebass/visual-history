@@ -1,0 +1,35 @@
+{
+  "id": "aztec-sun-stone",
+  "title": "Aztec Sun Stone",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "science"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1502,
+    "end": 1521,
+    "label": "c. 1502–1521",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Zócalo, Mexico City, Mexico",
+    "kind": "found",
+    "lat": 19.4326,
+    "lon": -99.1332
+  },
+  "image": {
+    "commons": "Monolito de la Piedra del Sol.jpg",
+    "credit": "Photo: El Comandante",
+    "date": "c. 1502–1521",
+    "license": "CC BY-SA 3.0",
+    "width": 3648,
+    "height": 2736
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Aztec_sun_stone"
+  },
+  "description": "The Aztec Sun Stone, carved from basalt in the early 16th century, is 3.6 metres wide and weighs about 24 tonnes. Its centre shows a solar or earth deity, surrounded by the signs of the 20 days of the Aztec calendar and the four earlier ages of the world. Buried after the Spanish conquest, it was found in 1790 under the main square of Mexico City.",
+  "wikidata": "Q786806"
+}

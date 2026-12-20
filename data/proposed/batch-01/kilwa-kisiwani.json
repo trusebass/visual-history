@@ -1,0 +1,35 @@
+{
+  "id": "kilwa-kisiwani",
+  "title": "Ruins of Kilwa Kisiwani",
+  "type": "artefact",
+  "themes": [
+    "trade",
+    "culture"
+  ],
+  "region": "east-africa",
+  "date": {
+    "start": 1100,
+    "end": 1500,
+    "label": "12th–15th century",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Kilwa Kisiwani, Tanzania",
+    "kind": "made",
+    "lat": -8.9577,
+    "lon": 39.5137
+  },
+  "image": {
+    "commons": "Great Mosque Kilwa Interior.jpg",
+    "credit": "Photo: Khalidsalewa",
+    "date": "12th–15th century",
+    "license": "CC BY-SA 4.0",
+    "width": 3024,
+    "height": 4032
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani"
+  },
+  "description": "Kilwa Kisiwani, an island off the coast of Tanzania, was one of the richest Swahili trading cities from the 12th to the 15th century, controlling much of the gold trade from the interior. Its Great Mosque and the palace of Husuni Kubwa were among the largest buildings in sub-Saharan Africa at the time. The traveller Ibn Battuta called Kilwa one of the most beautiful cities in the world.",
+  "wikidata": "Q1741475"
+}

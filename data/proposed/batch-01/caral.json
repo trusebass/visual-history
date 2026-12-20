@@ -1,0 +1,35 @@
+{
+  "id": "caral",
+  "title": "Sacred City of Caral",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": -2600,
+    "end": -2000,
+    "label": "c. 2600–2000 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Caral, Supe Valley, Peru",
+    "kind": "made",
+    "lat": -10.8933,
+    "lon": -77.5203
+  },
+  "image": {
+    "commons": "Mayor Pyramid and circular enclosure. Caral, Peru.jpg",
+    "credit": "Photo: Jon Gudorf Photography",
+    "date": "c. 2600 BC",
+    "license": "CC BY-SA 2.0",
+    "width": 5097,
+    "height": 2792
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Caral"
+  },
+  "description": "Caral, in the Supe valley of Peru, is one of the oldest cities of the Americas, with stone platform pyramids and sunken plazas built from about 2600 BC, the time of the great Egyptian pyramids. Its people had no pottery and no writing, but organised large public works and lived from farming, fishing and trade in cotton. It belongs to the Norte Chico civilisation, the oldest known in the Americas.",
+  "wikidata": "Q219279"
+}

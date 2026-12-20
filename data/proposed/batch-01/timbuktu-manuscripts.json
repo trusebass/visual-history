@@ -1,0 +1,35 @@
+{
+  "id": "timbuktu-manuscripts",
+  "title": "Timbuktu Manuscripts",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "science"
+  ],
+  "region": "west-africa",
+  "date": {
+    "start": 1300,
+    "end": 1900,
+    "label": "c. 13th–19th century",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Timbuktu, Mali",
+    "kind": "made",
+    "lat": 16.7735,
+    "lon": -3.0074
+  },
+  "image": {
+    "commons": "Timbuktu-manuscripts-astronomy-mathematics.jpg",
+    "credit": "Photo: Elias Altmimi",
+    "date": "13th–19th century",
+    "license": "Public domain",
+    "width": 1024,
+    "height": 683
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Timbuktu_Manuscripts"
+  },
+  "description": "Hundreds of thousands of manuscripts on law, astronomy, medicine and religion were written or collected in Timbuktu, a centre of Islamic scholarship in the Mali and Songhai empires. Families kept them for centuries, and in 2012 librarians smuggled most of them to safety when armed groups occupied the city. They are a record of a long written tradition in West Africa.",
+  "wikidata": "Q2209578"
+}

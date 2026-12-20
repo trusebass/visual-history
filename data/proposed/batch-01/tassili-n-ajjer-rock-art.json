@@ -1,0 +1,35 @@
+{
+  "id": "tassili-n-ajjer-rock-art",
+  "title": "Rock Art of Tassili n'Ajjer",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "trade"
+  ],
+  "region": "north-africa",
+  "date": {
+    "start": -8000,
+    "end": -1,
+    "label": "c. 8000 BC onwards",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Tassili n'Ajjer plateau, Algeria",
+    "kind": "found",
+    "lat": 25.6667,
+    "lon": 9.0
+  },
+  "image": {
+    "commons": "The Tanzoumaitak cave painting in Tassili n'ajjer.jpg",
+    "credit": "Photo: IssamBarhoumi",
+    "date": "c. 8000 BC – 1 BC",
+    "license": "CC BY-SA 4.0",
+    "width": 5163,
+    "height": 2904
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
+  },
+  "description": "The sandstone plateau of Tassili n'Ajjer in south-eastern Algeria holds thousands of rock paintings and engravings made over several millennia, starting about 10,000 years ago. They show wild animals, then herds of cattle, and later horses and camels. Together they record how a green Sahara with lakes and grassland slowly turned into desert.",
+  "wikidata": "Q190048"
+}
