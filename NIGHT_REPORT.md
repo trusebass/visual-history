@@ -67,16 +67,174 @@ cd ~/Documents/Visual\ Inspiration/historical_images/website
 git switch v2-foundation
 cd public && python3 -m http.server 8000      # then open http://localhost:8000
 ```
-Batch-01 preview (the site **with** the 49 proposed items, built into `tests/out/preview/`,
-nothing committed): see §5.
+Batch-01 preview (the site **with** the 48 proposed items, built into `tests/out/preview/`,
+nothing committed): see `review/batch-01.md`.
 
 **Cloudflare preview: the build fails** (see "Decisions to confirm" 1). So there is no preview URL yet.
 
 ## 3. Test results
-BATCH_AND_TESTS_PLACEHOLDER
+All run at the end of the night on `v2-foundation`.
+
+**Data and build**
+```
+$ python3 scripts/validate.py
+100/100 items valid ✓
+$ python3 scripts/validate.py data/proposed/batch-01
+48/48 items valid ✓
+$ python3 scripts/build.py
+1/4 validate · 2/4 images (100 items) · 3/4 data · 4/4 page
+done: 100 items, index.json 15.1 KB (154 B/item)
+```
+(A build from scratch, with all images, takes about 25 s and makes 35 MB of WebP.)
+
+**Smoke test** (`python3 tests/smoke.py`, Chromium, desktop 1440×900 and phone 390×844 with touch):
+```
+desktop: PASS
+  ✓ gallery: 100 items, 33 tile elements in the page
+  ✓ image view opens with description, URL 'last-day-of-pompeii'
+  ✓ 'Show on the timeline' → timeline centred at 79 AD, highlighted 'The Last Day of Pompeii'
+  ✓ overview strip tap moves the timeline (79 AD → 2020); 18 card elements
+  ✓ 'Show on the map' → map flies to 'SARS-CoV-2 under the Microscope', preview card shown
+  ✓ time window: 399 BC – 2026 · 84 images → 399 BC – 1664 · 19 images (points 84 → 19)
+  ✓ tapping a map point shows a preview card
+  ✓ from the map: image view → 'Show on the timeline'
+  ✓ 'Show in the gallery' → gallery with the item highlighted
+  ✓ type filter 'Photographs' → 57 / 100
+  ✓ keyboard: T, M, G, R, 1, 0, A, ?, Esc
+  ✓ shared link #/item/death-of-socrates opens that image
+  ✓ console errors: 0
+phone: PASS
+  ✓ gallery: 100 items, 32 tile elements in the page
+  ✓ image view opens with description, URL 'last-day-of-pompeii'
+  ✓ 'Show on the timeline' → timeline centred at 79 AD, highlighted 'The Last Day of Pompeii'
+  ✓ overview strip tap moves the timeline (79 AD → 2015); 6 card elements
+  ✓ 'Show on the map' → map flies to 'The ATLAS Detector at the LHC', preview card shown
+  ✓ time window: 399 BC – 2026 · 84 images → 399 BC – 1664 · 19 images (points 84 → 19)
+  ✓ tapping a map points shows a preview card
+  ✓ from the map: image view → 'Show on the timeline'
+  ✓ 'Show in the gallery' → gallery with the item highlighted
+  ✓ type filter 'Photographs' → 57 / 100
+  ✓ shared link #/item/death-of-socrates opens that image
+  ✓ console errors: 0
+```
+
+**Phase 3 test with 2,000 synthetic items** (`python3 tests/perf.py`; the fake items live only in
+`tests/out/`, which git ignores):
+```
+2000 synthetic items in /Users/peque/Documents/Visual Inspiration/historical_images/website/tests/out/synthetic (287 KB index)
+desktop 1440×900: PASS
+  gallery (2000 items, page height 126,876 px): tile elements while scrolling: min 29, max 68, samples [29, 60, 52, 62, 65, 59, 61, 55, 34]
+  gallery frame times while wheel-scrolling: {'frames': 155, 'avg': 26, 'p95': 52, 'fps': 38}
+  timeline (track width 403,959 px): card elements while scrolling: min 11, max 36, samples [11, 28, 28, 28, 32, 34, 33, 33, 17]
+  timeline frame times while jumping through: {'frames': 52, 'avg': 48.4, 'p95': 66, 'fps': 21}
+  overview strip labels: ['74,504 BC', '3,000 BC', 'AD 1', '1000', '1500', '1800', '1900', '1950', '2026']  (+2 '//' compressed-time markers)
+  axis era markers near the start: ['≈ 6,637 years', '≈ 2,815 years', '≈ 3,236 years', '3,000 BC', 'AD 1', '1500', '1900']
+  map strip labels: ['74,504 BC', '10,000 BC', '3,000 BC', 'AD 1', '1500', '1900', '2026']
+  map time window: 1912 → 1297 points (AD 608 – 2026 · 1297 images); frame times while dragging: {'frames': 28, 'avg': 32.1, 'p95': 35.3, 'fps': 31}
+  type buttons: ['All', 'Art', 'PhotographsPhotos', 'ArtefactsFinds']
+  console errors: 0
+phone 390×844: PASS
+  gallery (2000 items, page height 108,856 px): tile elements while scrolling: min 31, max 75, samples [31, 66, 67, 64, 62, 65, 68, 63, 36]
+  gallery frame times while wheel-scrolling: {'frames': 174, 'avg': 16.9, 'p95': 18.6, 'fps': 59}
+  timeline (track width 378,598 px): card elements while scrolling: min 3, max 12, samples [3, 8, 9, 9, 9, 10, 11, 11, 5]
+  timeline frame times while jumping through: {'frames': 147, 'avg': 17.8, 'p95': 18.6, 'fps': 56}
+  overview strip labels: ['74,504 BC', 'AD 1', '1500', '1900', '2026']  (+2 '//' compressed-time markers)
+  axis era markers near the start: ['≈ 6,637 years', 'AD 1', '1500', '1900']
+  map strip labels: ['74,504 BC', '10,000 BC', 'AD 1', '1500', '1900', '2026']
+  map time window: 1912 → 1297 points (AD 608 – 2026 · 1297 images); frame times while dragging: {'frames': 30, 'avg': 36.1, 'p95': 83.3, 'fps': 28}
+  type buttons: ['All', 'Art', 'PhotographsPhotos', 'ArtefactsFinds']
+  console errors: 0
+```
+Tile elements stay far below 150 (max 75). Frame rates are from headless Chromium with
+software rendering on this Mac, so they are lower bounds; the phone profile reaches ~60 fps.
+
+**Deep-time screenshot** (`tests/out/perf-phone-timeline-deeptime.png`): the overview strip on top
+runs from "74,504 BC" to "2026"; the bold era labels "AD 1", "1500" and "1900" sit on it, and two
+slanted `//` marks show where the scale squeezes deep time (just after 74,504 BC and at 1500). Below,
+the first card is dated 74,504 BC, a faint large "74,504 BC" watermark runs behind the axis, and the
+next card (73,8… BC) peeks in from the right. The legend shows Artwork, Photograph and the new
+Artefact (terracotta). On desktop the strip also shows "3,000 BC", "1000", "1800" and "1950", and the
+axis has `//` markers labelled "≈ 6,637 years" and "≈ 2,815 years" between cards.
+The map screenshot shows clusters on all continents, the time strip with
+"74,504 BC · 10,000 BC · AD 1 · 1500 · 1900 · 2026", the window set to "AD 608 – 2026 · 1297 images",
+and the button "In space · 88".
+
+**Batch-01:** 48 items in `data/proposed/batch-01/`, review list in `review/batch-01.md`.
+With it, Europe drops from 46% to 31% of all items; Africa goes from 3 to 26 items, the Americas
+before 1500 from 2 to 23. Still empty: South Asia, Southeast Asia, Oceania, Australia (next batches).
+
 
 ## 4. Decisions to confirm
-DECISIONS_PLACEHOLDER
+Each is a choice I made so I could keep going. All are easy to change.
+
+1. **Cloudflare preview build fails. This needs you.** Every push of `v2-foundation` gets the
+   GitHub check "Workers Builds: visual-history" = *failure*. It fails **with and without**
+   `wrangler.jsonc` and with a `.node-version` file, so the cause is most likely in the dashboard's
+   build settings for non-`main` branches. I can't read the log (it needs your login).
+   Please open: **dash.cloudflare.com → Workers & Pages → visual-history → Deployments** (or the
+   "Builds" list) → the latest build of branch `v2-foundation` → **View build log**, and send me the
+   red lines plus a screenshot of **Settings → Build** (build command, deploy command,
+   *non-production branch deploy command*, root directory).
+   Locally, `npx wrangler deploy --dry-run` accepts the config. The good news: the GitHub check
+   name confirms the Worker is called **`visual-history`**, as guessed in `wrangler.jsonc`.
+   ⚠️ Don't merge to `main` before a preview works: `main` would hit the same problem.
+2. **Repo layout (§3.1) as proposed, `public/` committed** (Cloudflare needs no build step).
+3. **v1 online at `100.history.truijens.ch`:** branch `v1-live` is ready (local). Steps for you:
+   (a) `git push origin v1-live v1-100-depictions`; (b) Workers & Pages → Create → Import a
+   repository → `trusebass/visual-history`, **production branch `v1-live`**, Worker name
+   `visual-history-v1`, no build command, deploy command `npx wrangler deploy`;
+   (c) in that Worker: Settings → Domains & Routes → Add → Custom domain → `100.history.truijens.ch`.
+   Open question: v1's link-preview tags still say `https://history.truijens.ch/`. Keep them,
+   or point them to `100.`?
+4. **Places of the v1 items** (Wikidata, checked by hand). The judgement calls:
+   - Leif Erikson → L'Anse aux Meadows (Newfoundland), not Greenland
+   - Constantinople 1453 → region *Europe* (the city's historic core is on the European side)
+   - Raft of the Medusa → the wreck site off Mauritania (*West Africa*)
+   - Eclipse plate 1919 → Sobral, Brazil (I believe the famous plate is from Sobral, not Príncipe: please check)
+   - SARS-CoV-2 → Wuhan (outbreak first identified), not the NIAID lab in Montana
+   - First exoplanet → Paranal (VLT), Chile; Rubin first look → Cerro Pachón; 2024 eclipse → Dallas (where NASA's photographer was)
+   - Sputnik → Baikonur; first photo from space → White Sands launch site
+   - Titanic → Southampton (the photo shows the departure, not the sinking)
+   - Endurance → Weddell Sea, region *Global* (there is no Antarctica region)
+   - **16 space images** (Earthrise, Moon landing, Hubble, Webb, Mars rovers, black holes …) have
+     no map point; the map shows a button "In space · 16" listing them.
+5. **Item ids** are made from the titles (e.g. `a-man-on-the-moon-apollo-11`). They become
+   permanent once shared links exist: rename now if you want shorter ones.
+6. **Header text unchanged.** Note: it counts "43 paintings and 57 photographs"; once artefacts
+   arrive, that sentence no longer covers everything. New wording is your call (§2.6). The stats
+   line already shows an "artefacts" count when there are any.
+7. **Map:** minimal style with English country and ocean names. MapLibre and the base map come from
+   jsDelivr / OpenFreeMap (free, no key). Clusters stop merging above zoom 11; beyond that a tap
+   lists the items at that spot.
+8. **Topics:** *Culture & Religion* and *Trade & Daily Life* added (keys 7, 8). Topic chips and type
+   buttons only appear when at least one item uses them. When the bar is too wide (now possible on a
+   1440 px screen), the topics collapse into "Topics ▾", as v1 did below 1180 px.
+9. **Artefacts:** key `F`, label "Finds" on phones, terracotta colour (#c0602b) on the timeline,
+   overview strip and map.
+10. **Deep time on the timeline:** I kept v1's log-gap spacing (the brief asked for it) and added
+    labelled era markers plus `//` markers over gaps ≥ 1,000 years. A stricter alternative: put the
+    timeline itself on the piecewise scale. Say if you prefer that.
+11. **Details as one small file per item** (`data/details/<id>.json`). Cloudflare's free plan allows
+    20,000 files per deployment; with 4 files per item that's ~4,900 items. Before that, details
+    should be bundled (e.g. 50 per file). No action needed now.
+12. **Image quality:** WebP quality 72 / 76 / 80 for 400 / 900 / 2000 px; v1 used JPEG 78 / 82.
+    I looked at several and saw no difference; tell me if anything looks soft.
+13. **Batch-01:** monuments (pyramids, Machu Picchu, Cahokia …) are typed *artefact*, since they are
+    physical remains, as the brief's examples (Lalibela, Nazca, Moai) suggest. The two colonial-era
+    manuscripts painted by Indigenous artists (Codex Mendoza, Lienzo de Tlaxcala) are typed *art*.
+    Contested objects have a `note` (Rosetta Stone, Benin Bronzes, Nok). No human remains: the
+    Tutankhamun mask is the object, not the mummy.
+
 
 ## 5. What's next
-NEXT_PLACEHOLDER
+1. **You:** send the Cloudflare build log (decision 1). Then I fix the preview build, and we look at
+   the preview URL on your phone together (the brief asks for a real-phone test of the map).
+2. **You:** skim decisions 2–13 and `review/batch-01.md`; strike or swap items.
+3. Merge `v2-foundation` into `main` only after the preview works and you've said OK.
+   Push the tag `v1-100-depictions` and set up `100.history.truijens.ch` (decision 3).
+4. Move batch-01 into `data/items/`, build, commit. Then the next batches: Asia (South, Southeast,
+   Central and the steppe), Oceania & Australia, art beyond Europe, photographs beyond Europe and the US.
+5. Around 300 items: propose a new header text (your call) and update the link-preview description.
+6. Later / optional: a "play" button that slides the map time window through history; per-item
+   link previews; hosting the map tiles ourselves (PMTiles on R2) to have no third party at runtime.
+

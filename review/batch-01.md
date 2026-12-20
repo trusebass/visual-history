@@ -2,7 +2,7 @@
 
 48 proposed items: 23 from Africa, 25 from the Americas. Mostly artefacts, from 73,000 years ago
 to 1545. They fill the largest gaps in v1, which has no item from Central, East or (almost) West Africa
-and nothing from the Americas before Columbus.
+and only two items from the Americas before 1500.
 
 **Status:** the items are in `data/proposed/batch-01/` (one JSON file each), not in `data/items/`,
 so the site doesn't show them. They pass `scripts/validate.py`.
