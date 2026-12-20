@@ -42,6 +42,14 @@ export function initControls() {
   $("#help").onclick = () => $("#help").classList.remove("open");
   addEventListener("click", e => { if (!e.target.closest("#bar")) themesEl.classList.remove("open"); });
   Object.assign(app, { openLB, currentList, showIn, dropBroken, refresh, setView });
+  fitBar(); addEventListener("resize", fitBar);
+}
+
+// collapse the topic chips into the "Topics ▾" popover when the bar would not fit on the screen
+function fitBar() {
+  const bar = $("#bar");
+  bar.classList.remove("compact");
+  if (bar.scrollWidth > innerWidth - 24) bar.classList.add("compact");
 }
 
 function toggleTheme(k) { saveScroll(); state.themes.has(k) ? state.themes.delete(k) : state.themes.add(k); syncButtons(); refresh(true, true); }

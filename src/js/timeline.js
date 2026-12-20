@@ -170,7 +170,8 @@ function buildMini() {
     }
     kept.push(l);
   });
-  $("#miniLabels").innerHTML = kept.map(l => `<span class="ml ${l.cls || ""}${l.zz ? " zz" : ""}" style="left:${l.x.toFixed(1)}px">${esc(l.t)}</span>`).join("");
+  $("#miniLabels").innerHTML = kept.map(l => `<span class="ml ${l.cls || ""}" style="left:${l.x.toFixed(1)}px">${esc(l.t)}</span>`).join("")
+    + labels.filter(l => l.zz).map(l => `<i class="brk" style="left:${l.x.toFixed(1)}px" title="time compressed"></i>`).join("");
   updateMini(); updateBig();
 }
 function updateMini() {

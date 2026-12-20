@@ -164,7 +164,7 @@ function drawStrip() {
     if (kept.length && l.x - kept[kept.length - 1].x < minGap) { if (l.cls === "last") kept.pop(); else return; }
     kept.push(l);
   });
-  $("#mtLabels").innerHTML = kept.map(l => `<span class="ml ${l.cls}${l.zz ? " zz" : ""}" style="left:${l.x.toFixed(1)}px">${esc(l.t)}</span>`).join("")
+  $("#mtLabels").innerHTML = kept.map(l => `<span class="ml ${l.cls}" style="left:${l.x.toFixed(1)}px">${esc(l.t)}</span>`).join("")
     + scale.breaks.filter(b => b.compressed).map(b => `<i class="brk" style="left:${(b.t * W).toFixed(1)}px"></i>`).join("");
 }
 function placeWindow() {
