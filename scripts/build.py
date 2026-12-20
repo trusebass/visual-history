@@ -102,7 +102,9 @@ def index_record(it, meta, T, R, TY):
     d, p = it["date"], it["place"]
     space = p.get("kind") == "space"
     return [it["id"], it.get("short", it["title"]), TY.index(it["type"]), [T.index(t) for t in it["themes"]],
-            R.index(it["region"]), d.get("sort", d["start"]), d["start"], d["end"], d["label"],
+            R.index(it["region"]), d.get("sort", d["start"]),
+            0 if d["start"] == d.get("sort", d["start"]) else d["start"],   # 0 = same as the sort year (there is no year 0)
+            0 if d["end"] == d["start"] else d["end"], d["label"],          # 0 = same as start
             None if space else round(p["lat"], 3), None if space else round(p["lon"], 3),
             meta["ar"] if meta else round(it["image"]["width"] / it["image"]["height"], 4),
             meta["color"] if meta else "dddddd", it["image"]["credit"]]

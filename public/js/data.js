@@ -16,7 +16,7 @@ export async function loadIndex() {
   const F = Object.fromEntries(j.fields.map((f, i) => [f, i]));
   // the index is a list of arrays (shorter than objects); turn each row into an object once
   ITEMS = j.items.map((row, i) => {
-    const s = row[F.s] ?? row[F.y], e = row[F.e] ?? s;
+    const s = row[F.s] || row[F.y], e = row[F.e] || s;          // 0 means "same as the year before it"
     return {
       i, id: row[F.id], t: row[F.t], ty: TYPES[row[F.ty]].key, th: row[F.th].map(k => THEMES[k].key),
       rg: REGIONS[row[F.rg]].key, y: row[F.y], s, e, yl: row[F.yl], la: row[F.la], lo: row[F.lo],
