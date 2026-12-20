@@ -69,6 +69,10 @@ def check(path, it, seen):
     need(isinstance(L, dict) and bool(L.get("event") or L.get("more")), "links needs at least 'event' or 'more'")
     for k, u in L.items():
         need(isinstance(u, str) and u.startswith("https://"), f"links.{k} must be an https URL")
+    for label, v in (("description", it["description"]), ("place.name", p.get("name", "")), ("title", it["title"])):
+        need("TODO" not in v, f"{label} still says TODO")
+    if p.get("kind") != "space":
+        need(not (p.get("lat") == 0 and p.get("lon") == 0), "place is 0,0: coordinates missing")
     n = sentences(it["description"])
     need(1 <= n <= 4, f"description has {n} sentences (allowed 1–4)")
     need(len(it["description"]) <= 700, "description longer than 700 characters")

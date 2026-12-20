@@ -6,6 +6,9 @@
 
 Run:  python3 scripts/build.py              (normal build)
       python3 scripts/build.py --no-images  (skip image work; fast, for page edits)
+      python3 scripts/build.py --preview data/proposed/batch-01
+            (local preview: the site WITH a proposed batch, built into tests/out/preview/;
+             public/ and data/ stay untouched. Then: cd tests/out/preview && python3 -m http.server)
 
 Images: the source for item <id> is cache/originals/<id>.<ext>. If it is missing, the
 build downloads it from Wikimedia Commons. Results are recorded in data/derived/images.json
@@ -19,9 +22,10 @@ from common import CACHE, DATA, PUBLIC, ROOT, SRC, load_items, load_json, write_
 SIZES = (400, 900, 2000)          # longest side in pixels
 QUALITY = {400: 72, 900: 76, 2000: 80}
 DERIVED = DATA / "derived" / "images.json"
+OUT = PUBLIC                      # where the site is written (tests/out/preview for --preview)
 
-def run_validate():
-    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "validate.py")])
+def run_validate(folder=None):
+    r = subprocess.run([sys.executable, str(ROOT / "scripts" / "validate.py")] + ([str(folder)] if folder else []))
     if r.returncode:
         sys.exit("validate.py failed: fix the items above, then build again.")
 
@@ -46,7 +50,7 @@ def fetch_original(it):
 def make_images(it, src):
     from PIL import Image, ImageOps
     Image.MAX_IMAGE_PIXELS = None                     # some scans are > 500 megapixels
-    out = PUBLIC / "img" / it["id"]; out.mkdir(parents=True, exist_ok=True)
+    out = OUT / "img" / it["id"]; out.mkdir(parents=True, exist_ok=True)
     with Image.open(src) as im:
         if im.format == "JPEG":
             im.draft("RGB", (2600, 2600))                # decode huge JPEGs at a reduced size: much faster
@@ -67,13 +71,13 @@ def make_images(it, src):
     return {"commons": it["image"]["commons"], "ar": round(ar, 4),
             "color": "%02x%02x%02x" % small, "src_bytes": src.stat().st_size}
 
-def images(items, skip):
-    derived = load_json(DERIVED) if DERIVED.exists() else {}
+def images(items, skip, derived_path):
+    derived = load_json(derived_path) if derived_path.exists() else {}
     changed = False
     for it in items:
         meta = derived.get(it["id"])
         done = meta and meta["commons"] == it["image"]["commons"] and all(
-            (PUBLIC / "img" / it["id"] / f"{L}.webp").exists() for L in SIZES)
+            (OUT / "img" / it["id"] / f"{L}.webp").exists() for L in SIZES)
         if done or skip:
             if not done:
                 print(f"  ! {it['id']}: images missing (skipped with --no-images)")
@@ -84,12 +88,12 @@ def images(items, skip):
         print(f"  ✓ {it['id']}  ({time.time() - t:.1f}s)", flush=True)
     ids = {it["id"] for it in items}
     for k in [k for k in derived if k not in ids]:           # item removed → drop its images
-        del derived[k]; shutil.rmtree(PUBLIC / "img" / k, ignore_errors=True); changed = True
-    for d in (PUBLIC / "img").glob("*"):
+        del derived[k]; shutil.rmtree(OUT / "img" / k, ignore_errors=True); changed = True
+    for d in (OUT / "img").glob("*"):
         if d.is_dir() and d.name not in ids:
             shutil.rmtree(d)
     if changed:
-        write_json(DERIVED, dict(sorted(derived.items())))
+        write_json(derived_path, dict(sorted(derived.items())))
     return derived
 
 INDEX_FIELDS = ["id", "t", "ty", "th", "rg", "y", "s", "e", "yl", "la", "lo", "ar", "col", "c"]
@@ -117,32 +121,45 @@ def details_record(it):
 def copy_src():
     for p in SRC.rglob("*"):
         if p.is_file() and p.name != ".DS_Store":
-            dst = PUBLIC / p.relative_to(SRC); dst.parent.mkdir(parents=True, exist_ok=True)
+            dst = OUT / p.relative_to(SRC); dst.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(p, dst)
 
 def main():
+    global OUT
     skip = "--no-images" in sys.argv
     t0 = time.time()
     print("1/4 validate"); run_validate()
-    items = sorted((it for _, it in load_items()), key=sort_key)
-    print(f"2/4 images ({len(items)} items)"); derived = images(items, skip)
+    items = [it for _, it in load_items()]
+    derived_path = DERIVED
+    if "--preview" in sys.argv:                                 # add a proposed batch, build elsewhere
+        extra = Path(sys.argv[sys.argv.index("--preview") + 1])
+        run_validate(extra)
+        items += [it for _, it in load_items(extra)]
+        OUT = ROOT / "tests" / "out" / "preview"; OUT.mkdir(parents=True, exist_ok=True)
+        derived_path = OUT / "derived-images.json"
+        if not derived_path.exists() and DERIVED.exists(): shutil.copy2(DERIVED, derived_path)
+        for p in (PUBLIC / "img").glob("*"):                    # reuse the images already made
+            if not (OUT / "img" / p.name).exists():
+                (OUT / "img").mkdir(exist_ok=True); shutil.copytree(p, OUT / "img" / p.name)
+    items = sorted(items, key=sort_key)
+    print(f"2/4 images ({len(items)} items)"); derived = images(items, skip, derived_path)
     print("3/4 data")
     T, R, TY = keys("themes"), keys("regions"), keys("types")
     used_t = sorted({t for it in items for t in it["themes"]}, key=T.index)
     index = {"fields": INDEX_FIELDS, "types": load_json(DATA / "types.json"), "themes": load_json(DATA / "themes.json"),
              "regions": load_json(DATA / "regions.json"), "sizes": list(SIZES),
              "items": [index_record(it, derived.get(it["id"]), T, R, TY) for it in items]}
-    write_json(PUBLIC / "data" / "index.json", index, compact=True)
-    det = PUBLIC / "data" / "details"
+    write_json(OUT / "data" / "index.json", index, compact=True)
+    det = OUT / "data" / "details"
     shutil.rmtree(det, ignore_errors=True)
     for it in items:
         write_json(det / f"{it['id']}.json", details_record(it), compact=True)
     print("4/4 page")
-    for p in PUBLIC.glob("*"):                                 # clear old page files, keep img/ and data/
-        if p.name not in ("img", "data"):
+    for p in OUT.glob("*"):                                 # clear old page files, keep img/ and data/
+        if p.name not in ("img", "data", "derived-images.json"):
             shutil.rmtree(p) if p.is_dir() else p.unlink()
     copy_src()
-    size = (PUBLIC / "data" / "index.json").stat().st_size
+    size = (OUT / "data" / "index.json").stat().st_size
     print(f"done in {time.time() - t0:.1f}s: {len(items)} items, index.json {size / 1024:.1f} KB "
           f"({size / max(1, len(items)):.0f} B/item), themes in use: {', '.join(used_t)}")
 
