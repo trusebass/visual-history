@@ -12,6 +12,13 @@ from common import UA
 
 API = "https://commons.wikimedia.org/w/api.php"
 
+def _pause(seconds, why):
+    # Wikimedia sometimes asks for very long pauses; cap them and say so, so the build never looks frozen
+    seconds = min(seconds, 300)
+    if seconds >= 20:
+        print(f"    (Wikimedia: {why}, waiting {seconds}s)", flush=True)
+    time.sleep(seconds)
+
 def _get(params, tries=8):
     # Wikimedia rate-limits busy clients (HTTP 429): go slowly and wait as long as it asks
     params = dict(params, format="json")
@@ -26,7 +33,7 @@ def _get(params, tries=8):
             wait = int(r.headers.get("retry-after", 0) or 0)
         except requests.RequestException:
             wait = 0
-        time.sleep(wait + 8 * (a + 1))
+        _pause(wait + 8 * (a + 1), "busy")
     raise RuntimeError(f"Commons API failed for {params.get('titles')}")
 
 def strip_html(s):
@@ -69,16 +76,17 @@ def download(url, dest):
     dest = Path(dest); dest.parent.mkdir(parents=True, exist_ok=True)
     for a in range(5):
         try:
-            with requests.get(url, headers=UA, timeout=120, stream=True) as r:
+            with requests.get(url, headers=UA, timeout=(20, 60), stream=True) as r:
                 if r.status_code == 429:
-                    time.sleep(int(r.headers.get("retry-after", 0) or 0) + 10 * (a + 1)); continue
+                    _pause(int(r.headers.get("retry-after", 0) or 0) + 10 * (a + 1), "rate limit"); continue
                 r.raise_for_status()
                 tmp = dest.with_suffix(dest.suffix + ".part")
                 with open(tmp, "wb") as f:
                     for chunk in r.iter_content(1 << 16):
                         f.write(chunk)
                 tmp.rename(dest); return dest
-        except requests.RequestException:
+        except requests.RequestException as e:
+            print(f"    (download error: {type(e).__name__}, retrying)", flush=True)
             time.sleep(3 * (a + 1))
     raise RuntimeError(f"download failed: {url}")
 
