@@ -4,5 +4,8 @@
 {
   "name": "visual-history",
   "compatibility_date": "2025-06-01",
-  "assets": { "directory": "./public" }
+  "assets": { "directory": "./public" },
+  // Branch builds (e.g. v2-foundation) run `npx wrangler preview`, which requires this block.
+  // Empty = previews use the same settings as production (assets, compatibility date).
+  "previews": {}
 }
