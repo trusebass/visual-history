@@ -134,7 +134,7 @@ async def profile(p, url, name, **ctx):
             if (!f) return null; const p = map.project(f.geometry.coordinates); return [p.x, p.y]; })""")
         if pt2: await (pg.touchscreen.tap if touch else pg.mouse.click)(pt2[0], pt2[1]); await pg.wait_for_timeout(800)
     got_card = await pg.locator("#mapCard:not([hidden]) .it").count() > 0
-    r.check(got_card, f"tapping a map {pt[2] if pt else 'point'} shows a preview card")
+    r.check(got_card, f"tapping a map {'cluster' if pt and pt[2] == 'clusters' else 'point'} shows a preview card")
     if got_card:
         await tap("#mapCard .it >> nth=0"); await pg.wait_for_selector("#lb.open")
         await tap(".jump[data-v=timeline]"); await pg.wait_for_timeout(600)
