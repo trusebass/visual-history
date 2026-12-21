@@ -19,6 +19,7 @@ const STYLE = "https://tiles.openfreemap.org/styles/positron";
 // The relief is Natural Earth II (public domain), served by OpenFreeMap as images up to zoom 6.
 // Those images are coarse and have a white sea, so the sharp vector water is drawn on top of them.
 const RELIEF = "https://tiles.openfreemap.org/natural_earth/ne2sr/{z}/{x}/{y}.png";
+const DEM = "https://elevation-tiles-prod.s3.amazonaws.com/terrarium/{z}/{x}/{y}.png";
 const NAME = ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name"]];
 const COLOUR = { art: "#111111", photo: "#ffffff", artefact: "#c0602b" };
 const CLUSTER_MAX = 11;                       // above this zoom, points are never merged
@@ -95,24 +96,62 @@ async function init() {
 // Build the atlas style from OpenFreeMap's "positron": keep its data sources and a few layers, restyled.
 function atlas(base) {
   const L = Object.fromEntries(base.layers.map(l => [l.id, l]));
+  const OMT = { source: "openmaptiles" };
+  const zoom = (...stops) => ["interpolate", ["linear"], ["zoom"], ...stops];
+  const halo = "rgba(246,241,230,0.85)";
   const label = (id, colour, halo, extra) => ({ ...L[id],
     layout: { ...L[id].layout, "text-field": NAME, ...extra },
     paint: { ...L[id].paint, "text-color": colour, "text-halo-color": halo, "text-halo-width": 1.2 } });
-  const country = id => label(id, "#4a3f33", "rgba(246,241,230,0.85)",
+  const country = id => label(id, "#4a3f33", halo,
     { "text-transform": "uppercase", "text-letter-spacing": 0.12, "text-size": 10.5, "text-font": ["Noto Sans Regular"] });
+  // Places appear step by step as you zoom in: capitals, then big cities, then all cities, then towns.
+  // Symbols never overlap (MapLibre drops the less important one), so the map stays readable.
+  const place = (id, minzoom, filter, size, font = "Noto Sans Regular") => ({ id, type: "symbol", ...OMT, "source-layer": "place",
+    minzoom, filter: ["all", ...filter],
+    layout: { "text-field": NAME, "text-font": [font], "text-size": size, "text-max-width": 8,
+              "symbol-sort-key": ["coalesce", ["get", "rank"], 99] },          // lower rank = more important, placed first
+    paint: { "text-color": "#3a3129", "text-halo-color": halo, "text-halo-width": 1.4 } });
+  const road = (id, minzoom, classes, width, colour) => ({ id, type: "line", ...OMT, "source-layer": "transportation", minzoom,
+    filter: ["all", ["match", ["get", "class"], classes, true, false], ["!=", ["get", "brunnel"], "tunnel"]],
+    layout: { "line-cap": "round", "line-join": "round" },
+    paint: { "line-color": colour, "line-width": width, "line-opacity": zoom(minzoom, 0, minzoom + 1, 1) } });
   return { ...base,
     projection: { type: "globe" },              // round Earth when zoomed out, flat when zoomed in
     sky: { "sky-color": "#dfe7ec", "horizon-color": "#f3efe6", "fog-color": "#f3efe6",
-           "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 5, 1, 7, 0] },
-    sources: { ...base.sources, relief: { type: "raster", tiles: [RELIEF], tileSize: 256, maxzoom: 6,
-      attribution: '<a href="https://www.naturalearthdata.com/">Natural Earth</a>' } },
+           "atmosphere-blend": zoom(0, 1, 5, 1, 7, 0) },
+    sources: { ...base.sources,
+      relief: { type: "raster", tiles: [RELIEF], tileSize: 256, maxzoom: 6,
+        attribution: '<a href="https://www.naturalearthdata.com/">Natural Earth</a>' },
+      // elevation (AWS open data, "Terrain Tiles" by Mapzen): lets the browser draw hill shading at any zoom
+      dem: { type: "raster-dem", encoding: "terrarium", tiles: [DEM], tileSize: 256, maxzoom: 12,
+        attribution: '<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Terrain: Mapzen</a>' } },
     layers: [
       { id: "background", type: "background", paint: { "background-color": "#ece6d8" } },
       { id: "relief", type: "raster", source: "relief", paint: { "raster-saturation": -0.25, "raster-contrast": 0.05,
-        "raster-brightness-min": 0.08, "raster-opacity": ["interpolate", ["linear"], ["zoom"], 5, 1, 7, 0] } },   // fades out where the images run out of detail
+        "raster-brightness-min": 0.08, "raster-opacity": zoom(5, 1, 7, 0) } },   // fades out where the images run out of detail
+      // …and hill shading and forests take over, so zoomed-in land never looks empty
+      { id: "hills", type: "hillshade", source: "dem", minzoom: 5, paint: { "hillshade-exaggeration": zoom(5, 0, 7, 0.45, 12, 0.3),
+        "hillshade-shadow-color": "#6b5a45", "hillshade-highlight-color": "#fbf8f1", "hillshade-accent-color": "#8a7a66" } },
+      { id: "forest", type: "fill", ...OMT, "source-layer": "landcover", minzoom: 6, filter: ["==", ["get", "class"], "wood"],
+        paint: { "fill-color": "#b9c7a0", "fill-opacity": zoom(6, 0, 7.5, 0.45) } },
+      { ...L.landuse_residential, minzoom: 9, paint: { "fill-color": "#ddd1bd", "fill-opacity": zoom(9, 0, 10, 0.6) } },   // towns as soft patches
       { ...L.water, paint: { "fill-color": "#b7ccd4" } },
+      { id: "rivers", type: "line", ...OMT, "source-layer": "waterway", minzoom: 3, filter: ["==", ["get", "class"], "river"],
+        layout: { "line-cap": "round" }, paint: { "line-color": "#9dbcc8", "line-width": zoom(3, 0.4, 8, 1, 12, 1.6), "line-opacity": zoom(3, 0, 4, 1) } },
+      { ...L.boundary_3, minzoom: 5, paint: { "line-color": "#8a7a66", "line-opacity": 0.3, "line-width": 0.5, "line-dasharray": [1, 2] } },
+      road("roads-major", 9, ["trunk", "primary"], zoom(9, 0.4, 13, 1.6), "#e0d2bb"),
+      road("roads-motorway", 7, ["motorway"], zoom(7, 0.5, 13, 2.2), "#d9c4a2"),
       { ...L.boundary_2, paint: { ...L.boundary_2.paint, "line-color": "#8a7a66", "line-opacity": 0.55, "line-width": 0.7, "line-dasharray": [3, 2] } },
       label("water_name_point_label", "#4d6f7f", "rgba(255,255,255,0.4)", { "text-font": ["Noto Sans Italic"] }),
+      { id: "river-names", type: "symbol", ...OMT, "source-layer": "waterway", minzoom: 6.5,
+        filter: ["all", ["==", ["get", "class"], "river"], ["has", "name:en"]],   // only rivers with an English name: the big, known ones
+        layout: { "text-field": NAME, "text-font": ["Noto Sans Italic"], "text-size": zoom(6.5, 10, 12, 12), "symbol-placement": "line",
+                  "text-letter-spacing": 0.1, "symbol-spacing": 400 },
+        paint: { "text-color": "#4d6f7f", "text-halo-color": "rgba(246,241,230,0.7)", "text-halo-width": 1.2 } },
+      place("towns", 8.5, [["==", ["get", "class"], "town"]], zoom(8.5, 10, 12, 12)),
+      place("cities", 5, [["==", ["get", "class"], "city"], ["!=", ["get", "capital"], 2],
+        ["<=", ["coalesce", ["get", "rank"], 99], 7]], zoom(5, 10.5, 10, 13)),
+      place("capitals", 3.5, [["==", ["get", "class"], "city"], ["==", ["get", "capital"], 2]], zoom(3.5, 10.5, 10, 14), "Noto Sans Bold"),
       country("label_country_1"), country("label_country_2"), country("label_country_3"),
     ] };
 }
