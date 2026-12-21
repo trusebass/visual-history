@@ -71,6 +71,8 @@ def make_images(it, src):
     return {"commons": it["image"]["commons"], "ar": round(ar, 4),
             "color": "%02x%02x%02x" % small, "src_bytes": src.stat().st_size}
 
+FAILED = []                                   # images that could not be downloaded this time
+
 def images(items, skip, derived_path):
     derived = load_json(derived_path) if derived_path.exists() else {}
     changed = False
@@ -82,7 +84,11 @@ def images(items, skip, derived_path):
             if not done:
                 print(f"  ! {it['id']}: images missing (skipped with --no-images)")
             continue
-        src = find_original(it) or fetch_original(it)
+        try:
+            src = find_original(it) or fetch_original(it)
+        except RuntimeError as e:                    # one stubborn download must not stop the whole build
+            print(f"  ! {it['id']}: {e}; skipped, run the build again later", flush=True)
+            FAILED.append(it["id"]); continue
         t = time.time()
         derived[it["id"]] = make_images(it, src); changed = True
         print(f"  ✓ {it['id']}  ({time.time() - t:.1f}s)", flush=True)
@@ -164,6 +170,8 @@ def main():
     size = (OUT / "data" / "index.json").stat().st_size
     print(f"done in {time.time() - t0:.1f}s: {len(items)} items, index.json {size / 1024:.1f} KB "
           f"({size / max(1, len(items)):.0f} B/item), themes in use: {', '.join(used_t)}")
+    if FAILED:                                # the site is built, but say clearly what is missing
+        sys.exit(f"{len(FAILED)} image(s) could not be downloaded: {', '.join(FAILED)}. Run the build again later.")
 
 if __name__ == "__main__":
     main()
