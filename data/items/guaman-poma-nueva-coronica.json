@@ -1,0 +1,35 @@
+{
+  "id": "guaman-poma-nueva-coronica",
+  "title": "Guaman Poma's Letter to the King",
+  "type": "art",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1615,
+    "end": 1615,
+    "label": "c. 1615",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Viceroyalty of Peru (Andes), approximate",
+    "kind": "made",
+    "lat": -13.532,
+    "lon": -71.9675
+  },
+  "image": {
+    "commons": "Guamán Poma 1615 - Martín Arbieto y Don Tomás Topa Ynga (p. 461-462).jpg",
+    "credit": "Felipe Guamán Poma de Ayala",
+    "date": "c. 1615",
+    "license": "Public domain",
+    "width": 830,
+    "height": 1206
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/El_primer_nueva_cor%C3%B3nica_y_buen_gobierno"
+  },
+  "description": "Felipe Guaman Poma de Ayala, an Andean nobleman, wrote a letter of nearly 1,200 pages to King Philip III of Spain, finished around 1615, with almost 400 drawings of Inca history and of life under Spanish rule. This page shows Martín Hurtado de Arbieto, the Spanish captain who in 1572 led the campaign that ended the last Inca state at Vilcabamba, with an Inca noble. The manuscript, which sharply criticises colonial abuses, lay unknown in Copenhagen until it was found in 1908.",
+  "wikidata": "Q3050351"
+}

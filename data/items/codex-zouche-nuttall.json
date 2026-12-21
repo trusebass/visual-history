@@ -1,0 +1,35 @@
+{
+  "id": "codex-zouche-nuttall",
+  "title": "Codex Zouche-Nuttall",
+  "type": "art",
+  "themes": [
+    "politics",
+    "war"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1350,
+    "end": 1500,
+    "label": "14th–15th century",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Mixteca region, Oaxaca, Mexico (approximate)",
+    "kind": "made",
+    "lat": 17.3,
+    "lon": -97.7
+  },
+  "image": {
+    "commons": "Codex Zouche-Nuttall, page 20.jpg",
+    "credit": "Unknown Mixtec painters",
+    "date": "14th–15th century",
+    "license": "Public domain",
+    "width": 515,
+    "height": 375
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Codex_Zouche-Nuttall"
+  },
+  "description": "The Codex Zouche-Nuttall is one of very few books to survive from Mexico before the Spanish conquest: a long strip of deerskin, folded like a screen and painted on both sides. It records the genealogies, marriages and wars of Mixtec rulers in Oaxaca, above all the conquests of Lord Eight Deer Jaguar Claw, who lived from 1063 to 1115. Read in a zigzag along red guide lines, it is a history written almost entirely in pictures.",
+  "wikidata": "Q1106134"
+}

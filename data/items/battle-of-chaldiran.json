@@ -1,0 +1,35 @@
+{
+  "id": "battle-of-chaldiran",
+  "title": "Battle of Chaldiran",
+  "type": "art",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": 1514,
+    "end": 1514,
+    "label": "23 August 1514",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Chaldiran, West Azerbaijan, Iran",
+    "kind": "event",
+    "lat": 39.07,
+    "lon": 44.38
+  },
+  "image": {
+    "commons": "A painting in Chehel Sotoun1.jpg",
+    "credit": "Safavid court painters (photo: Amir Pashaei)",
+    "date": "mural in the Chehel Sotoun palace, Isfahan (17th century, repainted later)",
+    "license": "CC BY-SA 4.0",
+    "width": 1612,
+    "height": 1726
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Chaldiran"
+  },
+  "description": "At Chaldiran in north-western Iran, on 23 August 1514, the Ottoman army of Sultan Selim I, with cannon and Janissaries armed with muskets, defeated the cavalry of Shah Ismail I, founder of the Safavid dynasty. The battle began more than a century of wars between the Sunni Ottoman and Shia Safavid empires, whose border still runs roughly between today's Turkey and Iran. Despite the defeat, the Safavids commemorated it in this large mural in the Chehel Sotoun palace in Isfahan, which celebrates the shah's courage.",
+  "wikidata": "Q745110"
+}

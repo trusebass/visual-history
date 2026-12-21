@@ -1,0 +1,35 @@
+{
+  "id": "mansa-musa-catalan-atlas",
+  "title": "Mansa Musa in the Catalan Atlas",
+  "type": "art",
+  "themes": [
+    "trade",
+    "politics"
+  ],
+  "region": "west-africa",
+  "date": {
+    "start": 1375,
+    "end": 1375,
+    "label": "1375 (Mansa Musa ruled c. 1312–1337)",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Mali Empire (Timbuktu), approximate",
+    "kind": "event",
+    "lat": 16.7666,
+    "lon": -3.0026
+  },
+  "image": {
+    "commons": "Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg",
+    "credit": "Attributed to Abraham Cresques",
+    "date": "1375",
+    "license": "Public domain",
+    "width": 1856,
+    "height": 2118
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Mansa_Musa"
+  },
+  "description": "This detail of the Catalan Atlas, a world map made on Majorca in 1375, shows Mansa Musa, ruler of the Mali Empire, seated on a throne and holding up a piece of gold. His pilgrimage to Mecca in 1324, with a huge caravan carrying gold, made him famous around the Mediterranean; in Cairo he gave away so much gold that its value fell. The map shows how European mapmakers, who had never been there, imagined West Africa as a land of gold at the far end of the Saharan trade routes.",
+  "wikidata": "Q309333"
+}

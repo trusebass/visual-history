@@ -1,0 +1,35 @@
+{
+  "id": "battle-of-ueno",
+  "title": "Battle of Ueno",
+  "type": "art",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1868,
+    "end": 1868,
+    "label": "4 July 1868",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Ueno, Tokyo, Japan",
+    "kind": "event",
+    "lat": 35.7148,
+    "lon": 139.7734
+  },
+  "image": {
+    "commons": "UenoSenso.jpg",
+    "credit": "Utagawa Yoshimori",
+    "date": "19th century",
+    "license": "Public domain",
+    "width": 2100,
+    "height": 1033
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Boshin_War"
+  },
+  "description": "On 4 July 1868 the new imperial government's army attacked the Shōgitai, a band of samurai loyal to the overthrown Tokugawa shogun, entrenched around the Kan'ei-ji temple at Ueno in Edo (Tokyo). Modern Armstrong guns ended the battle in a single day, and much of the temple burned. Woodblock prints like this one spread news of the Boshin War, in which the shogunate fell and power returned to the emperor in the Meiji Restoration.",
+  "wikidata": "Q309184"
+}

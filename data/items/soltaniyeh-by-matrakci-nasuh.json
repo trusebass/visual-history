@@ -1,0 +1,35 @@
+{
+  "id": "soltaniyeh-by-matrakci-nasuh",
+  "title": "Soltaniyeh, Painted by Matrakçı Nasuh",
+  "type": "art",
+  "themes": [
+    "war",
+    "exploration"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": 1534,
+    "end": 1537,
+    "label": "c. 1534–1537",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Soltaniyeh, Zanjan, Iran",
+    "kind": "event",
+    "lat": 36.4344,
+    "lon": 48.7967
+  },
+  "image": {
+    "commons": "Soltaniyeh map by Matrakçı Nasuh, circa 1550.jpg",
+    "credit": "Matrakçı Nasuh",
+    "date": "c. 1537",
+    "license": "Public domain",
+    "width": 2933,
+    "height": 2010
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Matrak%C3%A7%C4%B1_Nasuh"
+  },
+  "description": "Matrakçı Nasuh, an Ottoman soldier, mathematician and historian, accompanied Sultan Suleiman the Magnificent on his campaign against Safavid Iran and Iraq in 1534–1536 and painted the towns along the route. His view of Soltaniyeh shows the great domed mausoleum of the Mongol ruler Öljaitü among streets, gardens and animals. His paintings, half map and half picture, are an early record of how these cities looked.",
+  "wikidata": "Q4115413"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "regaining-anqing-taiping",
+  "title": "Regaining the City of Anqing",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1861,
+    "end": 1861,
+    "label": "1861",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Anqing, Anhui, China",
+    "kind": "event",
+    "lat": 30.5435,
+    "lon": 117.0636
+  },
+  "image": {
+    "commons": "Regaining the Provincial City Anqing2.jpg",
+    "credit": "Wu Youru",
+    "date": "late 19th century",
+    "license": "Public domain",
+    "width": 1024,
+    "height": 595
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Taiping_Rebellion"
+  },
+  "description": "The Taiping Rebellion (1850–1864), led by Hong Xiuquan, who believed he was the younger brother of Jesus, set up a rival state in southern China with its capital at Nanjing. In 1861 the Qing government's Xiang Army retook the city of Anqing after a long siege, opening the way down the Yangtze to Nanjing; this Qing court painting celebrates that victory. With an estimated 20 to 30 million deaths, the war was one of the deadliest in history.",
+  "wikidata": "Q192408"
+}

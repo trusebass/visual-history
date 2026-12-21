@@ -1,0 +1,35 @@
+{
+  "id": "tomb-of-nebamun",
+  "title": "Nebamun Hunting in the Marshes",
+  "type": "art",
+  "themes": [
+    "culture"
+  ],
+  "region": "north-africa",
+  "date": {
+    "start": -1350,
+    "end": -1350,
+    "label": "c. 1350 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Theban Necropolis, Luxor, Egypt",
+    "kind": "found",
+    "lat": 25.7333,
+    "lon": 32.6083
+  },
+  "image": {
+    "commons": "TombofNebamun-2.jpg",
+    "credit": "Unknown Egyptian painter",
+    "date": "c. 1350 BC",
+    "license": "Public domain",
+    "width": 1962,
+    "height": 1828
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Tomb_of_Nebamun"
+  },
+  "description": "This wall painting from the tomb of Nebamun, an accountant in the temple of Amun at Thebes, shows him hunting birds in the papyrus marshes with his wife and daughter. Painted around 1350 BC, it pictures a pleasure he hoped to enjoy forever in the afterlife, with a cat catching birds, butterflies and fish in fine detail. The painting was cut from the tomb in the 1820s, and the tomb's location has since been lost.",
+  "note": "Removed from the tomb in the 1820s; now in the British Museum, London.",
+  "wikidata": "Q1540871"
+}

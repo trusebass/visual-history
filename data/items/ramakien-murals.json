@@ -1,0 +1,34 @@
+{
+  "id": "ramakien-murals",
+  "title": "Ramakien Murals at Wat Phra Kaew",
+  "type": "art",
+  "themes": [
+    "culture"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": 1782,
+    "end": 1809,
+    "label": "first painted 1782–1809, repainted since",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Wat Phra Kaew, Bangkok, Thailand",
+    "kind": "made",
+    "lat": 13.7516,
+    "lon": 100.4927
+  },
+  "image": {
+    "commons": "จิตรกรรมรามเกียรติ์วัดพระแก้ว ตอนหนุมานอาสาอมพลับพลาพระราม.jpg",
+    "credit": "Thai court painters (photo: Mastertongapollo)",
+    "date": "first painted 1782–1809, repainted since",
+    "license": "CC BY-SA 4.0",
+    "width": 7514,
+    "height": 5012
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ramakien"
+  },
+  "description": "The galleries around the Temple of the Emerald Buddha in Bangkok are covered by 178 painted scenes of the Ramakien, the Thai version of the Indian epic Ramayana. They were first painted under King Rama I, who founded Bangkok as the capital in 1782 and had the epic written down, and they have been restored and repainted many times since. Like the epic itself, the murals mix Indian story with Thai palaces, costumes and landscapes.",
+  "wikidata": "Q1567623"
+}

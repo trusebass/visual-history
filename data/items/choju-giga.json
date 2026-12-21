@@ -1,0 +1,34 @@
+{
+  "id": "choju-giga",
+  "title": "Chōjū-giga: Frogs and Rabbits at Play",
+  "type": "art",
+  "themes": [
+    "culture"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1100,
+    "end": 1200,
+    "label": "12th century",
+    "precision": "century"
+  },
+  "place": {
+    "name": "Kōzan-ji, Kyoto, Japan",
+    "kind": "made",
+    "lat": 35.0603,
+    "lon": 135.6792
+  },
+  "image": {
+    "commons": "Chouju sumo2.jpg",
+    "credit": "Unknown painter, attributed to Toba Sōjō",
+    "date": "12th century",
+    "license": "Public domain",
+    "width": 563,
+    "height": 372
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ch%C5%8Dj%C5%AB-jinbutsu-giga"
+  },
+  "description": "The scrolls known as Chōjū-giga, kept at the Kōzan-ji temple in Kyoto, show frogs, rabbits and monkeys behaving like people: bathing, playing, holding ceremonies and, here, a frog throwing a rabbit in a sumo match. Drawn with quick, lively ink lines in the 12th century, they gently mock monks and courtiers of the time. They are often called the earliest Japanese manga.",
+  "wikidata": "Q736832"
+}

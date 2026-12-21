@@ -1,0 +1,34 @@
+{
+  "id": "anko-kiowa-calendar",
+  "title": "Anko's Kiowa Calendar",
+  "type": "art",
+  "themes": [
+    "culture"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1890,
+    "end": 1890,
+    "label": "c. 1890",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Kiowa reservation, Anadarko, Oklahoma, USA (approximate)",
+    "kind": "made",
+    "lat": 35.0726,
+    "lon": -98.2434
+  },
+  "image": {
+    "commons": "Anko Kiowa Calendar.jpg",
+    "credit": "Anko",
+    "date": "c. 1890",
+    "license": "Public domain",
+    "width": 3000,
+    "height": 2230
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Winter_count"
+  },
+  "description": "Plains peoples such as the Lakota and the Kiowa kept 'winter counts', calendars in which each year is remembered by a picture of its most important event, painted on hide or later drawn on paper. This calendar by the Kiowa man Anko, published by the ethnologist James Mooney in 1898, records recent Kiowa history in rows of small images. Such calendars were read aloud by their keepers, who told the story behind each picture.",
+  "wikidata": "Q8026382"
+}

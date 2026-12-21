@@ -1,0 +1,36 @@
+{
+  "id": "tipus-tiger",
+  "title": "Tipu's Tiger",
+  "type": "artefact",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1793,
+    "end": 1793,
+    "label": "c. 1793",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Srirangapatna, Karnataka, India",
+    "kind": "made",
+    "lat": 12.4216,
+    "lon": 76.6935
+  },
+  "image": {
+    "commons": "Tipu's Tiger front view 2006AH4173.jpg",
+    "credit": "Photo: Victoria and Albert Museum",
+    "date": "c. 1793",
+    "license": "CC BY-SA 3.0",
+    "width": 602,
+    "height": 768
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Tipu%27s_Tiger"
+  },
+  "description": "This life-size wooden tiger attacking a European soldier was made for Tipu Sultan, ruler of Mysore in southern India, who used the tiger as his emblem in his wars against the British East India Company. Inside is a small organ: turning a handle makes the man wail and the tiger growl. British troops took it when they stormed Tipu's capital Srirangapatna in 1799, and it has been in London ever since.",
+  "note": "Taken as war booty in 1799; now in the Victoria and Albert Museum, London.",
+  "wikidata": "Q1320874"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "taizong-receiving-the-tibetan-envoy",
+  "title": "Emperor Taizong Receiving the Tibetan Envoy",
+  "type": "art",
+  "themes": [
+    "politics"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 640,
+    "end": 641,
+    "label": "640–641",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Chang'an (Xi'an), China",
+    "kind": "event",
+    "lat": 34.2658,
+    "lon": 108.9541
+  },
+  "image": {
+    "commons": "Emperor Taizong Receiving the Tibetan Envoy(Bunian Tu).jpg",
+    "credit": "Yan Liben",
+    "date": "attributed to Yan Liben, 7th century (probably a later copy)",
+    "license": "Public domain",
+    "width": 1500,
+    "height": 750
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Emperor_Taizong_Receiving_the_Tibetan_Envoy"
+  },
+  "description": "In 640 the Tibetan king Songtsen Gampo sent his minister Gar Tongtsen to the Tang capital Chang'an to ask for a Chinese princess in marriage. This scroll, attributed to the court painter Yan Liben, shows Emperor Taizong, seated in a litter carried by women attendants, receiving the envoy, who stands between a court official and an interpreter. The marriage of Princess Wencheng to Songtsen Gampo in 641 became a lasting symbol of ties between China and Tibet.",
+  "wikidata": "Q4997694"
+}

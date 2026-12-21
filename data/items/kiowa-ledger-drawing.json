@@ -1,0 +1,35 @@
+{
+  "id": "kiowa-ledger-drawing",
+  "title": "Kiowa Ledger Drawing of the Red River War",
+  "type": "art",
+  "themes": [
+    "war",
+    "culture"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1874,
+    "end": 1874,
+    "label": "1874",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Buffalo Wallow, Texas Panhandle, USA (approximate)",
+    "kind": "event",
+    "lat": 35.83,
+    "lon": -100.3
+  },
+  "image": {
+    "commons": "Ledger-sm2.jpg",
+    "credit": "Unknown Kiowa artist",
+    "date": "c. 1874",
+    "license": "Public domain",
+    "width": 780,
+    "height": 442
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ledger_art"
+  },
+  "description": "Plains Indian artists, who had long painted their deeds on buffalo hides, began in the 19th century to draw in pencil and ink on the pages of ledger books obtained from traders and soldiers. This Kiowa drawing probably shows the Buffalo Wallow fight of 1874 during the Red River War, after which the US Army forced the Southern Plains peoples onto reservations. Many ledger drawings were made by Kiowa and Cheyenne warriors imprisoned at Fort Marion in Florida after that war.",
+  "wikidata": "Q1811620"
+}

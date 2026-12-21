@@ -1,0 +1,34 @@
+{
+  "id": "mongol-siege-of-baghdad",
+  "title": "Mongol Siege of Baghdad",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": 1258,
+    "end": 1258,
+    "label": "1258",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Baghdad, Iraq",
+    "kind": "event",
+    "lat": 33.3152,
+    "lon": 44.3661
+  },
+  "image": {
+    "commons": "Bagdad1258.jpg",
+    "credit": "Sayf al-Vahidi and others",
+    "date": "14th–15th century",
+    "license": "Public domain",
+    "width": 1969,
+    "height": 1478
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Siege_of_Baghdad"
+  },
+  "description": "In early 1258 a Mongol army under Hülegü, a grandson of Genghis Khan, besieged Baghdad, capital of the Abbasid caliphate for five centuries. The city fell after a few weeks; the last caliph was killed and much of the population massacred, an event long remembered as the end of an era for the Islamic world. This painting comes from a copy of the world history written for the Mongol rulers of Iran by their vizier, Rashid al-Din.",
+  "wikidata": "Q369560"
+}

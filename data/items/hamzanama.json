@@ -1,0 +1,34 @@
+{
+  "id": "hamzanama",
+  "title": "A Page of the Hamzanama",
+  "type": "art",
+  "themes": [
+    "culture"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1562,
+    "end": 1577,
+    "label": "c. 1562–1577",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Mughal court, Agra and Fatehpur Sikri, India (approximate)",
+    "kind": "made",
+    "lat": 27.0945,
+    "lon": 77.6679
+  },
+  "image": {
+    "commons": "The Spy Zanbur Bringing Mahiyya to the City of Tawariq, Folio from a Hamzanama ca. 1570 (74x57.2 cm) Metmuseum N-Y.jpg",
+    "credit": "Kesu Das (Mughal workshop)",
+    "date": "c. 1570",
+    "license": "Public domain",
+    "width": 3010,
+    "height": 3719
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Hamzanama"
+  },
+  "description": "The Hamzanama tells the fantastic adventures of Amir Hamza, an uncle of the Prophet Muhammad, in a popular Persian romance. The young Mughal emperor Akbar had it illustrated in about 1,400 large paintings on cotton cloth, which kept his workshop busy for some fifteen years. In pages like this one, Persian, Indian and European ideas merged into the new Mughal style of painting.",
+  "wikidata": "Q1574072"
+}

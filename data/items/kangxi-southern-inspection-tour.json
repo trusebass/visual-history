@@ -1,0 +1,34 @@
+{
+  "id": "kangxi-southern-inspection-tour",
+  "title": "The Kangxi Emperor's Southern Inspection Tour",
+  "type": "art",
+  "themes": [
+    "politics",
+    "exploration"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1689,
+    "end": 1689,
+    "label": "1689",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Between Jinan and Mount Tai, Shandong, China",
+    "kind": "event",
+    "lat": 36.2563,
+    "lon": 117.1011
+  },
+  "image": {
+    "commons": "清 王翬 等 康熙南巡圖 （卷三- 濟南至泰山） 卷-The Kangxi Emperor's Southern Inspection Tour, Scroll Three- Jinan to Mount Tai MET DP105303 CRD.jpg",
+    "credit": "Wang Hui and assistants",
+    "date": "c. 1691–1698",
+    "license": "CC0",
+    "width": 3001,
+    "height": 1372
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Kangxi_Emperor"
+  },
+  "description": "In 1689 the Kangxi Emperor of the Qing dynasty travelled south from Beijing to inspect the dikes of the Yellow River and the rich cities of the Yangtze region, and to win over their Han Chinese elites. The court painter Wang Hui and his assistants recorded the journey in twelve enormous handscrolls, finished in the 1690s. This section of the third scroll shows the route from Jinan towards Mount Tai, the sacred mountain the emperor visited on the way."
+}

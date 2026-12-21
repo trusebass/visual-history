@@ -1,0 +1,35 @@
+{
+  "id": "arrest-of-pangeran-diponegoro",
+  "title": "The Arrest of Pangeran Diponegoro",
+  "type": "art",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": 1830,
+    "end": 1830,
+    "label": "28 March 1830",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Magelang, Central Java, Indonesia",
+    "kind": "event",
+    "lat": -7.4797,
+    "lon": 110.2177
+  },
+  "image": {
+    "commons": "Raden Saleh - Diponegoro arrest.jpg",
+    "credit": "Raden Saleh",
+    "date": "1857",
+    "license": "Public domain",
+    "width": 5255,
+    "height": 3307
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/The_Arrest_of_Pangeran_Diponegoro"
+  },
+  "description": "On 28 March 1830 the Dutch arrested the Javanese prince Diponegoro at peace talks in Magelang, ending the Java War, a five-year revolt against colonial rule in which some 200,000 Javanese died. The Dutch painter Nicolaas Pieneman had shown the scene as a surrender; in 1857 the European-trained Javanese painter Raden Saleh painted it as a betrayal, with the prince standing upright among his grieving followers. The Netherlands gave the painting to Indonesia in 1978.",
+  "wikidata": "Q18177323"
+}

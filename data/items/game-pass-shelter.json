@@ -1,0 +1,33 @@
+{
+  "id": "game-pass-shelter",
+  "title": "Eland Panel at Game Pass Shelter",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "southern-africa",
+  "date": {
+    "start": -1000,
+    "end": 1800,
+    "label": "undated, probably within the last 3,000 years",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Game Pass Shelter, Kamberg, KwaZulu-Natal, South Africa",
+    "kind": "made",
+    "lat": -29.387,
+    "lon": 29.683
+  },
+  "image": {
+    "commons": "Shaman at work Game Pass 2004 0522 121946AA.jpg",
+    "credit": "Photo: Alandmanson",
+    "date": "undated",
+    "license": "CC BY 4.0",
+    "width": 1600,
+    "height": 1200
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Maloti-Drakensberg_Park"
+  },
+  "description": "This panel in a rock shelter in the Drakensberg mountains of South Africa shows a dying eland, its head lowered and legs crossed, with a human figure holding its tail. San painters linked the eland's power with the trance dances of their healers, and this panel helped researchers understand that much San rock art shows that spiritual world rather than simple scenes of hunting. It is sometimes called the 'Rosetta Stone' of southern African rock art."
+}

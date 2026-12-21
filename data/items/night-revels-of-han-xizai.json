@@ -1,0 +1,35 @@
+{
+  "id": "night-revels-of-han-xizai",
+  "title": "The Night Revels of Han Xizai",
+  "type": "art",
+  "themes": [
+    "culture",
+    "politics"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 960,
+    "end": 975,
+    "label": "10th century",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Jinling (Nanjing), China",
+    "kind": "event",
+    "lat": 32.0603,
+    "lon": 118.7969
+  },
+  "image": {
+    "commons": "Gu Hongzhong's Night Revels 1 edit (cropped2) (cropped) (cropped).jpg",
+    "credit": "After Gu Hongzhong",
+    "date": "12th-century copy of a 10th-century original",
+    "license": "Public domain",
+    "width": 1547,
+    "height": 1200
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/The_Night_Revels_of_Han_Xizai"
+  },
+  "description": "This handscroll shows a night at the house of Han Xizai, a minister of the Southern Tang kingdom in Nanjing, with music, dancing and guests, in five scenes. According to tradition, the emperor Li Yu sent the court painter Gu Hongzhong to watch Han, who was suspected of disloyalty, and to paint what he saw. The surviving scroll, a 12th-century copy now in the Palace Museum in Beijing, is one of the most famous Chinese paintings.",
+  "wikidata": "Q7194972"
+}

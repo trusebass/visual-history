@@ -1,0 +1,35 @@
+{
+  "id": "night-attack-on-the-sanjo-palace",
+  "title": "Night Attack on the Sanjō Palace",
+  "type": "art",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1160,
+    "end": 1160,
+    "label": "1160 (painted late 13th century)",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Sanjō Palace, Kyoto, Japan",
+    "kind": "event",
+    "lat": 35.009,
+    "lon": 135.76
+  },
+  "image": {
+    "commons": "Heiji Monogatari Emaki - Sanjo scroll part 5 - v2.jpg",
+    "credit": "Unknown court painters",
+    "date": "late 13th century",
+    "license": "Public domain",
+    "width": 2200,
+    "height": 1186
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Heiji_Monogatari_Emaki"
+  },
+  "description": "In the Heiji rebellion of early 1160, warriors of the Minamoto clan surrounded the Sanjō Palace in Kyoto at night, set it on fire and seized the retired emperor Go-Shirakawa. This handscroll, painted about a century later, shows the burning palace, fleeing courtiers and mounted samurai in vivid detail. The rebellion was crushed by the rival Taira clan, but the struggle between the two warrior houses soon brought the samurai to power over the imperial court.",
+  "wikidata": "Q3443335"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "codex-boturini",
+  "title": "Codex Boturini: The Migration from Aztlan",
+  "type": "art",
+  "themes": [
+    "exploration",
+    "culture"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1530,
+    "end": 1541,
+    "label": "c. 1530–1541",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Mexico City (made soon after the conquest)",
+    "kind": "made",
+    "lat": 19.4326,
+    "lon": -99.1332
+  },
+  "image": {
+    "commons": "Aztlan codex boturini.jpg",
+    "credit": "Unknown Mexica painter",
+    "date": "c. 1530–1541",
+    "license": "Public domain",
+    "width": 800,
+    "height": 800
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Codex_Boturini"
+  },
+  "description": "The Codex Boturini, a strip of bark paper more than five metres long, tells in pictures how the Mexica (Aztecs) left their homeland Aztlan, an island in a lake, and wandered for generations before founding Tenochtitlan. Footprints lead from place to place, and glyphs in boxes count the years. Painted soon after the Spanish conquest, it still follows the pre-Hispanic way of telling history in images.",
+  "wikidata": "Q3178037"
+}

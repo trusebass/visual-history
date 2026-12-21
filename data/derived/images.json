@@ -35,11 +35,23 @@
     "color": "8b887c",
     "src_bytes": 631552
   },
+  "anko-kiowa-calendar": {
+    "commons": "Anko Kiowa Calendar.jpg",
+    "ar": 1.3453,
+    "color": "adadad",
+    "src_bytes": 759286
+  },
   "apollo-11-cave-stones": {
     "commons": "Apollo 11 Cave painting 1.jpg",
     "ar": 1.3333,
     "color": "9a928d",
     "src_bytes": 1587716
+  },
+  "arrest-of-pangeran-diponegoro": {
+    "commons": "Raden Saleh - Diponegoro arrest.jpg",
+    "ar": 1.5891,
+    "color": "56453d",
+    "src_bytes": 874879
   },
   "artemis-ii-launch": {
     "commons": "Artemis II Launch (NHQ202604010307, vertical crop).jpg",
@@ -95,6 +107,12 @@
     "color": "4b4644",
     "src_bytes": 5227806
   },
+  "battle-of-chaldiran": {
+    "commons": "A painting in Chehel Sotoun1.jpg",
+    "ar": 0.934,
+    "color": "654a34",
+    "src_bytes": 890982
+  },
   "battle-of-grunwald": {
     "commons": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
     "ar": 2.2522,
@@ -113,11 +131,23 @@
     "color": "727062",
     "src_bytes": 365451
   },
+  "battle-of-nagashino-screen": {
+    "commons": "Battle-of-Nagashino-Map-Folding-Screen-1575.png",
+    "ar": 2.1151,
+    "color": "a19992",
+    "src_bytes": 4087367
+  },
   "battle-of-trafalgar": {
     "commons": "Turner, The Battle of Trafalgar (1822).jpg",
     "ar": 1.4184,
     "color": "7f7b6c",
     "src_bytes": 1034276
+  },
+  "battle-of-ueno": {
+    "commons": "UenoSenso.jpg",
+    "ar": 2.0329,
+    "color": "948672",
+    "src_bytes": 748468
   },
   "bayeux-tapestry-battle-of-hastings": {
     "commons": "Odo bayeux tapestry.png",
@@ -227,6 +257,12 @@
     "color": "2c2c2c",
     "src_bytes": 586662
   },
+  "choju-giga": {
+    "commons": "Chouju sumo2.jpg",
+    "ar": 1.5134,
+    "color": "af8e6e",
+    "src_bytes": 64730
+  },
   "church-of-saint-george-lalibela": {
     "commons": "Lalibela, san giorgio, esterno 24.jpg",
     "ar": 1.1539,
@@ -257,11 +293,23 @@
     "color": "d8bfa6",
     "src_bytes": 688711
   },
+  "codex-boturini": {
+    "commons": "Aztlan codex boturini.jpg",
+    "ar": 1.0,
+    "color": "e3dfda",
+    "src_bytes": 387921
+  },
   "codex-mendoza": {
     "commons": "CodexMendoza01.jpg",
     "ar": 0.6856,
     "color": "afb5a8",
     "src_bytes": 1816745
+  },
+  "codex-zouche-nuttall": {
+    "commons": "Codex Zouche-Nuttall, page 20.jpg",
+    "ar": 1.3733,
+    "color": "9a8071",
+    "src_bytes": 238531
   },
   "copan-stela-h": {
     "commons": "Copan-18-Stele H-1980-gje.jpg",
@@ -515,6 +563,12 @@
     "color": "50575d",
     "src_bytes": 400285
   },
+  "game-pass-shelter": {
+    "commons": "Shaman at work Game Pass 2004 0522 121946AA.jpg",
+    "ar": 1.3333,
+    "color": "75615a",
+    "src_bytes": 354657
+  },
   "garima-gospels": {
     "commons": "Illumination-from-Abba-Garima-gospel.jpg",
     "ar": 0.6667,
@@ -575,6 +629,12 @@
     "color": "6c6c6c",
     "src_bytes": 890406
   },
+  "guaman-poma-nueva-coronica": {
+    "commons": "Guamán Poma 1615 - Martín Arbieto y Don Tomás Topa Ynga (p. 461-462).jpg",
+    "ar": 0.6882,
+    "color": "beb08b",
+    "src_bytes": 241188
+  },
   "gwion-gwion-rock-paintings": {
     "commons": "Bradshaw rock paintings.jpg",
     "ar": 1.4993,
@@ -586,6 +646,12 @@
     "ar": 1.3333,
     "color": "797f6b",
     "src_bytes": 787486
+  },
+  "hamzanama": {
+    "commons": "The Spy Zanbur Bringing Mahiyya to the City of Tawariq, Folio from a Hamzanama ca. 1570 (74x57.2 cm) Metmuseum N-Y.jpg",
+    "ar": 0.8094,
+    "color": "9a8467",
+    "src_bytes": 1859626
   },
   "hannibal-and-his-army-crossing-the-alps": {
     "commons": "Joseph Mallord William Turner 081.jpg",
@@ -622,6 +688,12 @@
     "ar": 1.0207,
     "color": "141418",
     "src_bytes": 1340520
+  },
+  "huexotzinco-codex": {
+    "commons": "Huex codex 1a loc.jpg",
+    "ar": 1.2674,
+    "color": "bba884",
+    "src_bytes": 1188391
   },
   "ife-head": {
     "commons": "Arte yoruba, nigeria, testa da ife, 12-15mo secolo.JPG",
@@ -689,6 +761,12 @@
     "color": "cd8752",
     "src_bytes": 83077
   },
+  "kangxi-southern-inspection-tour": {
+    "commons": "清 王翬 等 康熙南巡圖 （卷三- 濟南至泰山） 卷-The Kangxi Emperor's Southern Inspection Tour, Scroll Three- Jinan to Mount Tai MET DP105303 CRD.jpg",
+    "ar": 2.1873,
+    "color": "aea895",
+    "src_bytes": 690827
+  },
   "kerma": {
     "commons": "Kerma city.JPG",
     "ar": 1.3333,
@@ -700,6 +778,12 @@
     "ar": 0.75,
     "color": "947a6b",
     "src_bytes": 2131753
+  },
+  "kiowa-ledger-drawing": {
+    "commons": "Ledger-sm2.jpg",
+    "ar": 1.7647,
+    "color": "cdbd9d",
+    "src_bytes": 474664
   },
   "kokoda-track-39th-battalion": {
     "commons": "Australian 39th Battalion after the Kokoda Track campaign 1942 (AWM 013289).jpg",
@@ -791,6 +875,12 @@
     "color": "666e78",
     "src_bytes": 871475
   },
+  "mansa-musa-catalan-atlas": {
+    "commons": "Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg",
+    "ar": 0.8763,
+    "color": "d8c7b9",
+    "src_bytes": 1314085
+  },
   "maqamat-al-wasiti": {
     "commons": "Maqama 43 Abu Zayd travelling on horse.jpg",
     "ar": 0.8444,
@@ -838,6 +928,12 @@
     "ar": 2.0625,
     "color": "bca577",
     "src_bytes": 630897
+  },
+  "mongol-siege-of-baghdad": {
+    "commons": "Bagdad1258.jpg",
+    "ar": 1.3322,
+    "color": "a08169",
+    "src_bytes": 737111
   },
   "morning-of-the-streltsy-execution": {
     "commons": "Surikov streltsi.jpg",
@@ -892,6 +988,18 @@
     "ar": 1.5029,
     "color": "7f7e80",
     "src_bytes": 5833157
+  },
+  "night-attack-on-the-sanjo-palace": {
+    "commons": "Heiji Monogatari Emaki - Sanjo scroll part 5 - v2.jpg",
+    "ar": 1.855,
+    "color": "936e50",
+    "src_bytes": 706095
+  },
+  "night-revels-of-han-xizai": {
+    "commons": "Gu Hongzhong's Night Revels 1 edit (cropped2) (cropped) (cropped).jpg",
+    "ar": 1.2892,
+    "color": "6b573a",
+    "src_bytes": 325647
   },
   "nok-terracotta": {
     "commons": "Africa Nok Male Figure Kimbell.jpg",
@@ -1031,11 +1139,23 @@
     "color": "b7b7b7",
     "src_bytes": 574357
   },
+  "ramakien-murals": {
+    "commons": "จิตรกรรมรามเกียรติ์วัดพระแก้ว ตอนหนุมานอาสาอมพลับพลาพระราม.jpg",
+    "ar": 1.4992,
+    "color": "6d5e5a",
+    "src_bytes": 999149
+  },
   "ratification-of-the-treaty-of-munster": {
     "commons": "The Ratification of the Treaty of Munster, Gerard Ter Borch (1648).jpg",
     "ar": 1.3093,
     "color": "231d12",
     "src_bytes": 196469
+  },
+  "regaining-anqing-taiping": {
+    "commons": "Regaining the Provincial City Anqing2.jpg",
+    "ar": 1.721,
+    "color": "b5b5aa",
+    "src_bytes": 615554
   },
   "registan-samarkand": {
     "commons": "RegistanSquare Samarkand.jpg",
@@ -1103,6 +1223,12 @@
     "color": "a88d77",
     "src_bytes": 91585
   },
+  "siege-of-busanjin": {
+    "commons": "Siege-of-Busanjin-1592.jpg",
+    "ar": 0.6599,
+    "color": "a58c55",
+    "src_bytes": 1510413
+  },
   "sigiriya": {
     "commons": "Sigiriya (141688197).jpeg",
     "ar": 1.5004,
@@ -1114,6 +1240,12 @@
     "ar": 1.3333,
     "color": "647382",
     "src_bytes": 160823
+  },
+  "soltaniyeh-by-matrakci-nasuh": {
+    "commons": "Soltaniyeh map by Matrakçı Nasuh, circa 1550.jpg",
+    "ar": 1.4592,
+    "color": "9b7d4d",
+    "src_bytes": 1031538
   },
   "song-da-bronze-drum": {
     "commons": "Tambour-song-da2.jpg",
@@ -1181,6 +1313,12 @@
     "color": "767674",
     "src_bytes": 285285
   },
+  "taizong-receiving-the-tibetan-envoy": {
+    "commons": "Emperor Taizong Receiving the Tibetan Envoy(Bunian Tu).jpg",
+    "ar": 2.0,
+    "color": "9d5b31",
+    "src_bytes": 230382
+  },
   "taj-mahal": {
     "commons": "Taj Mahal (Edited).jpeg",
     "ar": 1.5208,
@@ -1241,6 +1379,12 @@
     "color": "d3be91",
     "src_bytes": 165750
   },
+  "tipus-tiger": {
+    "commons": "Tipu's Tiger front view 2006AH4173.jpg",
+    "ar": 0.7839,
+    "color": "373028",
+    "src_bytes": 97472
+  },
   "titanic-leaving-southampton": {
     "commons": "Titanic leaving Southampton.png",
     "ar": 1.6659,
@@ -1252,6 +1396,12 @@
     "ar": 1.25,
     "color": "878a8c",
     "src_bytes": 3537650
+  },
+  "tomb-of-nebamun": {
+    "commons": "TombofNebamun-2.jpg",
+    "ar": 1.0733,
+    "color": "b3afa2",
+    "src_bytes": 1395337
   },
   "total-solar-eclipse": {
     "commons": "2024 Total Solar Eclipse (NHQ202404080212).jpg",

@@ -1,0 +1,34 @@
+{
+  "id": "siege-of-busanjin",
+  "title": "Siege of Busanjin",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1592,
+    "end": 1592,
+    "label": "May 1592",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Busanjin fortress, Busan, South Korea",
+    "kind": "event",
+    "lat": 35.137,
+    "lon": 129.065
+  },
+  "image": {
+    "commons": "Siege-of-Busanjin-1592.jpg",
+    "credit": "Byeon Bak",
+    "date": "1760",
+    "license": "Public domain",
+    "width": 968,
+    "height": 1467
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Imjin_War"
+  },
+  "description": "In May 1592 a Japanese army sent by Toyotomi Hideyoshi landed at Busan and stormed the fortress of Busanjin, the first battle of the Imjin War, a seven-year invasion of Korea. This painting, made in 1760 in memory of the commander Jeong Bal and his men, who died defending the fortress, shows Japanese ships filling the harbour and troops surrounding the walls. With help from Ming China and the navy of Admiral Yi Sun-sin, Korea drove the invaders out in 1598.",
+  "wikidata": "Q576338"
+}

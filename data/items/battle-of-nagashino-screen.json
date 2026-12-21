@@ -1,0 +1,35 @@
+{
+  "id": "battle-of-nagashino-screen",
+  "title": "Battle of Nagashino",
+  "type": "art",
+  "themes": [
+    "war",
+    "science"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1575,
+    "end": 1575,
+    "label": "1575",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Nagashino, Aichi, Japan",
+    "kind": "event",
+    "lat": 34.9216,
+    "lon": 137.559
+  },
+  "image": {
+    "commons": "Battle-of-Nagashino-Map-Folding-Screen-1575.png",
+    "credit": "Unknown painter (Edo period)",
+    "date": "17th century",
+    "license": "Public domain",
+    "width": 5000,
+    "height": 2364
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Battle_of_Nagashino"
+  },
+  "description": "At Nagashino in 1575 the armies of Oda Nobunaga and Tokugawa Ieyasu defeated the cavalry of the Takeda clan, using ranks of soldiers with matchlock guns behind wooden palisades. Firearms had reached Japan with Portuguese traders only about thirty years earlier, and the battle became a symbol of how they changed Japanese warfare. This folding screen was painted in the following century.",
+  "wikidata": "Q428369"
+}
