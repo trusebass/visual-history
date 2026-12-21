@@ -14,7 +14,10 @@ from pathlib import Path
 from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "public"
+# argument: a folder to serve locally (default public/), or a web address such as a Cloudflare preview
+ARG = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / "public")
+REMOTE = ARG.startswith(("http://", "https://"))
+SITE = None if REMOTE else Path(ARG)
 OUT = ROOT / "tests" / "out"; OUT.mkdir(parents=True, exist_ok=True)
 # headless Chrome has no GPU: let WebGL (the map) run in software
 ARGS = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
@@ -162,12 +165,12 @@ async def profile(p, url, name, **ctx):
     return r
 
 async def main():
-    srv, url = serve(SITE)
+    srv, url = (None, ARG.rstrip("/") + "/") if REMOTE else serve(SITE)
     async with async_playwright() as p:
         runs = [await profile(p, url, "desktop", viewport={"width": 1440, "height": 900}),
                 await profile(p, url, "phone", viewport={"width": 390, "height": 844}, device_scale_factor=3,
                               is_mobile=True, has_touch=True)]
-    srv.shutdown()
+    if srv: srv.shutdown()
     for r in runs:
         print(f"{r.name}: {'PASS' if r.ok else 'FAIL'}"); print("\n".join(r.lines))
     return 0 if all(r.ok for r in runs) else 1

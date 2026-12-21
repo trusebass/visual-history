@@ -70,7 +70,8 @@ cd public && python3 -m http.server 8000      # then open http://localhost:8000
 Batch-01 preview (the site **with** the 48 proposed items, built into `tests/out/preview/`,
 nothing committed): see `review/batch-01.md`.
 
-**Cloudflare preview: the build fails** (see "Decisions to confirm" 1). So there is no preview URL yet.
+**Cloudflare preview (works since 21 Dec):** https://v2-foundation-visual-history.sebastian-truijens.workers.dev
+Every push to `v2-foundation` updates it in about a minute. `python3 tests/smoke.py <URL>` tests it.
 
 ## 3. Test results
 All run at the end of the night on `v2-foundation`.
@@ -167,17 +168,10 @@ before 1500 from 2 to 23. Still empty: South Asia, Southeast Asia, Oceania, Aust
 ## 4. Decisions to confirm
 Each is a choice I made so I could keep going. All are easy to change.
 
-1. **Cloudflare preview build fails. This needs you.** Every push of `v2-foundation` gets the
-   GitHub check "Workers Builds: visual-history" = *failure*. It fails **with and without**
-   `wrangler.jsonc` and with a `.node-version` file, so the cause is most likely in the dashboard's
-   build settings for non-`main` branches. I can't read the log (it needs your login).
-   Please open: **dash.cloudflare.com → Workers & Pages → visual-history → Deployments** (or the
-   "Builds" list) → the latest build of branch `v2-foundation` → **View build log**, and send me the
-   red lines plus a screenshot of **Settings → Build** (build command, deploy command,
-   *non-production branch deploy command*, root directory).
-   Locally, `npx wrangler deploy --dry-run` accepts the config. The good news: the GitHub check
-   name confirms the Worker is called **`visual-history`**, as guessed in `wrangler.jsonc`.
-   ⚠️ Don't merge to `main` before a preview works: `main` would hit the same problem.
+1. **Cloudflare preview: fixed (21 Dec).** Your build log showed that branch builds run
+   `npx wrangler preview`, which needs a `previews` block in `wrangler.jsonc`. An empty `"previews": {}`
+   fixed it. Preview: https://v2-foundation-visual-history.sebastian-truijens.workers.dev (public but marked `noindex`). The smoke test passes there on desktop and
+   phone with 0 console errors. Still worth doing: delete the leftover Route `history.truijens.ch/`.
 2. **Repo layout (§3.1) as proposed, `public/` committed** (Cloudflare needs no build step).
 3. **v1 online at `100.history.truijens.ch`:** branch `v1-live` is ready (local). Steps for you:
    (a) `git push origin v1-live v1-100-depictions`; (b) Workers & Pages → Create → Import a
@@ -228,8 +222,7 @@ Each is a choice I made so I could keep going. All are easy to change.
 
 
 ## 5. What's next
-1. **You:** send the Cloudflare build log (decision 1). Then I fix the preview build, and we look at
-   the preview URL on your phone together (the brief asks for a real-phone test of the map).
+1. **You:** open the preview URL on your phone and try the map (the brief asks for a real-phone test).
 2. **You:** skim decisions 2–13 and `review/batch-01.md`; strike or swap items.
 3. Merge `v2-foundation` into `main` only after the preview works and you've said OK.
    Push the tag `v1-100-depictions` and set up `100.history.truijens.ch` (decision 3).
