@@ -23,6 +23,12 @@
     "color": "7b614c",
     "src_bytes": 710955
   },
+  "akbarnama-battle-of-sarnal": {
+    "commons": "Battle of Sarnal, Akbarnama, 1590-95 CE, V&A Museum.jpg",
+    "ar": 0.645,
+    "color": "92745c",
+    "src_bytes": 192487
+  },
   "angkor-wat": {
     "commons": "Angkor Wat.jpg",
     "ar": 1.4714,
@@ -70,6 +76,12 @@
     "ar": 1.5295,
     "color": "6d6f67",
     "src_bytes": 1421574
+  },
+  "ban-chiang-pottery": {
+    "commons": "Museum für Indische Kunst Dahlem Berlin Mai 2006 056.jpg",
+    "ar": 1.0,
+    "color": "925f26",
+    "src_bytes": 302271
   },
   "bandung-conference": {
     "commons": "Plenary session during the Bandung Conference.png",
@@ -191,6 +203,12 @@
     "color": "91736b",
     "src_bytes": 1557818
   },
+  "chan-chan": {
+    "commons": "Chan chan view1.jpg",
+    "ar": 1.4953,
+    "color": "9d9a7c",
+    "src_bytes": 355249
+  },
   "chateau-wood-ypres": {
     "commons": "Chateau Wood Ypres 1917.jpg",
     "ar": 1.3569,
@@ -233,11 +251,23 @@
     "color": "8a8687",
     "src_bytes": 1698879
   },
+  "codex-borgia": {
+    "commons": "Codex Borgia page 71.jpg",
+    "ar": 1.0,
+    "color": "d8bfa6",
+    "src_bytes": 688711
+  },
   "codex-mendoza": {
     "commons": "CodexMendoza01.jpg",
     "ar": 0.6856,
     "color": "afb5a8",
     "src_bytes": 1816745
+  },
+  "copan-stela-h": {
+    "commons": "Copan-18-Stele H-1980-gje.jpg",
+    "ar": 0.7322,
+    "color": "66685e",
+    "src_bytes": 653797
   },
   "coronation-of-napoleon": {
     "commons": "Jacques-Louis David - The Coronation of Napoleon (1805-1807).jpg",
@@ -581,6 +611,12 @@
     "color": "978670",
     "src_bytes": 586264
   },
+  "japanese-print-of-commodore-perry": {
+    "commons": "Japanese 1854 print Commodore Perry.jpg",
+    "ar": 1.5536,
+    "color": "c3beac",
+    "src_bytes": 313089
+  },
   "joan-of-arc-at-the-coronation-of-charles-vii": {
     "commons": "Ingres coronation charles vii.jpg",
     "ar": 0.7419,
@@ -688,6 +724,12 @@
     "ar": 1.5,
     "color": "666e78",
     "src_bytes": 871475
+  },
+  "maqamat-al-wasiti": {
+    "commons": "Maqama 43 Abu Zayd travelling on horse.jpg",
+    "ar": 0.8444,
+    "color": "ab9672",
+    "src_bytes": 522630
   },
   "march-on-washington": {
     "commons": "March on Washington - Reflecting Pool.jpg",
