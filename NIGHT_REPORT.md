@@ -163,7 +163,7 @@ and the button "In space · 88".
 With it, Europe drops from 46% to 31% of all items; Africa goes from 3 to 26 items, the Americas
 before 1500 from 2 to 23. Still empty: South Asia, Southeast Asia, Oceania, Australia (next batches).
 
-
+	
 ## 4. Decisions to confirm
 Each is a choice I made so I could keep going. All are easy to change.
 
@@ -203,9 +203,10 @@ Each is a choice I made so I could keep going. All are easy to change.
 6. **Header text unchanged.** Note: it counts "43 paintings and 57 photographs"; once artefacts
    arrive, that sentence no longer covers everything. New wording is your call (§2.6). The stats
    line already shows an "artefacts" count when there are any.
-7. **Map:** minimal style with English country and ocean names. MapLibre and the base map come from
-   jsDelivr / OpenFreeMap (free, no key). Clusters stop merging above zoom 11; beyond that a tap
-   lists the items at that spot.
+7. **Map:** "atlas" look, chosen by you on 21 Dec after the Mapbox comparison (`review/map-options.md`):
+   a globe with Natural Earth shaded relief, sharp vector water on top, dashed borders, English country
+   names. MapLibre and the base map come from jsDelivr / OpenFreeMap (free, no key). Clusters stop
+   merging above zoom 11; beyond that a tap lists the items at that spot.
 8. **Topics:** *Culture & Religion* and *Trade & Daily Life* added (keys 7, 8). Topic chips and type
    buttons only appear when at least one item uses them. When the bar is too wide (now possible on a
    1440 px screen), the topics collapse into "Topics ▾", as v1 did below 1180 px.

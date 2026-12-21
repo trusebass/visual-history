@@ -15,9 +15,11 @@ const ML_VERSION = "5.24.2";
 const ML_JS = `https://cdn.jsdelivr.net/npm/maplibre-gl@${ML_VERSION}/dist/maplibre-gl.js`;
 const ML_CSS = `https://cdn.jsdelivr.net/npm/maplibre-gl@${ML_VERSION}/dist/maplibre-gl.css`;
 const STYLE = "https://tiles.openfreemap.org/styles/positron";
-// keep only a quiet base: land, water, ice, country borders and a few names
-const KEEP = new Set(["background", "water", "landcover_ice_shelf", "landcover_glacier", "boundary_2", "boundary_disputed",
-  "water_name_point_label", "label_country_1", "label_country_2", "label_country_3"]);
+// "Atlas" look: a globe with soft shaded relief, like a printed atlas.
+// The relief is Natural Earth II (public domain), served by OpenFreeMap as images up to zoom 6.
+// Those images are coarse and have a white sea, so the sharp vector water is drawn on top of them.
+const RELIEF = "https://tiles.openfreemap.org/natural_earth/ne2sr/{z}/{x}/{y}.png";
+const NAME = ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name"]];
 const COLOUR = { art: "#111111", photo: "#ffffff", artefact: "#c0602b" };
 const CLUSTER_MAX = 11;                       // above this zoom, points are never merged
 
@@ -42,16 +44,10 @@ function loadLib() {
 async function init() {
   msg.hidden = false; msg.textContent = "Loading the map …";
   await loadLib();
-  const style = await (await fetch(STYLE)).json();
-  style.layers = style.layers.filter(l => KEEP.has(l.id));
-  for (const l of style.layers) {
-    if (l.id === "background") l.paint = { "background-color": "#f6f4ef" };
-    if (l.id === "water") l.paint = { ...l.paint, "fill-color": "#dfe5e8" };
-    if (l.type === "symbol") l.layout = { ...l.layout, "text-field": ["coalesce", ["get", "name:en"], ["get", "name_en"], ["get", "name"]] };
-  }
+  const style = atlas(await (await fetch(STYLE)).json());
   const ml = window.maplibregl;
   map = new ml.Map({
-    container: "map", style, center: [20, 25], zoom: innerWidth < 620 ? 0.6 : 1.6, minZoom: 0, maxZoom: 15,
+    container: "map", style, center: [20, 25], zoom: globeZoom(), minZoom: 0, maxZoom: 15,
     attributionControl: false, dragRotate: false, pitchWithRotate: false, renderWorldCopies: true,
   });
   map.touchZoomRotate.disableRotation();
@@ -60,7 +56,7 @@ async function init() {
   map.addSource("items", { type: "geojson", data: geo([]), cluster: true, clusterRadius: 42, clusterMaxZoom: CLUSTER_MAX });
   map.addSource("hl", { type: "geojson", data: geo([]) });
   map.addLayer({ id: "clusters", type: "circle", source: "items", filter: ["has", "point_count"], paint: {
-    "circle-color": "#111", "circle-opacity": 0.82, "circle-stroke-color": "#fff", "circle-stroke-width": 2,
+    "circle-color": "#2b2118", "circle-opacity": 0.85, "circle-stroke-color": "#fff", "circle-stroke-width": 2,
     "circle-radius": ["step", ["get", "point_count"], 13, 10, 17, 50, 22, 200, 28] } });
   map.addLayer({ id: "cluster-count", type: "symbol", source: "items", filter: ["has", "point_count"],
     layout: { "text-field": ["get", "point_count_abbreviated"], "text-font": ["Noto Sans Regular"], "text-size": 12, "text-allow-overlap": true },
@@ -94,6 +90,38 @@ async function init() {
   ready = true; msg.hidden = true;
   updateMap();
   if (pending) { const d = pending; pending = null; showOnMap(d); }
+}
+
+// Build the atlas style from OpenFreeMap's "positron": keep its data sources and a few layers, restyled.
+function atlas(base) {
+  const L = Object.fromEntries(base.layers.map(l => [l.id, l]));
+  const label = (id, colour, halo, extra) => ({ ...L[id],
+    layout: { ...L[id].layout, "text-field": NAME, ...extra },
+    paint: { ...L[id].paint, "text-color": colour, "text-halo-color": halo, "text-halo-width": 1.2 } });
+  const country = id => label(id, "#4a3f33", "rgba(246,241,230,0.85)",
+    { "text-transform": "uppercase", "text-letter-spacing": 0.12, "text-size": 10.5, "text-font": ["Noto Sans Regular"] });
+  return { ...base,
+    projection: { type: "globe" },              // round Earth when zoomed out, flat when zoomed in
+    sky: { "sky-color": "#dfe7ec", "horizon-color": "#f3efe6", "fog-color": "#f3efe6",
+           "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 5, 1, 7, 0] },
+    sources: { ...base.sources, relief: { type: "raster", tiles: [RELIEF], tileSize: 256, maxzoom: 6,
+      attribution: '<a href="https://www.naturalearthdata.com/">Natural Earth</a>' } },
+    layers: [
+      { id: "background", type: "background", paint: { "background-color": "#ece6d8" } },
+      { id: "relief", type: "raster", source: "relief", paint: { "raster-saturation": -0.25, "raster-contrast": 0.05,
+        "raster-brightness-min": 0.08, "raster-opacity": ["interpolate", ["linear"], ["zoom"], 5, 1, 7, 0] } },   // fades out where the images run out of detail
+      { ...L.water, paint: { "fill-color": "#b7ccd4" } },
+      { ...L.boundary_2, paint: { ...L.boundary_2.paint, "line-color": "#8a7a66", "line-opacity": 0.55, "line-width": 0.7, "line-dasharray": [3, 2] } },
+      label("water_name_point_label", "#4d6f7f", "rgba(255,255,255,0.4)", { "text-font": ["Noto Sans Italic"] }),
+      country("label_country_1"), country("label_country_2"), country("label_country_3"),
+    ] };
+}
+
+// zoom at which the globe fills most of the screen (globe diameter ≈ 512·2^z / π px):
+// 95% of the free height on wide screens, the full width on phones
+function globeZoom() {
+  const side = Math.min(innerWidth, innerHeight - 120), fill = innerWidth < 620 ? 1.0 : 0.95;
+  return Math.max(0, Math.log2(fill * side * Math.PI / 512));
 }
 
 const geo = list => ({ type: "FeatureCollection", features: list.map(d => ({

@@ -199,8 +199,8 @@ kbd { font: 12px ui-monospace, Menlo, monospace; background: #2a2a2a; border: 1p
 #mtWin .h.l { left: -4px; } #mtWin .h.r { right: -4px; }
 #mtWin .h::after { content: ""; position: absolute; inset: -10px -12px; }         /* bigger touch target */
 #mtRange { position: absolute; right: 0; top: 50px; font-size: 11px; color: #333; font-variant-numeric: tabular-nums; pointer-events: none; }
-.mlegend { position: absolute; left: 16px; top: calc(84px + env(safe-area-inset-top)); display: flex; gap: 14px; font-size: 11px; color: var(--mute); z-index: 10;
-  pointer-events: none; }
+.mlegend { position: absolute; left: 10px; top: calc(80px + env(safe-area-inset-top)); display: flex; gap: 14px; font-size: 11px; color: var(--mute); z-index: 10;
+  pointer-events: none; padding: 4px 8px; border-radius: 999px; background: rgba(246, 241, 230, 0.85); }   /* readable on the relief */
 .mlegend span { display: inline-flex; align-items: center; gap: 6px; }
 .mdot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: #111; }
 .mdot.photo { background: #fff; border: 2px solid #111; } .mdot.artefact { background: #c0602b; }

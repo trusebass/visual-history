@@ -1,5 +1,7 @@
 # Map: switch to Mapbox, or restyle what we have?
 
+> **Decision (21 Dec 2026):** atlas look, applied to the site on `v2-foundation`. Mapbox not adopted.
+
 **Short answer:** We could use Mapbox, and at our traffic it would almost certainly cost nothing.
 But most of what makes Mapbox maps look good is the *style*, and we can get a large part of that
 for free with the library we already use (MapLibre). I suggest restyling first (pictures below),
