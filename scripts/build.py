@@ -183,6 +183,8 @@ def main():
         if p.name not in ("img", "data", "derived-images.json"):
             shutil.rmtree(p) if p.is_dir() else p.unlink()
     copy_src()
+    page = OUT / "index.html"                 # the title counts the published items: "Human history in 189 depictions"
+    page.write_text(page.read_text().replace("{{COUNT}}", str(len(items))))
     size = (OUT / "data" / "index.json").stat().st_size
     print(f"done in {time.time() - t0:.1f}s: {len(items)} items, index.json {size / 1024:.1f} KB "
           f"({size / max(1, len(items)):.0f} B/item), themes in use: {', '.join(used_t)}")
