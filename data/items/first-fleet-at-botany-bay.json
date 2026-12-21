@@ -1,0 +1,35 @@
+{
+  "id": "first-fleet-at-botany-bay",
+  "title": "The First Fleet at Botany Bay",
+  "type": "art",
+  "themes": [
+    "exploration",
+    "politics"
+  ],
+  "region": "australia",
+  "date": {
+    "start": 1788,
+    "end": 1788,
+    "label": "January 1788",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Botany Bay (Kamay), Sydney, Australia",
+    "kind": "event",
+    "lat": -34.0,
+    "lon": 151.2
+  },
+  "image": {
+    "commons": "A view of Botany Bay A1475003h (cropped).jpg",
+    "credit": "Engraving after a drawing by R. Cleveley",
+    "date": "1789",
+    "license": "Public domain",
+    "width": 1272,
+    "height": 875
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/First_Fleet"
+  },
+  "description": "In January 1788 eleven British ships carrying about 1,400 people, more than half of them convicts, reached Botany Bay after eight months at sea; this engraving of 1789 shows the fleet at anchor. Finding the bay unsuitable, the fleet moved to Sydney Cove, where the colony of New South Wales was founded on 26 January. For the Aboriginal peoples of the region it was the beginning of colonisation and dispossession; the date is now Australia Day and, for many, a day of mourning.",
+  "wikidata": "Q1419429"
+}

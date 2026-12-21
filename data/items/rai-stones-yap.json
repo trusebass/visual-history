@@ -1,0 +1,34 @@
+{
+  "id": "rai-stones-yap",
+  "title": "Rai Stones of Yap",
+  "type": "artefact",
+  "themes": [
+    "trade"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1500,
+    "end": 1900,
+    "label": "c. 1500 – early 1900s",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Yap, Federated States of Micronesia",
+    "kind": "made",
+    "lat": 9.5144,
+    "lon": 138.1292
+  },
+  "image": {
+    "commons": "Yap Stone Money.jpg",
+    "credit": "Photo: Eric Guinther",
+    "date": "c. 1500 – early 1900s",
+    "license": "CC BY-SA 3.0",
+    "width": 900,
+    "height": 735
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Rai_stones"
+  },
+  "description": "On Yap in Micronesia, large disks of limestone with a hole in the middle served as money for important exchanges such as marriages, alliances and settlements. The stone was quarried on Palau, more than 400 km away, and brought back by canoe at great risk, which made each disk's history part of its value. When a stone changed owner it usually stayed where it was: everyone simply knew who owned it.",
+  "wikidata": "Q917019"
+}

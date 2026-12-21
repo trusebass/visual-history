@@ -1,0 +1,35 @@
+{
+  "id": "murderers-bay-1642",
+  "title": "Tasman's Ships at Murderers' Bay",
+  "type": "art",
+  "themes": [
+    "exploration",
+    "war"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1642,
+    "end": 1642,
+    "label": "December 1642",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Mohua (Golden Bay), New Zealand",
+    "kind": "event",
+    "lat": -40.78,
+    "lon": 172.85
+  },
+  "image": {
+    "commons": "Gilsemans 1642.jpg",
+    "credit": "Isaack Gilsemans",
+    "date": "1642",
+    "license": "Public domain",
+    "width": 2960,
+    "height": 1924
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Abel_Tasman"
+  },
+  "description": "In December 1642 the Dutch explorer Abel Tasman anchored in a bay at the top of New Zealand's South Island, the first Europeans known to reach the islands. Ngāti Tūmatakōkiri warriors paddled out, rammed a boat passing between the two Dutch ships and killed four sailors; Tasman sailed away and named the place Murderers' Bay. This drawing by the expedition's artist Isaac Gilsemans shows the clash; Europeans did not return for 127 years, until James Cook in 1769.",
+  "wikidata": "Q42188"
+}

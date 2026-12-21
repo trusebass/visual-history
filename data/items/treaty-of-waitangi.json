@@ -1,0 +1,34 @@
+{
+  "id": "treaty-of-waitangi",
+  "title": "Treaty of Waitangi",
+  "type": "artefact",
+  "themes": [
+    "politics"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1840,
+    "end": 1840,
+    "label": "6 February 1840",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Waitangi, Bay of Islands, New Zealand",
+    "kind": "event",
+    "lat": -35.2697,
+    "lon": 174.0806
+  },
+  "image": {
+    "commons": "Treatyofwaitangi.jpg",
+    "credit": "Signed at Waitangi; text by William Hobson, James Freeman and James Busby",
+    "date": "1840",
+    "license": "Public domain",
+    "width": 3091,
+    "height": 5788
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Treaty_of_Waitangi"
+  },
+  "description": "On 6 February 1840 more than 40 Māori chiefs signed this treaty with the British Crown at Waitangi in the Bay of Islands; copies carried around the country brought the number of signatories to over 500. The English text has Māori giving up sovereignty, while the Māori text grants the Crown only 'kāwanatanga' (governance) and guarantees chiefs their 'tino rangatiratanga' (full authority). That difference has shaped New Zealand's history ever since; the Waitangi Tribunal has heard claims under the treaty since 1975.",
+  "wikidata": "Q472802"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "taputapuatea-marae",
+  "title": "Taputapuātea Marae",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "exploration"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1000,
+    "end": 1800,
+    "label": "in use for about 1,000 years",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Taputapuātea, Raiatea, French Polynesia",
+    "kind": "made",
+    "lat": -16.8355,
+    "lon": -151.3594
+  },
+  "image": {
+    "commons": "Taputapu marae Raiatea little man.jpg",
+    "credit": "Photo: Kulia Petz",
+    "date": "c. 1000–1800",
+    "license": "CC BY 2.0",
+    "width": 600,
+    "height": 800
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Taputapuatea_marae"
+  },
+  "description": "Taputapuātea on Raiatea in French Polynesia is a complex of stone platforms and courtyards that was a political and religious centre of eastern Polynesia. Voyagers from across the 'Polynesian triangle', which reaches from Hawaiʻi to Aotearoa New Zealand and Rapa Nui, came here for ceremonies and alliances. It became a UNESCO World Heritage Site in 2017.",
+  "wikidata": "Q3287362"
+}

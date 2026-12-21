@@ -1,0 +1,35 @@
+{
+  "id": "kuba-ndop-figure",
+  "title": "Ndop Figure of a Kuba King",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "central-africa",
+  "date": {
+    "start": 1760,
+    "end": 1780,
+    "label": "c. 1760–1780",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Kuba Kingdom, Kasai, Democratic Republic of the Congo (approximate)",
+    "kind": "made",
+    "lat": -4.5,
+    "lon": 21.5
+  },
+  "image": {
+    "commons": "Brooklyn Museum 61.33 Ndop Portrait of King Mishe miShyaang maMbul (5).jpg",
+    "credit": "Photo: Brooklyn Museum",
+    "date": "c. 1760–1780",
+    "license": "CC BY 3.0",
+    "width": 1203,
+    "height": 1536
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ndop_%28sculpture%29"
+  },
+  "description": "Kuba kings in what is now the Democratic Republic of the Congo were commemorated with wooden figures called ndop, each showing the ruler seated with an emblem of his reign in front of him. This one represents King Mishe miShyaang maMbul, who ruled in the 18th century. The figures were kept in the palace and were believed to hold something of the king's spirit.",
+  "note": "Most ndop figures left the Kuba kingdom during the colonial period; this one is in the Brooklyn Museum."
+}

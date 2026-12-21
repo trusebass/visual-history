@@ -1,0 +1,34 @@
+{
+  "id": "overthrow-of-the-hawaiian-kingdom",
+  "title": "US Landing Force in Honolulu",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1893,
+    "end": 1893,
+    "label": "January 1893",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Honolulu, Oʻahu, Hawaiʻi",
+    "kind": "event",
+    "lat": 21.3069,
+    "lon": -157.8583
+  },
+  "image": {
+    "commons": "USS Boston landing force, 1893 (PP-36-3-002).jpg",
+    "credit": "Unknown photographer",
+    "date": "1893",
+    "license": "Public domain",
+    "width": 888,
+    "height": 688
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Overthrow_of_the_Hawaiian_Kingdom"
+  },
+  "description": "On 16 January 1893, armed sailors and marines from the cruiser USS Boston came ashore in Honolulu, as in this photograph. The next day a group of mostly American businessmen, backed by their presence, overthrew Queen Liliʻuokalani and ended the Kingdom of Hawaiʻi. The United States annexed the islands in 1898; in 1993 the US Congress formally apologised for the overthrow.",
+  "wikidata": "Q10931943"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "nz-womens-suffrage-petition",
+  "title": "New Zealand Women's Suffrage Petition",
+  "type": "artefact",
+  "themes": [
+    "politics"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1893,
+    "end": 1893,
+    "label": "1893",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Parliament, Wellington, New Zealand",
+    "kind": "event",
+    "lat": -41.2784,
+    "lon": 174.7767
+  },
+  "image": {
+    "commons": "The 1893 Women's Suffrage Petition (16734429368) (cropped).jpg",
+    "credit": "Photo: Archives New Zealand",
+    "date": "1893",
+    "license": "CC BY-SA 2.0",
+    "width": 3153,
+    "height": 1787
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand"
+  },
+  "description": "In 1893 about 32,000 women signed this petition, glued together into a roll more than 270 metres long, asking Parliament to give women the vote. On 19 September 1893 New Zealand became the first self-governing country in which all adult women could vote in national elections, Māori women included. Women could not yet stand for Parliament; the first woman was elected only in 1933.",
+  "wikidata": "Q3447247"
+}

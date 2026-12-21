@@ -1,0 +1,35 @@
+{
+  "id": "eureka-stockade",
+  "title": "Battle of the Eureka Stockade",
+  "type": "art",
+  "themes": [
+    "politics",
+    "war"
+  ],
+  "region": "australia",
+  "date": {
+    "start": 1854,
+    "end": 1854,
+    "label": "3 December 1854",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Eureka Stockade site, Ballarat, Victoria, Australia",
+    "kind": "event",
+    "lat": -37.5627,
+    "lon": 143.8783
+  },
+  "image": {
+    "commons": "Eureka stockade battle.jpg",
+    "credit": "John Black Henderson (1827-1918)",
+    "date": "1854",
+    "license": "Public domain",
+    "width": 2500,
+    "height": 1835
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Eureka_Rebellion"
+  },
+  "description": "Before dawn on 3 December 1854, soldiers and police stormed a stockade built by gold miners at Eureka, near Ballarat in the colony of Victoria. The miners had rebelled against costly mining licences and their lack of a vote, and more than twenty people were killed, most of them miners. The captured rebels were acquitted at trial, the licence was soon abolished and miners gained the vote, so Eureka is often seen as a milestone of Australian democracy.",
+  "wikidata": "Q2164870"
+}

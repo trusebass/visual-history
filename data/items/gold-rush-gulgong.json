@@ -1,0 +1,34 @@
+{
+  "id": "gold-rush-gulgong",
+  "title": "Gold-Rush Town of Gulgong",
+  "type": "photo",
+  "themes": [
+    "trade"
+  ],
+  "region": "australia",
+  "date": {
+    "start": 1872,
+    "end": 1873,
+    "label": "1872–1873",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Mayne Street, Gulgong, New South Wales, Australia",
+    "kind": "event",
+    "lat": -32.3627,
+    "lon": 149.5319
+  },
+  "image": {
+    "commons": "Mayne Street Gulgong NSW 1873.jpg",
+    "credit": "American & Australasian Photographic Company",
+    "date": "1872–1873",
+    "license": "Public domain",
+    "width": 1332,
+    "height": 1000
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Holtermann_collection"
+  },
+  "description": "In 1872–73 photographers of the American & Australasian Photographic Company recorded the gold-rush towns of Gulgong and Hill End in New South Wales, street by street and shop by shop. Their glass negatives, part of the Holtermann Collection, were rediscovered in a garden shed in Sydney in 1951. They are among the most detailed pictures of everyday life in a 19th-century gold rush, which drew migrants from Britain, Ireland, Germany and China.",
+  "wikidata": "Q18165783"
+}

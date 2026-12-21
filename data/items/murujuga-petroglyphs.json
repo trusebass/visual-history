@@ -1,0 +1,34 @@
+{
+  "id": "murujuga-petroglyphs",
+  "title": "Rock Engravings of Murujuga",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "australia",
+  "date": {
+    "start": -30000,
+    "end": 1800,
+    "label": "over tens of thousands of years",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Murujuga (Burrup Peninsula), Western Australia",
+    "kind": "made",
+    "lat": -20.61,
+    "lon": 116.79
+  },
+  "image": {
+    "commons": "Burrup Rock Art.jpg",
+    "credit": "Photo: Jussarian",
+    "date": "over tens of thousands of years",
+    "license": "CC BY-SA 2.0",
+    "width": 1800,
+    "height": 2400
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Burrup_Peninsula"
+  },
+  "description": "Murujuga, on the Burrup Peninsula in Western Australia, holds one of the largest collections of rock engravings in the world: more than a million petroglyphs of animals, people and symbols pecked into the dark rock. The oldest are thought to be tens of thousands of years old, and they include animals no longer found in the area, such as the thylacine. Made by the ancestors of the region's Aboriginal custodians, the Ngarda-Ngarli, the engravings became a UNESCO World Heritage Site in 2025.",
+  "wikidata": "Q269163"
+}

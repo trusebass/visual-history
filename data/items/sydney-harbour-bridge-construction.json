@@ -1,0 +1,35 @@
+{
+  "id": "sydney-harbour-bridge-construction",
+  "title": "Building the Sydney Harbour Bridge",
+  "type": "photo",
+  "themes": [
+    "culture",
+    "science"
+  ],
+  "region": "australia",
+  "date": {
+    "start": 1930,
+    "end": 1930,
+    "label": "c. 1930",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Sydney Harbour Bridge, Sydney, Australia",
+    "kind": "event",
+    "lat": -33.8523,
+    "lon": 151.2108
+  },
+  "image": {
+    "commons": "Sydney Harbour Bridge under construction.jpg",
+    "credit": "Tyrrell Collection",
+    "date": "c. 1930",
+    "license": "Public domain",
+    "width": 3000,
+    "height": 2293
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Sydney_Harbour_Bridge"
+  },
+  "description": "The steel arch of the Sydney Harbour Bridge was built out from both shores at once, each half held back by steel cables, until the two halves met in the middle in August 1930. When it opened in March 1932 it was the widest long-span bridge in the world. Built during the Great Depression, it gave work to around 1,400 people and became the symbol of the city.",
+  "wikidata": "Q54495"
+}

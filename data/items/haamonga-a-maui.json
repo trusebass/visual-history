@@ -1,0 +1,35 @@
+{
+  "id": "haamonga-a-maui",
+  "title": "Haʻamonga ʻa Maui",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1200,
+    "end": 1200,
+    "label": "c. 1200",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Haʻamonga, Tongatapu, Tonga",
+    "kind": "made",
+    "lat": -21.1317,
+    "lon": -175.0478
+  },
+  "image": {
+    "commons": "Haʻamonga.jpg",
+    "credit": "Photo: Tauʻolunga",
+    "date": "c. 1200",
+    "license": "CC BY-SA 3.0",
+    "width": 2000,
+    "height": 1500
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ha%CA%BBamonga_%CA%BBa_Maui"
+  },
+  "description": "This stone gateway on Tongatapu, two upright blocks of coral limestone topped by a lintel, each weighing many tonnes, was built around 1200 by Tuʻitātui, the eleventh Tuʻi Tonga. It stood by the royal compound of the Tongan paramount chiefs, whose influence later reached across much of western Polynesia. In 1967 King Tāufaʻāhau Tupou IV proposed that notches on the lintel mark the sunrise at the solstices.",
+  "wikidata": "Q1433433"
+}

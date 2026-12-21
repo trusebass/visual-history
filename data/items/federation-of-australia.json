@@ -1,0 +1,34 @@
+{
+  "id": "federation-of-australia",
+  "title": "Sydney Celebrates the Federation of Australia",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "australia",
+  "date": {
+    "start": 1901,
+    "end": 1901,
+    "label": "1 January 1901",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Sydney Town Hall, Sydney, Australia",
+    "kind": "event",
+    "lat": -33.8732,
+    "lon": 151.2061
+  },
+  "image": {
+    "commons": "Town Hall, Sydney, Inauguration of Australian Commonwealth.jpg",
+    "credit": "W. A. Gullick",
+    "date": "1901",
+    "license": "Public domain",
+    "width": 3167,
+    "height": 4036
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Federation_of_Australia"
+  },
+  "description": "On 1 January 1901 the six British colonies in Australia joined to form the Commonwealth of Australia, and Sydney decorated its streets and buildings, such as the Town Hall seen here, for the ceremony in Centennial Park. Federation came about through a decade of conventions and referendums, not through war. The new constitution left Aboriginal people out of the population count, a clause removed only by the referendum of 1967.",
+  "wikidata": "Q3310872"
+}

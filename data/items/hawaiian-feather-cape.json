@@ -1,0 +1,35 @@
+{
+  "id": "hawaiian-feather-cape",
+  "title": "Hawaiian Feather Cape",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "politics"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1800,
+    "end": 1900,
+    "label": "19th century",
+    "precision": "century"
+  },
+  "place": {
+    "name": "Hawaiʻi",
+    "kind": "made",
+    "lat": 21.3069,
+    "lon": -157.8583
+  },
+  "image": {
+    "commons": "Haalelea's Feather Cape.png",
+    "credit": "Unknown Hawaiian makers",
+    "date": "19th century",
+    "license": "Public domain",
+    "width": 950,
+    "height": 780
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/%CA%BBAhu_%CA%BBula"
+  },
+  "description": "Hawaiian chiefs (aliʻi) wore cloaks and capes made of hundreds of thousands of tiny red and yellow feathers tied onto a net of plant fibre. Bird catchers took a few feathers from birds such as the ʻōʻō and released some of them again, and a single large cloak could take generations to complete. The garments marked rank and sacred power and were worn in ceremonies and in battle.",
+  "wikidata": "Q8083959"
+}

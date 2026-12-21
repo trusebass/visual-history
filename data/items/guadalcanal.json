@@ -1,0 +1,34 @@
+{
+  "id": "guadalcanal",
+  "title": "Marines on Guadalcanal",
+  "type": "photo",
+  "themes": [
+    "war"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1942,
+    "end": 1943,
+    "label": "August 1942 – February 1943",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Guadalcanal, Solomon Islands",
+    "kind": "event",
+    "lat": -9.428,
+    "lon": 160.055
+  },
+  "image": {
+    "commons": "Marines rest in the field on Guadalcanal.jpg",
+    "credit": "US Marine Corps",
+    "date": "1942",
+    "license": "Public domain",
+    "width": 5710,
+    "height": 4124
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Guadalcanal_campaign"
+  },
+  "description": "From August 1942 to February 1943, American and Japanese forces fought for Guadalcanal in the Solomon Islands, starting with a US landing to seize an airfield under construction. In six months of fighting on land, at sea and in the air, tens of thousands died, many of them from disease and hunger. Solomon Islander scouts and coastwatchers played a vital part for the Allies, and the battle marked a turning point of the war in the Pacific.",
+  "wikidata": "Q217145"
+}

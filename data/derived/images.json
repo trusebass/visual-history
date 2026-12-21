@@ -431,6 +431,12 @@
     "color": "5c5851",
     "src_bytes": 2248900
   },
+  "eureka-stockade": {
+    "commons": "Eureka stockade battle.jpg",
+    "ar": 1.3624,
+    "color": "c9bda8",
+    "src_bytes": 719746
+  },
   "execution-of-emperor-maximilian": {
     "commons": "Edouard Manet 022.jpg",
     "ar": 1.1809,
@@ -449,11 +455,23 @@
     "color": "898882",
     "src_bytes": 2671583
   },
+  "federation-of-australia": {
+    "commons": "Town Hall, Sydney, Inauguration of Australian Commonwealth.jpg",
+    "ar": 0.7847,
+    "color": "1e1c1d",
+    "src_bytes": 689896
+  },
   "fighting-temeraire": {
     "commons": "The Fighting Temeraire, JMW Turner, National Gallery.jpg",
     "ar": 1.346,
     "color": "8a7d68",
     "src_bytes": 2304168
+  },
+  "first-fleet-at-botany-bay": {
+    "commons": "A view of Botany Bay A1475003h (cropped).jpg",
+    "ar": 1.4537,
+    "color": "b6b1a9",
+    "src_bytes": 429557
   },
   "first-flight-of-the-wright-flyer": {
     "commons": "First flight2.jpg",
@@ -509,6 +527,12 @@
     "color": "7b7874",
     "src_bytes": 1053944
   },
+  "gold-rush-gulgong": {
+    "commons": "Mayne Street Gulgong NSW 1873.jpg",
+    "ar": 1.332,
+    "color": "adadad",
+    "src_bytes": 736204
+  },
   "golden-rhinoceros-of-mapungubwe": {
     "commons": "UP rhino.JPG",
     "ar": 1.4011,
@@ -545,17 +569,47 @@
     "color": "686155",
     "src_bytes": 1164136
   },
+  "guadalcanal": {
+    "commons": "Marines rest in the field on Guadalcanal.jpg",
+    "ar": 1.3846,
+    "color": "6c6c6c",
+    "src_bytes": 890406
+  },
+  "gwion-gwion-rock-paintings": {
+    "commons": "Bradshaw rock paintings.jpg",
+    "ar": 1.4993,
+    "color": "92775d",
+    "src_bytes": 533286
+  },
+  "haamonga-a-maui": {
+    "commons": "Haʻamonga.jpg",
+    "ar": 1.3333,
+    "color": "797f6b",
+    "src_bytes": 787486
+  },
   "hannibal-and-his-army-crossing-the-alps": {
     "commons": "Joseph Mallord William Turner 081.jpg",
     "ar": 1.6306,
     "color": "7c7868",
     "src_bytes": 186335
   },
+  "hawaiian-feather-cape": {
+    "commons": "Haalelea's Feather Cape.png",
+    "ar": 1.2179,
+    "color": "dcc074",
+    "src_bytes": 213079
+  },
   "hindenburg-disaster": {
     "commons": "Hindenburg disaster.jpg",
     "ar": 1.2512,
     "color": "78787a",
     "src_bytes": 810902
+  },
+  "hokulea": {
+    "commons": "Hokule'a.jpg",
+    "ar": 1.5,
+    "color": "a8abb1",
+    "src_bytes": 2395328
   },
   "horyu-ji": {
     "commons": "Horyu-ji11s3200.jpg",
@@ -647,11 +701,23 @@
     "color": "947a6b",
     "src_bytes": 2131753
   },
+  "kokoda-track-39th-battalion": {
+    "commons": "Australian 39th Battalion after the Kokoda Track campaign 1942 (AWM 013289).jpg",
+    "ar": 1.3838,
+    "color": "838383",
+    "src_bytes": 1100307
+  },
   "konark-sun-temple": {
     "commons": "Konarka Temple.jpg",
     "ar": 1.4993,
     "color": "828781",
     "src_bytes": 696522
+  },
+  "kuba-ndop-figure": {
+    "commons": "Brooklyn Museum 61.33 Ndop Portrait of King Mishe miShyaang maMbul (5).jpg",
+    "ar": 0.7832,
+    "color": "858080",
+    "src_bytes": 394050
   },
   "laas-geel-rock-paintings": {
     "commons": "Laas Geel.jpg",
@@ -737,11 +803,29 @@
     "color": "888888",
     "src_bytes": 768117
   },
+  "marshall-islands-stick-chart": {
+    "commons": "Micronesian navigational chart.jpg",
+    "ar": 1.433,
+    "color": "907c67",
+    "src_bytes": 232256
+  },
   "mask-of-tutankhamun": {
     "commons": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
     "ar": 0.8,
     "color": "574d42",
     "src_bytes": 1362621
+  },
+  "mbanza-kongo": {
+    "commons": "The Bansa, or residence of the King of Kongo, called St. Salvador (M'Banza Kongo), Astley 1745.jpg",
+    "ar": 1.5021,
+    "color": "ccbea3",
+    "src_bytes": 1250631
+  },
+  "moai-ahu-tongariki": {
+    "commons": "AhuTongariki.JPG",
+    "ar": 1.3333,
+    "color": "828a84",
+    "src_bytes": 142075
   },
   "moche-portrait-vessel": {
     "commons": "Moche portrait ceramic Quai Branly 71.1930.19.162 n1.jpg",
@@ -766,6 +850,24 @@
     "ar": 1.4968,
     "color": "262919",
     "src_bytes": 367092
+  },
+  "murderers-bay-1642": {
+    "commons": "Gilsemans 1642.jpg",
+    "ar": 1.5385,
+    "color": "b7a997",
+    "src_bytes": 947297
+  },
+  "murujuga-petroglyphs": {
+    "commons": "Burrup Rock Art.jpg",
+    "ar": 0.75,
+    "color": "867774",
+    "src_bytes": 979460
+  },
+  "nan-madol": {
+    "commons": "Nan madol.jpg",
+    "ar": 1.5254,
+    "color": "6c6d66",
+    "src_bytes": 1675954
   },
   "napoleon-crossing-the-alps": {
     "commons": "David - Napoleon crossing the Alps - Malmaison1.jpg",
@@ -797,6 +899,12 @@
     "color": "9d7b5f",
     "src_bytes": 3965632
   },
+  "nz-womens-suffrage-petition": {
+    "commons": "The 1893 Women's Suffrage Petition (16734429368) (cropped).jpg",
+    "ar": 1.7644,
+    "color": "a38088",
+    "src_bytes": 599007
+  },
   "obelisk-of-aksum": {
     "commons": "Aksum, stele 2 (stele di roma) 07.jpg",
     "ar": 0.6198,
@@ -809,11 +917,23 @@
     "color": "a98252",
     "src_bytes": 837941
   },
+  "operation-crossroads-baker": {
+    "commons": "Operation Crossroads Baker Edit.jpg",
+    "ar": 1.9054,
+    "color": "888888",
+    "src_bytes": 495718
+  },
   "orkhon-inscriptions": {
     "commons": "Kultigin Monument of Orkhon Inscriptions.jpeg",
     "ar": 0.6667,
     "color": "696d68",
     "src_bytes": 1411978
+  },
+  "overthrow-of-the-hawaiian-kingdom": {
+    "commons": "USS Boston landing force, 1893 (PP-36-3-002).jpg",
+    "ar": 1.2907,
+    "color": "727272",
+    "src_bytes": 504192
   },
   "pale-blue-dot": {
     "commons": "PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd20200212.jpg",
@@ -899,6 +1019,12 @@
     "color": "4c3e30",
     "src_bytes": 3786582
   },
+  "rai-stones-yap": {
+    "commons": "Yap Stone Money.jpg",
+    "ar": 1.2245,
+    "color": "64634c",
+    "src_bytes": 309848
+  },
   "raising-the-flag-on-iwo-jima": {
     "commons": "Raising the Flag on Iwo Jima, larger - edit1.jpg",
     "ar": 1.3205,
@@ -916,6 +1042,12 @@
     "ar": 1.3327,
     "color": "6e7f90",
     "src_bytes": 562827
+  },
+  "rongorongo-tablet": {
+    "commons": "Rongorongo B-v Aruku-Kurenga (color) edit1.jpg",
+    "ar": 2.4037,
+    "color": "693929",
+    "src_bytes": 44486
   },
   "rosetta-stone": {
     "commons": "Rosetta Stone.JPG",
@@ -1037,6 +1169,12 @@
     "color": "565066",
     "src_bytes": 3827040
   },
+  "sydney-harbour-bridge-construction": {
+    "commons": "Sydney Harbour Bridge under construction.jpg",
+    "ar": 1.3083,
+    "color": "8e8e8e",
+    "src_bytes": 712087
+  },
   "tahrir-square": {
     "commons": "Tahrir Square 29 January 2011 - \"The people and the army are one hand\" (40339040312).jpg",
     "ar": 1.592,
@@ -1054,6 +1192,12 @@
     "ar": 2.2631,
     "color": "bea077",
     "src_bytes": 504711
+  },
+  "taputapuatea-marae": {
+    "commons": "Taputapu marae Raiatea little man.jpg",
+    "ar": 0.75,
+    "color": "777571",
+    "src_bytes": 229944
   },
   "tassili-n-ajjer-rock-art": {
     "commons": "The Tanzoumaitak cave painting in Tassili n'ajjer.jpg",
@@ -1115,6 +1259,12 @@
     "color": "3b412a",
     "src_bytes": 476623
   },
+  "treaty-of-waitangi": {
+    "commons": "Treatyofwaitangi.jpg",
+    "ar": 0.534,
+    "color": "d1cbb3",
+    "src_bytes": 1478436
+  },
   "trinity-test-fireball": {
     "commons": "Trinity Test Fireball 16ms.jpg",
     "ar": 1.483,
@@ -1126,6 +1276,12 @@
     "ar": 1.4625,
     "color": "957c64",
     "src_bytes": 891690
+  },
+  "tupaia-maori-trading-crayfish": {
+    "commons": "Maori bartering a crayfish - Drawings illustrative of Captain Cook's First Voyage (1769), f.11 - BL Add MS 15508.jpg",
+    "ar": 0.7748,
+    "color": "e5d6bc",
+    "src_bytes": 1018043
   },
   "ulugh-beg-observatory": {
     "commons": "Observatie Ulugbek sextant.JPG",

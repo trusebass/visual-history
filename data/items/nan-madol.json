@@ -1,0 +1,35 @@
+{
+  "id": "nan-madol",
+  "title": "Nan Madol",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1180,
+    "end": 1628,
+    "label": "c. 1180–1628",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Nan Madol, Pohnpei, Federated States of Micronesia",
+    "kind": "made",
+    "lat": 6.8436,
+    "lon": 158.3353
+  },
+  "image": {
+    "commons": "Nan madol.jpg",
+    "credit": "Photo: NOAA",
+    "date": "c. 1180–1628",
+    "license": "Public domain",
+    "width": 1800,
+    "height": 1180
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Nan_Madol"
+  },
+  "description": "Nan Madol is a complex of nearly a hundred artificial islets built from stacked basalt columns and coral on the reef off Pohnpei in Micronesia. It was the seat of the Saudeleur dynasty, which ruled the island from about 1180 to 1628. Some of its walls rise more than seven metres, and how the islanders moved columns weighing several tonnes is still not fully understood.",
+  "wikidata": "Q846967"
+}

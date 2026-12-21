@@ -1,0 +1,35 @@
+{
+  "id": "hokulea",
+  "title": "Hōkūleʻa Voyaging Canoe",
+  "type": "artefact",
+  "themes": [
+    "exploration",
+    "culture"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1976,
+    "end": 1976,
+    "label": "1976",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Honolua Bay, Maui, Hawaiʻi (departure)",
+    "kind": "event",
+    "lat": 21.0139,
+    "lon": -156.6387
+  },
+  "image": {
+    "commons": "Hokule'a.jpg",
+    "credit": "Photo: Phil Uhl",
+    "date": "built 1975",
+    "license": "CC BY-SA 3.0",
+    "width": 1728,
+    "height": 1152
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/H%C5%8Dk%C5%ABle%CA%BBa"
+  },
+  "description": "Hōkūleʻa is a double-hulled voyaging canoe built in Hawaiʻi in 1975 on the model of traditional Polynesian craft. In 1976 its crew sailed it about 4,000 km to Tahiti without instruments, guided by the Micronesian navigator Mau Piailug, who read the stars, the swells and the birds. The voyage showed that Polynesians could have settled the Pacific by deliberate navigation, and it started a revival of traditional wayfinding across the region.",
+  "wikidata": "Q2728219"
+}

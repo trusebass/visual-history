@@ -1,0 +1,34 @@
+{
+  "id": "moai-ahu-tongariki",
+  "title": "Moai of Ahu Tongariki",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1250,
+    "end": 1500,
+    "label": "c. 1250–1500",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Ahu Tongariki, Rapa Nui (Easter Island)",
+    "kind": "made",
+    "lat": -27.1258,
+    "lon": -109.2769
+  },
+  "image": {
+    "commons": "AhuTongariki.JPG",
+    "credit": "Photo: Ian Sewell",
+    "date": "c. 1250–1500",
+    "license": "CC BY 2.5",
+    "width": 800,
+    "height": 600
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Moai"
+  },
+  "description": "The Rapa Nui people carved nearly a thousand giant stone figures, the moai, from the volcanic tuff of the Rano Raraku crater on Easter Island, most of them between about 1250 and 1500. Representing honoured ancestors, they stood on stone platforms facing inland, toward the villages. The fifteen moai of Ahu Tongariki, toppled in later centuries and swept inland by a tsunami in 1960, were raised again in the 1990s.",
+  "wikidata": "Q20350"
+}

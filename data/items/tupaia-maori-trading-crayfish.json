@@ -1,0 +1,35 @@
+{
+  "id": "tupaia-maori-trading-crayfish",
+  "title": "Māori Trading a Crayfish with Joseph Banks",
+  "type": "art",
+  "themes": [
+    "exploration",
+    "trade"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1769,
+    "end": 1769,
+    "label": "1769",
+    "precision": "year"
+  },
+  "place": {
+    "name": "East coast of Aotearoa New Zealand (approximate)",
+    "kind": "event",
+    "lat": -38.37,
+    "lon": 178.31
+  },
+  "image": {
+    "commons": "Maori bartering a crayfish - Drawings illustrative of Captain Cook's First Voyage (1769), f.11 - BL Add MS 15508.jpg",
+    "credit": "Tupaia",
+    "date": "1769",
+    "license": "CC0",
+    "width": 1545,
+    "height": 1994
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Tupaia"
+  },
+  "description": "This watercolour shows a Māori man exchanging a crayfish for a piece of cloth with the naturalist Joseph Banks during James Cook's first voyage in 1769. It was long thought to be by an unknown European artist; in the 1990s a letter by Banks showed that it was drawn by Tupaia, a Tahitian priest and navigator who sailed with Cook. Tupaia, who could talk with Māori in a related language, also drew a chart of dozens of Pacific islands from memory.",
+  "wikidata": "Q1335749"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "operation-crossroads-baker",
+  "title": "Nuclear Test Baker, Bikini Atoll",
+  "type": "photo",
+  "themes": [
+    "war",
+    "science",
+    "disaster"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1946,
+    "end": 1946,
+    "label": "25 July 1946",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Bikini Atoll, Marshall Islands",
+    "kind": "event",
+    "lat": 11.5833,
+    "lon": 165.3833
+  },
+  "image": {
+    "commons": "Operation Crossroads Baker Edit.jpg",
+    "credit": "United States Department of Defense",
+    "date": "1946",
+    "license": "Public domain",
+    "width": 5137,
+    "height": 2696
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Operation_Crossroads"
+  },
+  "description": "On 25 July 1946 the United States detonated a nuclear bomb 27 metres underwater in Bikini Lagoon in the Marshall Islands, among a fleet of target ships; this column of water and spray rose from the blast. The test, codenamed Baker, contaminated the surrounding ships so badly that most could never be cleaned. The 167 people of Bikini had been moved off the atoll before the tests; after 23 nuclear tests there until 1958, they have not been able to return to live.",
+  "wikidata": "Q569545"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rongorongo-tablet",
+  "title": "Rongorongo Tablet",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1700,
+    "end": 1860,
+    "label": "before the 1860s",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Rapa Nui (Easter Island)",
+    "kind": "made",
+    "lat": -27.12,
+    "lon": -109.35
+  },
+  "image": {
+    "commons": "Rongorongo B-v Aruku-Kurenga (color) edit1.jpg",
+    "credit": "Unknown Rapa Nui carver",
+    "date": "before the 1860s",
+    "license": "Public domain",
+    "width": 649,
+    "height": 270
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Rongorongo"
+  },
+  "description": "Rongorongo is a script of small carved signs of birds, people, plants and shapes, found only on Rapa Nui (Easter Island) and preserved on about two dozen wooden objects. It is read in alternating directions, turning the tablet upside down at the end of each line. It has never been deciphered, and whether it was a full writing system invented without outside contact is still debated.",
+  "wikidata": "Q209764"
+}

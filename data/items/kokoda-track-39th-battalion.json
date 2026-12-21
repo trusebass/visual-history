@@ -1,0 +1,34 @@
+{
+  "id": "kokoda-track-39th-battalion",
+  "title": "The 39th Battalion after Kokoda",
+  "type": "photo",
+  "themes": [
+    "war"
+  ],
+  "region": "oceania",
+  "date": {
+    "start": 1942,
+    "end": 1942,
+    "label": "1942",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Kokoda Track, Owen Stanley Range, Papua New Guinea",
+    "kind": "event",
+    "lat": -9.15,
+    "lon": 147.6
+  },
+  "image": {
+    "commons": "Australian 39th Battalion after the Kokoda Track campaign 1942 (AWM 013289).jpg",
+    "credit": "Damien Parer",
+    "date": "1942",
+    "license": "Public domain",
+    "width": 15047,
+    "height": 10874
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Kokoda_Track_campaign"
+  },
+  "description": "From July to November 1942, Australian soldiers fought Japanese forces along the Kokoda Track, a narrow footpath across the steep, jungle-covered Owen Stanley Range in Papua. This photograph shows men of the 39th Battalion, a young militia unit that slowed the Japanese advance for weeks, after they came out of the fighting. Thousands of Papuan carriers brought supplies forward and wounded men back along the track, and the campaign holds a central place in Australia's memory of the war.",
+  "wikidata": "Q2299343"
+}

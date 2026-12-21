@@ -1,0 +1,35 @@
+{
+  "id": "mbanza-kongo",
+  "title": "Mbanza Kongo, Capital of the Kingdom of Kongo",
+  "type": "art",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "central-africa",
+  "date": {
+    "start": 1745,
+    "end": 1745,
+    "label": "published 1745",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Mbanza-Kongo, Angola",
+    "kind": "event",
+    "lat": -6.2669,
+    "lon": 14.2402
+  },
+  "image": {
+    "commons": "The Bansa, or residence of the King of Kongo, called St. Salvador (M'Banza Kongo), Astley 1745.jpg",
+    "credit": "Thomas Astley",
+    "date": "1745",
+    "license": "Public domain",
+    "width": 1406,
+    "height": 936
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/M%27banza-Kongo"
+  },
+  "description": "Mbanza Kongo, in today's northern Angola, was the capital of the Kingdom of Kongo, one of the largest states of Central Africa. Its rulers adopted Christianity after contact with the Portuguese in 1491, renamed the city São Salvador and built stone churches; this European engraving of 1745 shows the royal residence. The kingdom also suffered heavily from the Atlantic slave trade; the town has been a UNESCO World Heritage Site since 2017.",
+  "wikidata": "Q500189"
+}
