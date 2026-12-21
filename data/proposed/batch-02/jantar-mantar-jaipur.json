@@ -1,0 +1,34 @@
+{
+  "id": "jantar-mantar-jaipur",
+  "title": "Jantar Mantar, Jaipur",
+  "type": "artefact",
+  "themes": [
+    "science"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1734,
+    "end": 1734,
+    "label": "completed 1734",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Jaipur, Rajasthan, India",
+    "kind": "made",
+    "lat": 26.9248,
+    "lon": 75.8246
+  },
+  "image": {
+    "commons": "Jantar Mantar at Jaipur.jpg",
+    "credit": "Photo: Knowledge Seeker",
+    "date": "1734",
+    "license": "Public domain",
+    "width": 1984,
+    "height": 1248
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Jantar_Mantar%2C_Jaipur"
+  },
+  "description": "The ruler Jai Singh II built five astronomical observatories in northern India; the one in Jaipur, completed in 1734, is the largest. Its stone instruments, including a sundial about 27 metres tall, measured time, the positions of stars and eclipses with the naked eye. It is a late flowering of an astronomy that linked India with the Islamic world and Central Asia.",
+  "wikidata": "Q508634"
+}

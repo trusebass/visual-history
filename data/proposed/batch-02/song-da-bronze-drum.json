@@ -1,0 +1,33 @@
+{
+  "id": "song-da-bronze-drum",
+  "title": "Sông Đà Bronze Drum",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": -600,
+    "end": -400,
+    "label": "mid-1st millennium BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Black River (Sông Đà) valley, northern Vietnam",
+    "kind": "found",
+    "lat": 20.8133,
+    "lon": 105.3383
+  },
+  "image": {
+    "commons": "Tambour-song-da2.jpg",
+    "credit": "Photo: Wikimedia Commons contributor (own work)",
+    "date": "mid-1st millennium BC",
+    "license": "Public domain",
+    "width": 3255,
+    "height": 2917
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ng%E1%BB%8Dc_L%C5%A9_drum"
+  },
+  "description": "Large bronze drums like this one, found in the valley of the Black River (Sông Đà), were made by the Đông Sơn culture of northern Vietnam in the 1st millennium BC. Their surfaces are decorated with a star, flying birds, houses on stilts, boats and people in feathered costumes. Đông Sơn drums were traded across Southeast Asia as far as Indonesia and are a symbol of early Vietnamese history."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "laguna-copperplate-inscription",
+  "title": "Laguna Copperplate Inscription",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "trade"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": 900,
+    "end": 900,
+    "label": "900",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Lumban, Laguna, Philippines (where it was found)",
+    "kind": "found",
+    "lat": 14.297,
+    "lon": 121.457
+  },
+  "image": {
+    "commons": "Laguna Copperplate Inscription in the National Museum of Anthropology.jpg",
+    "credit": "Photo: Chipmunkdavis",
+    "date": "900",
+    "license": "CC BY-SA 4.0",
+    "width": 3206,
+    "height": 1833
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Laguna_Copperplate_Inscription"
+  },
+  "description": "This thin copper sheet, found in 1989 near Laguna de Bay on Luzon, records that a man named Namwaran and his family were cleared of a debt in the year 900. It is written in an early Kawi script and mixes Old Malay, Old Javanese and Sanskrit. It is the oldest known written document from the Philippines and shows its links with Java and the wider Malay world.",
+  "wikidata": "Q1463293"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "leang-tedongnge-pig",
+  "title": "Pig Painting of Leang Tedongnge",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": -43500,
+    "end": -43500,
+    "label": "at least 45,500 years ago",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Leang Tedongnge, Maros–Pangkep karst, South Sulawesi, Indonesia (approximate)",
+    "kind": "found",
+    "lat": -4.9,
+    "lon": 119.65
+  },
+  "image": {
+    "commons": "Leang Tedongnge rock art panel credit AA Oktaviana-01.jpg",
+    "credit": "Photo and tracing: A. A. Oktaviana",
+    "date": "at least 45,500 years ago",
+    "license": "CC BY-SA 4.0",
+    "width": 4427,
+    "height": 3879
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Leang_Tedongnge"
+  },
+  "description": "On the wall of the Leang Tedongnge cave on the island of Sulawesi, someone painted a life-size warty pig in red ochre at least 45,500 years ago. It was one of the oldest known figurative paintings in the world when it was dated in 2021. Caves in the same area hold hand stencils and hunting scenes, showing that early art was not just a European story."
+}

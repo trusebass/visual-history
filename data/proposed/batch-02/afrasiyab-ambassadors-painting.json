@@ -1,0 +1,34 @@
+{
+  "id": "afrasiyab-ambassadors-painting",
+  "title": "Ambassadors' Painting of Afrasiyab",
+  "type": "art",
+  "themes": [
+    "politics",
+    "trade"
+  ],
+  "region": "central-asia",
+  "date": {
+    "start": 648,
+    "end": 651,
+    "label": "c. 648–651",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Afrasiyab (old Samarkand), Uzbekistan",
+    "kind": "found",
+    "lat": 39.67,
+    "lon": 66.98
+  },
+  "image": {
+    "commons": "Ambassadors painting Afrasiyab 01.jpg",
+    "credit": "Sogdian painters (photo: Nassima Chahboun)",
+    "date": "c. 648–651",
+    "license": "CC BY-SA 4.0",
+    "width": 5184,
+    "height": 3456
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Afrasiyab_paintings"
+  },
+  "description": "These wall paintings in a palace at Afrasiyab, the old site of Samarkand, show foreign ambassadors bringing gifts to the Sogdian king Varkhuman around 650. Envoys from China, Korea and other lands appear in their own clothes and with their own goods. The Sogdians were the great merchants of the Silk Road, and the murals are a rare picture of its diplomacy."
+}

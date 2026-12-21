@@ -1,0 +1,34 @@
+{
+  "id": "code-of-hammurabi",
+  "title": "Code of Hammurabi",
+  "type": "artefact",
+  "themes": [
+    "politics"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": -1754,
+    "end": -1754,
+    "label": "c. 1754 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Susa, Iran (where it was found)",
+    "kind": "found",
+    "lat": 32.1897,
+    "lon": 48.2575
+  },
+  "image": {
+    "commons": "P1050763 Louvre code Hammurabi face rwk.JPG",
+    "credit": "Photo: Mbzt",
+    "date": "c. 1754 BC",
+    "license": "CC BY 3.0",
+    "width": 1215,
+    "height": 2000
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Code_of_Hammurabi"
+  },
+  "description": "This black basalt stele carries one of the longest surviving law codes of the ancient world, issued by King Hammurabi of Babylon around 1754 BC. At the top the king stands before the sun god Shamash; below, 282 laws deal with trade, family, property and punishment. It was carried off to Susa in Iran as war booty in the 12th century BC, where French archaeologists found it in 1901.",
+  "wikidata": "Q93304"
+}

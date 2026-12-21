@@ -1,0 +1,34 @@
+{
+  "id": "cyrus-cylinder",
+  "title": "Cyrus Cylinder",
+  "type": "artefact",
+  "themes": [
+    "politics"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": -539,
+    "end": -538,
+    "label": "539–538 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Babylon, Iraq (where it was found)",
+    "kind": "found",
+    "lat": 32.5434,
+    "lon": 44.4209
+  },
+  "image": {
+    "commons": "Cyrus Cylinder front.jpg",
+    "credit": "Photo: Prioryman",
+    "date": "539–538 BC",
+    "license": "CC BY-SA 3.0",
+    "width": 2968,
+    "height": 1788
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Cyrus_Cylinder"
+  },
+  "description": "This clay cylinder, written in Akkadian cuneiform, was buried in the walls of Babylon after the Persian king Cyrus the Great took the city in 539 BC. It presents Cyrus as a restorer who returned gods to their temples and let displaced people go home. It is sometimes called an early charter of human rights, though most historians read it as royal propaganda in an old Mesopotamian tradition.",
+  "wikidata": "Q405008"
+}

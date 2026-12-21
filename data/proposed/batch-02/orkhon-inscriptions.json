@@ -1,0 +1,35 @@
+{
+  "id": "orkhon-inscriptions",
+  "title": "Orkhon Inscriptions",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "central-asia",
+  "date": {
+    "start": 732,
+    "end": 735,
+    "label": "732–735",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Khöshöö Tsaidam, Orkhon Valley, Mongolia",
+    "kind": "found",
+    "lat": 47.5615,
+    "lon": 102.8268
+  },
+  "image": {
+    "commons": "Kultigin Monument of Orkhon Inscriptions.jpeg",
+    "credit": "Photo: Vezirtonyukuk",
+    "date": "732–735",
+    "license": "CC BY-SA 4.0",
+    "width": 3648,
+    "height": 5472
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Orkhon_inscriptions"
+  },
+  "description": "Two stone memorials set up in the Orkhon Valley of Mongolia in 732 and 735 honour the Turkic prince Kül Tegin and his brother, the ruler Bilge Khagan. Written in the Old Turkic runic script, they tell the history of the Göktürk empire in its own words. They are the oldest known texts in a Turkic language.",
+  "wikidata": "Q334704"
+}

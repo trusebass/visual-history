@@ -1,0 +1,34 @@
+{
+  "id": "sanxingdui-bronze-masks",
+  "title": "Bronze Masks of Sanxingdui",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": -1200,
+    "end": -1000,
+    "label": "c. 1200–1000 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Sanxingdui, Guanghan, Sichuan, China",
+    "kind": "found",
+    "lat": 30.99,
+    "lon": 104.2
+  },
+  "image": {
+    "commons": "Gold Mask (黄金面罩).jpg",
+    "credit": "Photo: momo",
+    "date": "c. 1200–1000 BC",
+    "license": "CC BY 2.0",
+    "width": 1980,
+    "height": 2640
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Sanxingdui"
+  },
+  "description": "In 1986 archaeologists at Sanxingdui in Sichuan uncovered pits full of bronze masks with bulging eyes and huge ears, a bronze figure 2.6 metres tall and objects covered in gold. They were made around 3,000 years ago by a culture without known writing that was very different from the Shang dynasty further north. The finds showed that early Chinese civilisation had more than one centre.",
+  "wikidata": "Q929072"
+}

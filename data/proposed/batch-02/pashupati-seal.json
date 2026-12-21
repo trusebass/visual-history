@@ -1,0 +1,35 @@
+{
+  "id": "pashupati-seal",
+  "title": "Pashupati Seal",
+  "type": "artefact",
+  "themes": [
+    "trade",
+    "culture"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": -2350,
+    "end": -2000,
+    "label": "c. 2350–2000 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Mohenjo-daro, Sindh, Pakistan",
+    "kind": "found",
+    "lat": 27.3292,
+    "lon": 68.138
+  },
+  "image": {
+    "commons": "Shiva Pashupati.jpg",
+    "credit": "Photo: Unknown photographer",
+    "date": "c. 2350–2000 BC",
+    "license": "Public domain",
+    "width": 920,
+    "height": 926
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Pashupati_seal"
+  },
+  "description": "This small stone seal from Mohenjo-daro shows a seated figure with a horned headdress surrounded by animals, below a line of Indus script. Thousands of such seals were used to stamp goods traded across the Indus civilisation and as far as Mesopotamia. Early excavators called the figure a 'proto-Shiva', a reading that many scholars now doubt.",
+  "wikidata": "Q1942840"
+}

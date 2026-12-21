@@ -1,0 +1,35 @@
+{
+  "id": "akbarnama-battle-of-sarnal",
+  "title": "Battle of Sarnal, from the Akbarnama",
+  "type": "art",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1572,
+    "end": 1572,
+    "label": "1572 (painted c. 1590–1595)",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Sarnal, near Thasra, Gujarat, India (the battle shown)",
+    "kind": "event",
+    "lat": 22.79,
+    "lon": 73.22
+  },
+  "image": {
+    "commons": "Battle of Sarnal, Akbarnama, 1590-95 CE, V&A Museum.jpg",
+    "credit": "Mughal court painters (photo: SpeakingArch)",
+    "date": "c. 1590–1595",
+    "license": "CC BY-SA 4.0",
+    "width": 736,
+    "height": 1141
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Akbarnama"
+  },
+  "description": "The Akbarnama is the official history of the Mughal emperor Akbar, written by his court historian Abu'l-Fazl in the 1590s and illustrated by the emperor's own painters. This page shows Akbar's small force fighting at Sarnal in Gujarat in 1572, during his conquest of the region. Each painting was made by a team, one artist drawing the composition and another painting the faces, blending Persian, Indian and European influences.",
+  "wikidata": "Q2577614"
+}

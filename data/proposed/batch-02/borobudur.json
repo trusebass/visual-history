@@ -1,0 +1,34 @@
+{
+  "id": "borobudur",
+  "title": "Borobudur",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": 780,
+    "end": 830,
+    "label": "c. 780–830",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Magelang, Central Java, Indonesia",
+    "kind": "made",
+    "lat": -7.6079,
+    "lon": 110.2038
+  },
+  "image": {
+    "commons": "Pradaksina.jpg",
+    "credit": "Photo: Heri nugroho",
+    "date": "c. 780–830",
+    "license": "CC BY-SA 4.0",
+    "width": 5846,
+    "height": 3897
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Borobudur"
+  },
+  "description": "Borobudur in central Java was built under the Sailendra dynasty around 780–830 as a huge Buddhist monument in the form of a stepped pyramid crowned by 72 bell-shaped stupas. Pilgrims walk upwards past 2,672 carved relief panels showing the Buddha's teachings and scenes of daily life, ships and trade. Abandoned and covered by ash and jungle, it was cleared in the 19th century and restored with UNESCO's help in the 1970s.",
+  "wikidata": "Q42798"
+}

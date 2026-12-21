@@ -1,0 +1,35 @@
+{
+  "id": "great-wall-of-china",
+  "title": "Great Wall of China",
+  "type": "artefact",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1368,
+    "end": 1644,
+    "label": "mostly 1368–1644 (Ming walls)",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Jinshanling, Hebei, China",
+    "kind": "made",
+    "lat": 40.6773,
+    "lon": 117.2453
+  },
+  "image": {
+    "commons": "The Great Wall of China at Jinshanling-edit.jpg",
+    "credit": "Photo: Severin.stalder",
+    "date": "1368–1644",
+    "license": "CC BY-SA 3.0",
+    "width": 4288,
+    "height": 2848
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+  },
+  "description": "Walls against raids from the northern steppe were built across northern China from the 7th century BC onwards, and the first emperor Qin Shi Huang joined several of them. The brick and stone walls most people picture today were built under the Ming dynasty between 1368 and 1644. Together they stretch over thousands of kilometres, though they never formed one continuous line.",
+  "wikidata": "Q12501"
+}

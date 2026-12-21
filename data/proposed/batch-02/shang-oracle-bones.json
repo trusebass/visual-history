@@ -1,0 +1,35 @@
+{
+  "id": "shang-oracle-bones",
+  "title": "Shang Oracle Bones",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": -1250,
+    "end": -1046,
+    "label": "c. 1250–1046 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Yinxu, Anyang, Henan, China",
+    "kind": "found",
+    "lat": 36.1225,
+    "lon": 114.3138
+  },
+  "image": {
+    "commons": "Orakelknochen.JPG",
+    "credit": "Photo: Herr Klugbeisser",
+    "date": "c. 1250–1046 BC",
+    "license": "CC BY-SA 3.0",
+    "width": 800,
+    "height": 800
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Oracle_bone"
+  },
+  "description": "Kings of the Shang dynasty asked their ancestors about harvests, wars and illness by heating ox bones and turtle shells until they cracked, then reading the cracks. The questions and answers were carved into the bones, which have been found in large numbers at Anyang in northern China. They are the oldest known Chinese writing, and the script is a direct ancestor of the characters used today.",
+  "wikidata": "Q283127"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "bandung-conference",
+  "title": "Bandung Conference",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": 1955,
+    "end": 1955,
+    "label": "18–24 April 1955",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Gedung Merdeka, Bandung, Indonesia",
+    "kind": "event",
+    "lat": -6.9211,
+    "lon": 107.6097
+  },
+  "image": {
+    "commons": "Plenary session during the Bandung Conference.png",
+    "credit": "Ministry of Foreign Affairs of Indonesia",
+    "date": "April 1955",
+    "license": "Public domain",
+    "width": 2411,
+    "height": 1549
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Bandung_Conference"
+  },
+  "description": "In April 1955 leaders of 29 Asian and African countries, most of them recently independent, met in Bandung, Indonesia. They discussed colonialism, economic cooperation and how to stay out of the Cold War between the United States and the Soviet Union. The conference became a founding moment of the Non-Aligned Movement and of the idea of a 'Third World' with its own voice.",
+  "wikidata": "Q208191"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "diamond-sutra",
+  "title": "Diamond Sutra of Dunhuang",
+  "type": "artefact",
+  "themes": [
+    "science",
+    "culture"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 868,
+    "end": 868,
+    "label": "868",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Mogao Caves, Dunhuang, Gansu, China (where it was found)",
+    "kind": "found",
+    "lat": 40.0378,
+    "lon": 94.8044
+  },
+  "image": {
+    "commons": "Jingangjing.jpg",
+    "credit": "Printed for Wang Jie, 868",
+    "date": "868",
+    "license": "Public domain",
+    "width": 4917,
+    "height": 3438
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Diamond_Sutra"
+  },
+  "description": "This Buddhist scripture, printed from carved wooden blocks on a scroll more than five metres long, carries a date equal to 11 May 868. It is the oldest known printed book with a date, nearly 600 years older than Gutenberg's Bible. It was sealed in a cave library at Dunhuang around 1000 and found there in 1900.",
+  "note": "Acquired by the explorer Aurel Stein in 1907 and now in the British Library; its removal from China is still debated.",
+  "wikidata": "Q494235"
+}

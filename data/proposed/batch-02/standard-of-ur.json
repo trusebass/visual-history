@@ -1,0 +1,35 @@
+{
+  "id": "standard-of-ur",
+  "title": "Standard of Ur",
+  "type": "artefact",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": -2600,
+    "end": -2600,
+    "label": "c. 2600 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Royal Cemetery of Ur, Tell el-Muqayyar, Iraq",
+    "kind": "found",
+    "lat": 30.9625,
+    "lon": 46.1031
+  },
+  "image": {
+    "commons": "Denis Bourez - British Museum, London (8747049029) (2).jpg",
+    "credit": "Photo: Denis Bourez",
+    "date": "c. 2600 BC",
+    "license": "CC BY 2.0",
+    "width": 4288,
+    "height": 3216
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Standard_of_Ur"
+  },
+  "description": "This wooden box inlaid with shell, red limestone and lapis lazuli was found in the Royal Cemetery of Ur in southern Iraq. One side shows a Sumerian army with chariots and prisoners, the other a banquet with people bringing animals and goods. Made about 4,600 years ago, it is one of the earliest pictures of an organised state at war and at peace.",
+  "wikidata": "Q524447"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "buddhas-of-bamiyan",
+  "title": "Buddhas of Bamiyan",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "central-asia",
+  "date": {
+    "start": 570,
+    "end": 618,
+    "label": "c. 570–618",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Bamiyan valley, Afghanistan",
+    "kind": "made",
+    "lat": 34.8322,
+    "lon": 67.8256
+  },
+  "image": {
+    "commons": "Buddha of Bamiyan.jpg",
+    "credit": "Photo: James Gordon",
+    "date": "c. 570–618",
+    "license": "CC BY 4.0",
+    "width": 508,
+    "height": 780
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan"
+  },
+  "description": "Two giant statues of the Buddha, 38 and 55 metres tall, were carved into a cliff in the Bamiyan valley of central Afghanistan in the 6th and early 7th centuries. Bamiyan was then a Buddhist centre on the trade routes between India, Central Asia and China. The Taliban blew up both statues in March 2001; only the empty niches remain.",
+  "wikidata": "Q484458"
+}

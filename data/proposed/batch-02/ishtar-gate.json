@@ -1,0 +1,36 @@
+{
+  "id": "ishtar-gate",
+  "title": "Ishtar Gate of Babylon",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": -575,
+    "end": -575,
+    "label": "c. 575 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Babylon, Iraq",
+    "kind": "made",
+    "lat": 32.5434,
+    "lon": 44.4209
+  },
+  "image": {
+    "commons": "Berlín, Museo de Pérgamo 05.jpg",
+    "credit": "Photo: LBM1948",
+    "date": "c. 575 BC",
+    "license": "CC BY-SA 4.0",
+    "width": 3628,
+    "height": 2256
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+  },
+  "description": "King Nebuchadnezzar II had this gate built around 575 BC as a main entrance to Babylon, covered with blue glazed bricks and rows of dragons and bulls. It opened onto the Processional Way used in the city's New Year festival. German archaeologists excavated it in the early 20th century and rebuilt it in Berlin's Pergamon Museum.",
+  "note": "Most of the excavated gate is in Berlin; there have been calls in Iraq for its return.",
+  "wikidata": "Q26082"
+}

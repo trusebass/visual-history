@@ -1,0 +1,35 @@
+{
+  "id": "dancing-girl-mohenjo-daro",
+  "title": "Dancing Girl of Mohenjo-daro",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": -2300,
+    "end": -2300,
+    "label": "c. 2300 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Mohenjo-daro, Sindh, Pakistan",
+    "kind": "found",
+    "lat": 27.3242,
+    "lon": 68.1358
+  },
+  "image": {
+    "commons": "Dancing girl of Mohenjo-daro.jpg",
+    "credit": "Photo: Gary Todd",
+    "date": "c. 2300 BC",
+    "license": "CC0",
+    "width": 2257,
+    "height": 3518
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Dancing_Girl_%28prehistoric_sculpture%29"
+  },
+  "description": "This bronze figure, only 10.5 cm tall, was found in 1926 in the ruins of Mohenjo-daro, one of the largest cities of the Indus Valley civilisation. Made about 4,300 years ago, it shows a young woman standing confidently with one hand on her hip and her arm covered in bangles. It is one of the best-known artworks of the Indus civilisation, whose script is still undeciphered.",
+  "note": "The figure is in the National Museum in New Delhi; there have been calls in Pakistan for its return.",
+  "wikidata": "Q17008494"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "tale-of-genji-scroll",
+  "title": "Illustrated Tale of Genji",
+  "type": "art",
+  "themes": [
+    "culture"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1120,
+    "end": 1140,
+    "label": "c. 1120–1140",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Kyoto, Japan",
+    "kind": "made",
+    "lat": 35.0116,
+    "lon": 135.7681
+  },
+  "image": {
+    "commons": "Genji emaki Yadorigi.JPG",
+    "credit": "Unknown court painters, Kyoto",
+    "date": "c. 1120–1140",
+    "license": "Public domain",
+    "width": 5626,
+    "height": 2486
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/The_Tale_of_Genji_Emaki"
+  },
+  "description": "The Tale of Genji, written by the court lady Murasaki Shikibu in Kyoto around 1000, is often called the world's first novel. About a century later, court painters turned it into illustrated hand scrolls that show palace rooms from above, as if the roofs had been lifted off. The surviving fragments are the oldest Japanese illustrated scrolls of their kind."
+}

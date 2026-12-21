@@ -1,0 +1,35 @@
+{
+  "id": "lion-capital-of-ashoka",
+  "title": "Lion Capital of Ashoka",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": -250,
+    "end": -250,
+    "label": "c. 250 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Sarnath, Uttar Pradesh, India",
+    "kind": "found",
+    "lat": 25.3811,
+    "lon": 83.0225
+  },
+  "image": {
+    "commons": "Sarnath capital.jpg",
+    "credit": "Photo: Chrisi1964",
+    "date": "c. 250 BC",
+    "license": "CC BY-SA 4.0",
+    "width": 2667,
+    "height": 4760
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Lion_Capital_of_Ashoka"
+  },
+  "description": "Four lions stand back to back on this polished sandstone capital, which crowned a pillar set up by the Maurya emperor Ashoka around 250 BC at Sarnath, where the Buddha is said to have first preached. Ashoka, who turned to Buddhism after a bloody war, had pillars like this inscribed with his edicts across his empire. Since 1950 the capital has been the national emblem of India.",
+  "wikidata": "Q3595955"
+}

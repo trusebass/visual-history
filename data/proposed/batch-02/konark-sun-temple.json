@@ -1,0 +1,35 @@
+{
+  "id": "konark-sun-temple",
+  "title": "Konark Sun Temple",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "science"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1250,
+    "end": 1250,
+    "label": "c. 1250",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Konark, Odisha, India",
+    "kind": "made",
+    "lat": 19.8876,
+    "lon": 86.0945
+  },
+  "image": {
+    "commons": "Konarka Temple.jpg",
+    "credit": "Photo: Subham9423",
+    "date": "c. 1250",
+    "license": "CC BY-SA 4.0",
+    "width": 2048,
+    "height": 1366
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+  },
+  "description": "The Sun Temple at Konark on the coast of Odisha in eastern India was built around 1250 as a giant stone chariot for the sun god Surya, with 24 carved wheels pulled by seven horses. Some of the wheels are said to work as sundials. The main tower fell centuries ago, but the surviving hall and its sculptures are a high point of Indian temple art.",
+  "wikidata": "Q752091"
+}

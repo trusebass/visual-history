@@ -1,0 +1,35 @@
+{
+  "id": "maqamat-al-wasiti",
+  "title": "Maqamat of al-Hariri, illustrated by al-Wasiti",
+  "type": "art",
+  "themes": [
+    "culture",
+    "trade"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": 1237,
+    "end": 1237,
+    "label": "1237",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Baghdad, Iraq",
+    "kind": "made",
+    "lat": 33.3152,
+    "lon": 44.3661
+  },
+  "image": {
+    "commons": "Maqama 43 Abu Zayd travelling on horse.jpg",
+    "credit": "Yahya ibn Mahmud al-Wasiti",
+    "date": "1237",
+    "license": "Public domain",
+    "width": 1791,
+    "height": 2121
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Maqamat_al-Hariri"
+  },
+  "description": "The Maqamat of al-Hariri are witty Arabic tales about a wandering trickster, written around 1100. In 1237 the painter Yahya al-Wasiti copied and illustrated them in Baghdad, with lively scenes of caravans, mosques, libraries and markets. His paintings are among the finest surviving pictures of everyday life in the medieval Islamic world.",
+  "wikidata": "Q12244584"
+}

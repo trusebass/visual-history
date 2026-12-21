@@ -1,0 +1,34 @@
+{
+  "id": "cheomseongdae",
+  "title": "Cheomseongdae Observatory",
+  "type": "artefact",
+  "themes": [
+    "science"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 632,
+    "end": 647,
+    "label": "c. 632–647",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Gyeongju, South Korea",
+    "kind": "made",
+    "lat": 35.8347,
+    "lon": 129.219
+  },
+  "image": {
+    "commons": "Cheomseongdae Observatory under blue sky in Gyeongju South Korea.jpg",
+    "credit": "Photo: Basile Morin",
+    "date": "c. 632–647",
+    "license": "CC BY-SA 4.0",
+    "width": 6480,
+    "height": 3318
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Cheomseongdae"
+  },
+  "description": "Cheomseongdae, a bottle-shaped stone tower in Gyeongju, capital of the Korean kingdom of Silla, was built under Queen Seondeok in the 7th century. It is usually described as the oldest surviving astronomical observatory in East Asia, though how it was used is still debated. About 9 metres tall, it is made of 362 stones, a number often linked to the days of the lunar year.",
+  "wikidata": "Q562765"
+}

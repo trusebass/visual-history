@@ -1,0 +1,34 @@
+{
+  "id": "ulugh-beg-observatory",
+  "title": "Ulugh Beg Observatory",
+  "type": "artefact",
+  "themes": [
+    "science"
+  ],
+  "region": "central-asia",
+  "date": {
+    "start": 1424,
+    "end": 1429,
+    "label": "c. 1424–1429",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Samarkand, Uzbekistan",
+    "kind": "made",
+    "lat": 39.6748,
+    "lon": 67.0057
+  },
+  "image": {
+    "commons": "Observatie Ulugbek sextant.JPG",
+    "credit": "Photo: Bobyrr",
+    "date": "c. 1424–1429",
+    "license": "CC BY-SA 4.0",
+    "width": 2304,
+    "height": 3072
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ulugh_Beg_Observatory"
+  },
+  "description": "The ruler and astronomer Ulugh Beg built this observatory in Samarkand in the 1420s around a giant curved instrument for measuring the positions of the sun and stars. Its astronomers produced a catalogue of about 1,000 stars and measured the length of the year with remarkable accuracy. After Ulugh Beg was killed in 1449 the observatory fell into ruin; its remains were found in 1908.",
+  "wikidata": "Q608580"
+}

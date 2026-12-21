@@ -1,0 +1,34 @@
+{
+  "id": "great-stupa-sanchi",
+  "title": "Great Stupa at Sanchi",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": -250,
+    "end": 50,
+    "label": "3rd century BC – 1st century AD",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Sanchi, Madhya Pradesh, India",
+    "kind": "made",
+    "lat": 23.4793,
+    "lon": 77.7398
+  },
+  "image": {
+    "commons": "East Gateway - Stupa 1 - Sanchi Hill 2013-02-21 4398.JPG",
+    "credit": "Photo: Biswarup Ganguly",
+    "date": "3rd century BC – 1st century AD",
+    "license": "CC BY 3.0",
+    "width": 2848,
+    "height": 4288
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Sanchi_Stupa"
+  },
+  "description": "The Great Stupa at Sanchi in central India is a dome-shaped Buddhist monument begun under Ashoka in the 3rd century BC and later enlarged. Its four stone gateways, added around the 1st century BC, are carved with scenes from the Buddha's life and earlier lives, without ever showing the Buddha himself. It is one of the oldest stone structures in India.",
+  "wikidata": "Q181123"
+}

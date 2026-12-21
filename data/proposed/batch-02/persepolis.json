@@ -1,0 +1,35 @@
+{
+  "id": "persepolis",
+  "title": "Persepolis",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": -518,
+    "end": -330,
+    "label": "c. 518–330 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Persepolis, Fars, Iran",
+    "kind": "made",
+    "lat": 29.9353,
+    "lon": 52.8916
+  },
+  "image": {
+    "commons": "2018-09-21 Iran, Persepolis, Tachara (from the southeast).jpg",
+    "credit": "Photo: Laurens R. Krol",
+    "date": "c. 518–330 BC",
+    "license": "CC BY 4.0",
+    "width": 3909,
+    "height": 2590
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Persepolis"
+  },
+  "description": "Persepolis was the ceremonial capital of the Achaemenid Persian Empire, begun by Darius I around 518 BC. Its stairways are carved with delegations from across the empire, from Ethiopia to India, bringing gifts to the king. Alexander the Great's army burned the palaces in 330 BC; the ruins are among the best records of the first great Persian empire.",
+  "wikidata": "Q129072"
+}

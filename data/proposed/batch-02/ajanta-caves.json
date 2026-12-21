@@ -1,0 +1,34 @@
+{
+  "id": "ajanta-caves",
+  "title": "Ajanta Caves",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": -200,
+    "end": 480,
+    "label": "2nd century BC – c. AD 480",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Ajanta, Maharashtra, India",
+    "kind": "made",
+    "lat": 20.5519,
+    "lon": 75.7033
+  },
+  "image": {
+    "commons": "Ajanta (63).jpg",
+    "credit": "Photo: Soman",
+    "date": "2nd century BC – c. AD 480",
+    "license": "CC BY 2.5",
+    "width": 1280,
+    "height": 960
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+  },
+  "description": "About thirty Buddhist cave temples and monasteries were cut into a horseshoe-shaped cliff at Ajanta in western India, in two phases from the 2nd century BC to about AD 480. Their walls hold the finest surviving paintings of ancient India, showing courts, cities and daily life alongside stories of the Buddha. Abandoned and overgrown, they were rediscovered by a British officer on a tiger hunt in 1819.",
+  "wikidata": "Q184427"
+}

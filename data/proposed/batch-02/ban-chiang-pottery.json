@@ -1,0 +1,36 @@
+{
+  "id": "ban-chiang-pottery",
+  "title": "Ban Chiang Painted Pottery",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "trade"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": -300,
+    "end": 200,
+    "label": "c. 300 BC – AD 200",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Ban Chiang, Udon Thani, Thailand (site of the culture)",
+    "kind": "found",
+    "lat": 17.4067,
+    "lon": 103.24
+  },
+  "image": {
+    "commons": "Museum für Indische Kunst Dahlem Berlin Mai 2006 056.jpg",
+    "credit": "Photo: Gryffindor",
+    "date": "c. 300 BC – AD 200",
+    "license": "Public domain",
+    "width": 1422,
+    "height": 1422
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Ban_Chiang"
+  },
+  "description": "At Ban Chiang in north-eastern Thailand a village was inhabited for more than 2,000 years, and its graves held pottery painted with red swirling patterns. The site, studied from the 1960s after an American student tripped over pots on a village path, is a key source for the start of bronze working in Southeast Asia. Many pieces were dug up illegally and sold abroad before the site was protected.",
+  "note": "Many Ban Chiang objects left Thailand illegally; some have since been returned, for example from the United States.",
+  "wikidata": "Q584125"
+}

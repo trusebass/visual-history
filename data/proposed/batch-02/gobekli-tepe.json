@@ -1,0 +1,34 @@
+{
+  "id": "gobekli-tepe",
+  "title": "Pillars of Göbekli Tepe",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": -9500,
+    "end": -8000,
+    "label": "c. 9500–8000 BC",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Göbekli Tepe, near Şanlıurfa, Turkey",
+    "kind": "found",
+    "lat": 37.2233,
+    "lon": 38.9224
+  },
+  "image": {
+    "commons": "Göbekli Tepe, Urfa.jpg",
+    "credit": "Photo: Teomancimit",
+    "date": "c. 9500–8000 BC",
+    "license": "CC BY-SA 3.0",
+    "width": 4288,
+    "height": 2848
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/G%C3%B6bekli_Tepe"
+  },
+  "description": "On a hilltop near Şanlıurfa in south-eastern Turkey, people raised rings of huge T-shaped stone pillars carved with foxes, boars, snakes and birds, starting around 9500 BC. That is about 6,000 years before Stonehenge, at a time when farming was only beginning in the region. The site changed the picture of how monumental building and settled life began.",
+  "wikidata": "Q214944"
+}

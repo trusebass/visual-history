@@ -1,0 +1,34 @@
+{
+  "id": "mongol-invasion-scrolls",
+  "title": "Mongol Invasion Scrolls",
+  "type": "art",
+  "themes": [
+    "war"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1274,
+    "end": 1293,
+    "label": "1274 and 1281 (painted c. 1293)",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Hakata Bay, Fukuoka, Japan",
+    "kind": "event",
+    "lat": 33.62,
+    "lon": 130.4
+  },
+  "image": {
+    "commons": "Mokoshuraiekotoba.jpg",
+    "credit": "Made for Takezaki Suenaga",
+    "date": "c. 1293",
+    "license": "Public domain",
+    "width": 2112,
+    "height": 1024
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/M%C5%8Dko_Sh%C5%ABrai_Ekotoba"
+  },
+  "description": "The samurai Takezaki Suenaga had these illustrated scrolls made around 1293 to record his own deeds in fighting the Mongol invasions of Japan in 1274 and 1281. They show Japanese warriors on horseback facing Mongol and Korean troops and exploding bombs, one of the earliest pictures of gunpowder weapons. Both invasion fleets were also badly damaged by storms, later called kamikaze, 'divine winds'.",
+  "wikidata": "Q3087790"
+}

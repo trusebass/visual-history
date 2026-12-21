@@ -1,0 +1,35 @@
+{
+  "id": "registan-samarkand",
+  "title": "Registan, Samarkand",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "trade"
+  ],
+  "region": "central-asia",
+  "date": {
+    "start": 1417,
+    "end": 1660,
+    "label": "1417–1660",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Registan, Samarkand, Uzbekistan",
+    "kind": "made",
+    "lat": 39.6547,
+    "lon": 66.9758
+  },
+  "image": {
+    "commons": "RegistanSquare Samarkand.jpg",
+    "credit": "Photo: Gustavo Jeronimo",
+    "date": "1417–1660",
+    "license": "CC BY 2.0",
+    "width": 1462,
+    "height": 1097
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Registan"
+  },
+  "description": "The Registan was the central square of Samarkand, framed by three madrasas (religious schools) with tiled gateways: Ulugh Beg's of 1417–1420 and two from the 17th century. Samarkand was the capital of Timur's empire and a hub of Silk Road trade and learning. The ensemble is one of the best-known sights of Islamic architecture in Central Asia.",
+  "wikidata": "Q1373583"
+}

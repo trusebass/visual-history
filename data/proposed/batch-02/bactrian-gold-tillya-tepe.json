@@ -1,0 +1,35 @@
+{
+  "id": "bactrian-gold-tillya-tepe",
+  "title": "Bactrian Gold of Tillya Tepe",
+  "type": "artefact",
+  "themes": [
+    "trade",
+    "culture"
+  ],
+  "region": "central-asia",
+  "date": {
+    "start": -50,
+    "end": 50,
+    "label": "c. 1st century BC – 1st century AD",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Tillya Tepe, near Sheberghan, Afghanistan",
+    "kind": "found",
+    "lat": 36.7,
+    "lon": 65.79
+  },
+  "image": {
+    "commons": "Tillya Tepe crown.jpg",
+    "credit": "Photo: H Sinica",
+    "date": "c. 1st century BC – 1st century AD",
+    "license": "CC BY-SA 2.0",
+    "width": 3000,
+    "height": 2564
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Tillya_Tepe"
+  },
+  "description": "In 1978 archaeologists found more than 20,000 gold objects in six graves at Tillya Tepe in northern Afghanistan, dating from around the 1st century BC and the 1st century AD. Their designs mix Greek, Persian, Indian, Chinese and steppe styles. The hoard was hidden in a bank vault in Kabul during the wars that followed and was shown to be safe only in 2003.",
+  "wikidata": "Q1144126"
+}

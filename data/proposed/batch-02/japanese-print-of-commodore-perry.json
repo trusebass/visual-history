@@ -1,0 +1,36 @@
+{
+  "id": "japanese-print-of-commodore-perry",
+  "title": "Japanese Print of Commodore Perry",
+  "type": "art",
+  "themes": [
+    "politics",
+    "trade",
+    "exploration"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1854,
+    "end": 1854,
+    "label": "1854",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Uraga, Edo Bay, Japan (where Perry arrived)",
+    "kind": "event",
+    "lat": 35.24,
+    "lon": 139.72
+  },
+  "image": {
+    "commons": "Japanese 1854 print Commodore Perry.jpg",
+    "credit": "Unknown Japanese artist",
+    "date": "1854",
+    "license": "Public domain",
+    "width": 1392,
+    "height": 896
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Perry_Expedition"
+  },
+  "description": "In July 1853 four American warships under Commodore Matthew Perry steamed into Edo Bay and demanded that Japan open its ports to trade. Japanese artists made many prints of the smoke-belching 'black ships' and of the foreigners themselves, like this portrait of Perry from 1854. The Treaty of Kanagawa signed that year ended more than two centuries of strict isolation and helped set off Japan's rapid modernisation.",
+  "wikidata": "Q7169780"
+}

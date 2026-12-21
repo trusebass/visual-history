@@ -1,0 +1,35 @@
+{
+  "id": "petra-al-khazneh",
+  "title": "Al-Khazneh, Petra",
+  "type": "artefact",
+  "themes": [
+    "trade",
+    "culture"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": 1,
+    "end": 100,
+    "label": "1st century AD",
+    "precision": "century"
+  },
+  "place": {
+    "name": "Petra, Jordan",
+    "kind": "made",
+    "lat": 30.3222,
+    "lon": 35.4519
+  },
+  "image": {
+    "commons": "Al khazneh.jpg",
+    "credit": "Photo: Susanahajer",
+    "date": "1st century AD",
+    "license": "CC BY-SA 3.0",
+    "width": 7360,
+    "height": 4912
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Al-Khazneh"
+  },
+  "description": "Al-Khazneh, 'the Treasury', was carved straight into the sandstone cliff of Petra, in today's Jordan, probably in the 1st century AD. Petra was the capital of the Nabataeans, who grew rich by controlling caravan routes for incense and spices between Arabia and the Mediterranean. Despite its name, the facade was most likely a royal tomb.",
+  "wikidata": "Q1259626"
+}

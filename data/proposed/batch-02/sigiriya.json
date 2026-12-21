@@ -1,0 +1,35 @@
+{
+  "id": "sigiriya",
+  "title": "Sigiriya",
+  "type": "artefact",
+  "themes": [
+    "politics",
+    "culture"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 477,
+    "end": 495,
+    "label": "c. 477–495",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Sigiriya, Central Province, Sri Lanka",
+    "kind": "made",
+    "lat": 7.957,
+    "lon": 80.7603
+  },
+  "image": {
+    "commons": "Sigiriya (141688197).jpeg",
+    "credit": "Photo: Wrobell",
+    "date": "c. 477–495",
+    "license": "CC BY-SA 3.0",
+    "width": 2048,
+    "height": 1365
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Sigiriya"
+  },
+  "description": "King Kashyapa I built a palace on top of Sigiriya, a 180-metre rock in central Sri Lanka, in the late 5th century, with gardens, pools and a gateway in the shape of a giant lion. Paintings of women on the rock face and poems scratched by later visitors still survive. After the king's death the site became a Buddhist monastery.",
+  "wikidata": "Q272153"
+}

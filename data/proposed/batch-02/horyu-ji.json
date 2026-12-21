@@ -1,0 +1,34 @@
+{
+  "id": "horyu-ji",
+  "title": "Hōryū-ji",
+  "type": "artefact",
+  "themes": [
+    "culture"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 607,
+    "end": 711,
+    "label": "founded 607, rebuilt c. 670–711",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Ikaruga, near Nara, Japan",
+    "kind": "made",
+    "lat": 34.6147,
+    "lon": 135.7344
+  },
+  "image": {
+    "commons": "Horyu-ji11s3200.jpg",
+    "credit": "Photo: 663highland",
+    "date": "c. 670–711",
+    "license": "CC BY-SA 4.0",
+    "width": 3720,
+    "height": 2480
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/H%C5%8Dry%C5%AB-ji"
+  },
+  "description": "The Buddhist temple Hōryū-ji near Nara was founded in 607 by Prince Shōtoku, when Buddhism and Chinese writing were arriving in Japan by way of Korea. After a fire in 670 it was rebuilt, and its main hall and five-storey pagoda are among the oldest wooden buildings in the world. They preserve East Asian architecture from a period when almost nothing else survives.",
+  "wikidata": "Q261932"
+}

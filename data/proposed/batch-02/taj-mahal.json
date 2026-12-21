@@ -1,0 +1,35 @@
+{
+  "id": "taj-mahal",
+  "title": "Taj Mahal",
+  "type": "artefact",
+  "themes": [
+    "culture",
+    "politics"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1632,
+    "end": 1653,
+    "label": "1632–1653",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Agra, Uttar Pradesh, India",
+    "kind": "made",
+    "lat": 27.1751,
+    "lon": 78.0421
+  },
+  "image": {
+    "commons": "Taj Mahal (Edited).jpeg",
+    "credit": "Photo: Yann (edited by Jim Carter)",
+    "date": "1632–1653",
+    "license": "CC BY-SA 4.0",
+    "width": 3840,
+    "height": 2525
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Taj_Mahal"
+  },
+  "description": "The Mughal emperor Shah Jahan built the Taj Mahal in Agra as a tomb for his wife Mumtaz Mahal, who died in 1631. Some 20,000 workers built it between 1632 and 1653 in white marble inlaid with precious stones, combining Persian, Indian and Islamic design. It became the best-known symbol of the Mughal empire at the height of its wealth.",
+  "wikidata": "Q9141"
+}

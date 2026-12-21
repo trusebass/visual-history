@@ -1,0 +1,35 @@
+{
+  "id": "terracotta-army",
+  "title": "Terracotta Army",
+  "type": "artefact",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": -210,
+    "end": -210,
+    "label": "c. 210 BC",
+    "precision": "circa"
+  },
+  "place": {
+    "name": "Lintong, near Xi'an, Shaanxi, China",
+    "kind": "found",
+    "lat": 34.3853,
+    "lon": 109.2785
+  },
+  "image": {
+    "commons": "51714-Terracota-Army.jpg",
+    "credit": "Photo: xiquinhosilva",
+    "date": "c. 210 BC",
+    "license": "CC BY 2.0",
+    "width": 3000,
+    "height": 1987
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Terracotta_Army"
+  },
+  "description": "Some 8,000 life-size clay soldiers, with horses and chariots, were buried near the tomb of Qin Shi Huang, the first emperor of a unified China, who died in 210 BC. Each figure was assembled from moulded parts and finished by hand, so faces and hairstyles differ. Farmers digging a well found the first pieces in 1974.",
+  "wikidata": "Q47672"
+}

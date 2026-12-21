@@ -1,0 +1,35 @@
+{
+  "id": "shahnameh-shah-tahmasp",
+  "title": "Shahnameh of Shah Tahmasp",
+  "type": "art",
+  "themes": [
+    "culture",
+    "politics"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": 1522,
+    "end": 1540,
+    "label": "c. 1522–1540",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Tabriz, Iran",
+    "kind": "made",
+    "lat": 38.08,
+    "lon": 46.2919
+  },
+  "image": {
+    "commons": "The Court of Gayumars.jpg",
+    "credit": "Attributed to Sultan Muhammad",
+    "date": "c. 1522–1540",
+    "license": "Public domain",
+    "width": 2000,
+    "height": 3037
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp"
+  },
+  "description": "The Shahnameh, 'Book of Kings', is Ferdowsi's Persian epic of about 1010, telling the history of Iran from the creation of the world to the Arab conquest. This copy, made for Shah Tahmasp in Tabriz between about 1522 and 1540, has 258 paintings and is one of the most lavish books ever made. It was taken apart in the 20th century, and its pages are now spread across museums and private collections.",
+  "wikidata": "Q3114572"
+}
