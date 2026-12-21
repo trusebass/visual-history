@@ -14,9 +14,9 @@ function header() {
   const n = t => ITEMS.filter(d => d.ty === t).length;
   const art = n("art"), photo = n("photo"), artefact = n("artefact");
   const first = ITEMS[0], last = ITEMS[ITEMS.length - 1];
-  // Seba's own text (first sentence changed by Seba for v2, 21 Dec 2026)
+  // Seba's own text (wording updated by Seba for v2, 21 Dec 2026)
   $("#lede").textContent = `Artworks, photographs and artefacts from moments in history.\n`
-    + `\n${art} paintings and ${photo} photographs of moments that have led up to us: Wars and revolutions, voyages and discoveries, `
+    + `\n${art} artworks, ${photo} photographs and ${artefact} artefacts from moments that have led up to us: Wars and revolutions, voyages and discoveries, `
     + `disasters, and our first looks at atoms, black holes and the early universe.`;
   const span = last.y - first.y - (first.y < 0 && last.y > 0 ? 1 : 0);   // there is no year 0
   $("#stats").innerHTML = `<span><b>${span.toLocaleString("en")}</b> years</span><span><b>${art}</b> artworks</span><span><b>${photo}</b> photographs</span>`
