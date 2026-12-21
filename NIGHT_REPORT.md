@@ -221,13 +221,15 @@ Each is a choice I made so I could keep going. All are easy to change.
     Tutankhamun mask is the object, not the mummy.
 
 
-## 5. What's next
-1. **You:** open the preview URL on your phone and try the map (the brief asks for a real-phone test).
-2. **You:** skim decisions 2–13 and `review/batch-01.md`; strike or swap items.
-3. Merge `v2-foundation` into `main` only after the preview works and you've said OK.
-   Push the tag `v1-100-depictions` and set up `100.history.truijens.ch` (decision 3).
-4. Move batch-01 into `data/items/`, build, commit. Then the next batches: Asia (South, Southeast,
-   Central and the steppe), Oceania & Australia, art beyond Europe, photographs beyond Europe and the US.
+## 5. What's next (updated 21 Dec, afternoon)
+Done since the night: the Cloudflare preview works and you tested the map on your phone (smooth); the map
+shows hills, rivers, towns and roads as you zoom in; batch-01 (approved) is in `data/items/`;
+batch-02 (48 items from Asia) is proposed in `review/batch-02.md`.
+1. **You:** review `review/batch-02.md`; strike or swap items.
+2. **You:** skim decisions 2–13 above.
+3. Merge `v2-foundation` into `main` only when you say so. Push the tag `v1-100-depictions` and set up
+   `100.history.truijens.ch` (decision 3).
+4. Next batches: Oceania & Australia, art beyond Europe, photographs beyond Europe and the US.
 5. Around 300 items: propose a new header text (your call) and update the link-preview description.
 6. Later / optional: a "play" button that slides the map time window through history; per-item
    link previews; hosting the map tiles ourselves (PMTiles on R2) to have no third party at runtime.

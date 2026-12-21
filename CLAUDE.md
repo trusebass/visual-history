@@ -33,7 +33,7 @@ scripts/draft_item.py    draft a new item from a Wikipedia article (image, licen
 scripts/fetch_commons.py Commons metadata/download (slow on purpose: Wikimedia rate-limits)
 src/                     page source: index.html, styles.css, js/*.js (plain ES modules, no framework)
 public/                  BUILD OUTPUT, committed, served by Cloudflare. Never edit by hand.
-cache/originals/         full-size downloads (git-ignored, re-fetchable)
+cache/originals/         source images: Commons' 1920 px copies (git-ignored, re-fetchable)
 tests/                   smoke.py (desktop + phone), perf.py (2,000 synthetic items)
 ```
 - **Add an item:** create `data/items/<id>.json` (or start with `scripts/draft_item.py`),

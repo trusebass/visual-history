@@ -37,13 +37,14 @@ def find_original(it):
 
 def fetch_original(it):
     from fetch_commons import commons_info, download
-    info = commons_info(it["image"]["commons"], thumb_width=3840)
+    # Ask for Commons' ready-made 1920 px copy, not the original: Wikimedia keeps standard widths
+    # (…, 960, 1280, 1920, 3840) pre-rendered and rate-limits downloads of full-size originals much
+    # more strictly. Our largest image is 2000 px, so 1920 px loses almost nothing.
+    info = commons_info(it["image"]["commons"], thumb_width=1920)
     if info["nonfree"]:
         raise SystemExit(f"{it['id']}: Commons marks this file as non-free")
-    url = info["thumb"] if info.get("thumb") and info["width"] > 3840 else info["url"]
+    url = info.get("thumb") or info["url"]
     ext = Path(url.split("?")[0]).suffix.lower() or ".jpg"
-    if ext in (".svg", ".tif", ".tiff", ".pdf", ".djvu"):   # use Commons' rendered JPEG/PNG instead
-        url = info["thumb"]; ext = Path(url).suffix.lower()
     print(f"  downloading {it['id']} from Commons …", flush=True)
     return download(url, CACHE / (it["id"] + ext))
 
