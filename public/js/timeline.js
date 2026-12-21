@@ -34,10 +34,15 @@ export function layoutTimeline() {
       const crossed = breaks.filter(b => prev.y < b.y && d.y >= b.y);
       const gap = d.y - prev.y, zz = gap >= 1000;
       if (crossed.length || zz) {
-        const x = cursor - 14;
-        marks.push({ x, label: crossed.length ? crossed.map(b => b.label).join(" · ") : "", zz,
-          gap: zz ? "≈ " + Math.round(gap).toLocaleString("en") + " years" : "" });
-        cursor += crossed.length ? 34 : 18;
+        // The marker's text sits on the axis line, to the left of the marker: the band around the
+        // axis is the one place no card caption reaches. Leave room for it after the previous dot.
+        const label = crossed.length ? crossed.map(b => b.label).join(" · ") : "";
+        const gapT = zz ? "≈ " + Math.round(gap).toLocaleString("en") + " years" : "";
+        const textW = (label.length + gapT.length) * 6.4 + (label && gapT ? 8 : 0) + 18;
+        const prevDot = L.length ? L[L.length - 1].ancX : -1e9;
+        const x = Math.max(cursor - 14, prevDot + 8 + textW);
+        marks.push({ x, label, zz, gap: gapT });
+        cursor = x + 14 + (crossed.length ? 34 : 18);
       }
     }
     const lane = i % 2, h = cardH[(i >> 1) % 2 ? 1 - lane : lane];
@@ -53,7 +58,7 @@ export function layoutTimeline() {
   const end = Math.max(...laneEnd, cursor) + innerWidth * 0.3;
   track.style.width = end + "px";
   Object.assign(axis.style, { top: ax + "px", width: end + "px" });
-  mountedCards.forEach(c => c.el.remove()); mountedCards.clear();
+  mountedCards.forEach(c => { c.el.remove(); c.dot.remove(); }); mountedCards.clear();   // dots too: stale ones kept the old width scrollable
   mountedMarks.forEach(m => m.remove()); mountedMarks.clear();
   renderTimeline();
   buildMini();
@@ -71,7 +76,7 @@ export function renderTimeline() {
     if (near && !el) {
       const e = document.createElement("div"); e.className = "era" + (m.zz ? " zz" : "");
       e.style.left = m.x + "px"; e.style.top = AX + "px";
-      e.innerHTML = (m.label ? `<b>${esc(m.label)}</b>` : "") + (m.gap ? `<span>${esc(m.gap)}</span>` : "");
+      e.innerHTML = `<span class="t">${m.gap ? `<span>${esc(m.gap)}</span>` : ""}${m.label ? `<b>${esc(m.label)}</b>` : ""}</span>`;
       track.appendChild(e); mountedMarks.set(i, e);
     } else if (!near && el) { el.remove(); mountedMarks.delete(i); }
   });
@@ -108,7 +113,14 @@ export function centreIndex() {                    // the item nearest to the mi
 }
 export const centreItem = () => { const i = centreIndex(); return i >= 0 ? L[i].d : null; };
 export function stepItem(k) { const i = centreIndex(), j = Math.min(L.length - 1, Math.max(0, i + k)); if (L[j]) centreCard(L[j].d.id, true); }
-function updateBig() { const d = centreItem(); big.textContent = d ? d.yl : ""; }
+function updateBig() {                             // the year of the item we jumped to, else of the one in the middle
+  const d = pinned && pinned.left === tl.scrollLeft && byId.has(pinned.a.id) ? byId.get(pinned.a.id).d : centreItem();
+  // only short text: a plain year label ("1871", "c. 1541", "AD 476", "500 BC") as written, anything
+  // longer ("completed 1734", "at least 45,500 years ago") as the item's year ("1734", "43,500 BC")
+  const t = !d ? "" : /^(c\. )?(AD )?[\d,]+( BC)?$/.test(d.yl) ? d.yl : fmtYear(d.y);
+  if (big.textContent !== t) big.textContent = t;
+  big.style.setProperty("--s", Math.min(1, innerWidth * 0.94 / (big.offsetWidth || 1)));   // shrink if it would not fit
+}
 export function centreCard(id, smooth) {
   const p = byId.get(id); if (!p) return false;
   tl.scrollTo({ left: Math.max(0, p.x + p.w / 2 - innerWidth / 2), behavior: smooth ? "smooth" : "instant" });
@@ -162,11 +174,14 @@ function buildMini() {
     }
     labels.push({ x: W, t: last.yl, cls: "last" });
   }
-  const minGap = W < 500 ? 50 : 64, kept = [];
-  labels.sort((a, b) => a.x - b.x).forEach((l, i) => {
-    const isLast = l.cls === "last";
-    if (kept.length && l.x - kept[kept.length - 1].x < minGap) {
-      if (isLast) kept.pop(); else if (l.cls === "era" && kept[kept.length - 1].cls !== "first" && kept[kept.length - 1].cls !== "era") kept.pop(); else return;
+  // a label's box: text width estimated at 6 px per character (10 px font); first/last are aligned to the ends
+  const box = l => { const w = l.t.length * 6 + 4;
+    return l.cls === "first" ? [l.x, l.x + w] : l.cls === "last" ? [l.x - w, l.x] : [l.x - w / 2, l.x + w / 2]; };
+  const rank = l => l.cls === "first" || l.cls === "last" ? 2 : l.cls === "era" ? 1 : 0;
+  const kept = [];
+  labels.sort((a, b) => a.x - b.x).forEach(l => {
+    while (kept.length && box(kept[kept.length - 1])[1] + 10 > box(l)[0]) {   // overlaps the previous label
+      if (rank(l) > rank(kept[kept.length - 1])) kept.pop(); else return;     // keep the more important one
     }
     kept.push(l);
   });
@@ -206,5 +221,21 @@ addEventListener("pointerup", () => setTimeout(() => drag = null, 0));
 tl.addEventListener("click", e => { if (drag && drag.moved) { e.stopPropagation(); e.preventDefault(); } }, true);
 
 export const timelineScroll = () => tl.scrollLeft;
+// Where we are in time, to come back to after a filter change: the item in the middle of the screen.
+// If we just jumped to an item and the user hasn't scrolled since, that item is the anchor (near the
+// start or end the timeline can't put it in the middle, so the middle would name a different one).
+let pinned = null;
+export function timelineAnchor() {
+  if (pinned && pinned.left === tl.scrollLeft) return pinned.a;
+  const d = centreItem(); return d ? { id: d.id, y: d.y } : null;
+}
+const pin = p => { pinned = { a: { id: p.d.id, y: p.d.y }, left: tl.scrollLeft }; };
+// Centre the item nearest in time to the anchor (the same item, if it is still shown).
+export function centreNear(a) {
+  if (!a || !L.length) return setTimelineScroll(0);
+  let best = byId.get(a.id);
+  if (!best) { best = L[0]; for (const p of L) if (Math.abs(p.d.y - a.y) < Math.abs(best.d.y - a.y)) best = p; }
+  centreCard(best.d.id); updateBig(); updateMini(); pin(best);
+}
 export function setTimelineScroll(x) { tl.scrollLeft = x; renderTimeline(); updateBig(); updateMini(); }
 export { fmtYear };

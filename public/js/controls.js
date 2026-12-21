@@ -2,7 +2,7 @@
 import { $, state, app } from "./state.js";
 import { ITEMS, TYPES, THEMES, TYPE, visible, broken } from "./data.js";
 import { layoutGallery, renderGallery, galleryPlace, galleryTile } from "./gallery.js";
-import { layoutTimeline, centreCard, centreItem, stepItem, timelineCard, timelineScroll, setTimelineScroll } from "./timeline.js";
+import { layoutTimeline, centreCard, centreItem, stepItem, timelineCard, timelineAnchor, centreNear, setTimelineScroll } from "./timeline.js";
 import { openLB, closeLB, lbOpen, lbItem, stepLB, jump } from "./lightbox.js";
 
 const KEYS = { art: "R", photo: "P", artefact: "F" };      // type shortcuts (A = all)
@@ -73,19 +73,20 @@ function syncButtons() {
   [...$("#themes").children].forEach(b => b.classList.toggle("on", state.themes.has(b.dataset.k)));
 }
 
-/* scroll memory: every combination of view + filter remembers its own position */
-const scrollMem = { gallery: {}, timeline: {} };
+/* scroll memory: in the gallery every filter remembers its own position; the timeline remembers
+   a moment in time, so switching All/Art/Photographs/Artefacts or topics keeps you in the same era */
+const scrollMem = { gallery: {}, timeline: null };
 const fkey = () => state.type + "|" + [...state.themes].sort().join(",");
 function saveScroll() {
   if (state.view === "gallery") scrollMem.gallery[fkey()] = scrollY;
-  else if (state.view === "timeline") scrollMem.timeline[fkey()] = timelineScroll();
+  else if (state.view === "timeline") scrollMem.timeline = timelineAnchor();
 }
 function restoreScroll() {
   const gal = $("#gallery");
   if (state.view === "gallery") {
     const p = scrollMem.gallery[fkey()] ?? (scrollY > gal.offsetTop ? gal.offsetTop - 12 : 0);   // a new filter jumps to the first results
     scrollTo({ top: p, behavior: "instant" }); renderGallery(false);
-  } else if (state.view === "timeline") setTimelineScroll(scrollMem.timeline[fkey()] ?? 0);
+  } else if (state.view === "timeline") centreNear(scrollMem.timeline);
 }
 
 export function refresh(restore, animate) {
