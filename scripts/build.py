@@ -46,7 +46,18 @@ def fetch_original(it):
     url = info.get("thumb") or info["url"]
     ext = Path(url.split("?")[0]).suffix.lower() or ".jpg"
     print(f"  downloading {it['id']} from Commons …", flush=True)
-    return download(url, CACHE / (it["id"] + ext))
+    time.sleep(3)                                # steady pace: Wikimedia throttles bursts of downloads
+    try:
+        return download(url, CACHE / (it["id"] + ext))
+    except RuntimeError:
+        # Narrower than 1920 px: Commons gave us the original, the most strictly limited kind of download.
+        # Fall back to the largest pre-rendered standard width below it (https://w.wiki/GHai).
+        smaller = [w for w in (1280, 960, 500) if w < info["width"]]
+        if not smaller or "/thumb/" in url:
+            raise
+        info = commons_info(it["image"]["commons"], thumb_width=smaller[0])
+        print(f"    original refused; trying the {smaller[0]} px copy", flush=True)
+        return download(info["thumb"], CACHE / (it["id"] + Path(info["thumb"].split("?")[0]).suffix.lower()))
 
 def make_images(it, src):
     from PIL import Image, ImageOps
@@ -153,6 +164,10 @@ def main():
     items = sorted(items, key=sort_key)
     print(f"2/4 images ({len(items)} items)"); derived = images(items, skip, derived_path)
     print("3/4 data")
+    missing = [it["id"] for it in items if not derived.get(it["id"])]
+    if missing:                               # publish only items whose images exist: no empty tiles, no 404s
+        print(f"  left out until their images exist: {', '.join(missing)}")
+        items = [it for it in items if derived.get(it["id"])]
     T, R, TY = keys("themes"), keys("regions"), keys("types")
     used_t = sorted({t for it in items for t in it["themes"]}, key=T.index)
     index = {"fields": INDEX_FIELDS, "types": load_json(DATA / "types.json"), "themes": load_json(DATA / "themes.json"),

@@ -5,6 +5,36 @@
     "color": "646061",
     "src_bytes": 3822654
   },
+  "afrasiyab-ambassadors-painting": {
+    "commons": "Ambassadors painting Afrasiyab 01.jpg",
+    "ar": 1.5,
+    "color": "816548",
+    "src_bytes": 706054
+  },
+  "ajanta-caves": {
+    "commons": "Ajanta (63).jpg",
+    "ar": 1.3333,
+    "color": "7e7b73",
+    "src_bytes": 318696
+  },
+  "akan-goldweights": {
+    "commons": "Ashanti goldweights.JPG",
+    "ar": 0.9122,
+    "color": "7b614c",
+    "src_bytes": 710955
+  },
+  "angkor-wat": {
+    "commons": "Angkor Wat.jpg",
+    "ar": 1.4714,
+    "color": "8b887c",
+    "src_bytes": 631552
+  },
+  "apollo-11-cave-stones": {
+    "commons": "Apollo 11 Cave painting 1.jpg",
+    "ar": 1.3333,
+    "color": "9a928d",
+    "src_bytes": 1587716
+  },
   "artemis-ii-launch": {
     "commons": "Artemis II Launch (NHQ202604010307, vertical crop).jpg",
     "ar": 0.7501,
@@ -22,6 +52,30 @@
     "ar": 0.837,
     "color": "686868",
     "src_bytes": 1121847
+  },
+  "aztec-sun-stone": {
+    "commons": "Monolito de la Piedra del Sol.jpg",
+    "ar": 1.3333,
+    "color": "7e807f",
+    "src_bytes": 700670
+  },
+  "bactrian-gold-tillya-tepe": {
+    "commons": "Tillya Tepe crown.jpg",
+    "ar": 1.17,
+    "color": "53402b",
+    "src_bytes": 572184
+  },
+  "bagan-temples": {
+    "commons": "Bagan, Burma.jpg",
+    "ar": 1.5295,
+    "color": "6d6f67",
+    "src_bytes": 1421574
+  },
+  "bandung-conference": {
+    "commons": "Plenary session during the Bandung Conference.png",
+    "ar": 1.5565,
+    "color": "676963",
+    "src_bytes": 3359833
   },
   "battle-of-alexander-at-issus": {
     "commons": "Albrecht Altdorfer - Schlacht bei Issus (Alte Pinakothek, München) - Google Art Project.jpg",
@@ -59,11 +113,29 @@
     "color": "b29d83",
     "src_bytes": 3928233
   },
+  "benin-bronzes": {
+    "commons": "Benin brass plaque 03 (cropped).jpg",
+    "ar": 0.7184,
+    "color": "886339",
+    "src_bytes": 1203493
+  },
   "berlin-airlift-at-tempelhof": {
     "commons": "C-54 landing at Tempelhof.jpg",
     "ar": 1.0508,
     "color": "a09f9d",
     "src_bytes": 380055
+  },
+  "bhimbetka-rock-shelters": {
+    "commons": "Rock Shelter 8, Bhimbetka 02.jpg",
+    "ar": 1.5,
+    "color": "9f897b",
+    "src_bytes": 842979
+  },
+  "blombos-cave": {
+    "commons": "Blombos.jpg",
+    "ar": 0.6667,
+    "color": "6a6c65",
+    "src_bytes": 1081148
   },
   "blue-marble": {
     "commons": "The Earth seen from Apollo 17.jpg",
@@ -71,11 +143,29 @@
     "color": "565865",
     "src_bytes": 811693
   },
+  "borobudur": {
+    "commons": "Pradaksina.jpg",
+    "ar": 1.5001,
+    "color": "807776",
+    "src_bytes": 798982
+  },
   "boulevard-du-temple": {
     "commons": "Boulevard du Temple by Daguerre.jpg",
     "ar": 1.392,
     "color": "848484",
     "src_bytes": 3402919
+  },
+  "brihadisvara-temple": {
+    "commons": "Brihadisvara Temple during Maha Shivaratri-WUS03611 (edit).jpg",
+    "ar": 1.6003,
+    "color": "57586c",
+    "src_bytes": 471740
+  },
+  "buddhas-of-bamiyan": {
+    "commons": "Buddha of Bamiyan.jpg",
+    "ar": 0.6513,
+    "color": "ba9989",
+    "src_bytes": 477815
   },
   "building-the-berlin-wall": {
     "commons": "Bundesarchiv Bild 173-1321, Berlin, Mauerbau.jpg",
@@ -83,17 +173,71 @@
     "color": "8f8f8f",
     "src_bytes": 73624
   },
+  "cahokia-monks-mound": {
+    "commons": "Monks Mound - Summer 2024.jpg",
+    "ar": 1.4999,
+    "color": "9da897",
+    "src_bytes": 526365
+  },
+  "caral": {
+    "commons": "Mayor Pyramid and circular enclosure. Caral, Peru.jpg",
+    "ar": 1.8256,
+    "color": "978e7d",
+    "src_bytes": 2284584
+  },
+  "cerro-rico-potosi": {
+    "commons": "Vista de la Villa Imperial de Potosí.jpg",
+    "ar": 1.7787,
+    "color": "91736b",
+    "src_bytes": 1557818
+  },
   "chateau-wood-ypres": {
     "commons": "Chateau Wood Ypres 1917.jpg",
     "ar": 1.3569,
     "color": "959595",
     "src_bytes": 2187190
   },
+  "cheomseongdae": {
+    "commons": "Cheomseongdae Observatory under blue sky in Gyeongju South Korea.jpg",
+    "ar": 1.953,
+    "color": "849aaa",
+    "src_bytes": 394097
+  },
   "chernobyl-from-orbit": {
     "commons": "SPOT-1-1986-05-01-Tchernobyl-PAN.jpg",
     "ar": 1.3108,
     "color": "2c2c2c",
     "src_bytes": 586662
+  },
+  "church-of-saint-george-lalibela": {
+    "commons": "Lalibela, san giorgio, esterno 24.jpg",
+    "ar": 1.1539,
+    "color": "5d483b",
+    "src_bytes": 1042317
+  },
+  "cliff-palace-mesa-verde": {
+    "commons": "Cliff Palace-Colorado-Mesa Verde NP.jpg",
+    "ar": 1.7552,
+    "color": "7f7b5c",
+    "src_bytes": 1007954
+  },
+  "clovis-points": {
+    "commons": "Clovis spearpoints - Cleveland Museum of Natural History.jpg",
+    "ar": 2.1515,
+    "color": "92472f",
+    "src_bytes": 2184104
+  },
+  "code-of-hammurabi": {
+    "commons": "P1050763 Louvre code Hammurabi face rwk.JPG",
+    "ar": 0.6075,
+    "color": "8a8687",
+    "src_bytes": 1698879
+  },
+  "codex-mendoza": {
+    "commons": "CodexMendoza01.jpg",
+    "ar": 0.6856,
+    "color": "afb5a8",
+    "src_bytes": 1816745
   },
   "coronation-of-napoleon": {
     "commons": "Jacques-Louis David - The Coronation of Napoleon (1805-1807).jpg",
@@ -107,17 +251,41 @@
     "color": "5b4850",
     "src_bytes": 1761756
   },
+  "coyolxauhqui-stone": {
+    "commons": "Mexico-3980 - Coyolxauhqui Stone (2508259597).jpg",
+    "ar": 1.0502,
+    "color": "766150",
+    "src_bytes": 945456
+  },
   "crowds-outside-the-new-york-stock-exchange": {
     "commons": "Crowds gathering outside New York Stock Exchange.jpg",
     "ar": 1.2698,
     "color": "7f7f7f",
     "src_bytes": 669000
   },
+  "cueva-de-las-manos": {
+    "commons": "SantaCruz-CuevaManos-P2210651b.jpg",
+    "ar": 1.3333,
+    "color": "956a5f",
+    "src_bytes": 1295940
+  },
   "curiositys-first-selfie-on-mars": {
     "commons": "Curiosity rover first selfie at Rocknest Sol 85 (53095922486).jpg",
     "ar": 0.75,
     "color": "8d7562",
     "src_bytes": 3433523
+  },
+  "cyrus-cylinder": {
+    "commons": "Cyrus Cylinder front.jpg",
+    "ar": 1.66,
+    "color": "887e63",
+    "src_bytes": 604562
+  },
+  "dancing-girl-mohenjo-daro": {
+    "commons": "Dancing girl of Mohenjo-daro.jpg",
+    "ar": 0.6416,
+    "color": "aaa7a2",
+    "src_bytes": 811038
   },
   "day-the-earth-smiled": {
     "commons": "The Day the Earth Smiled - PIA17172.jpg",
@@ -161,11 +329,23 @@
     "color": "644529",
     "src_bytes": 588993
   },
+  "diamond-sutra": {
+    "commons": "Jingangjing.jpg",
+    "ar": 1.4302,
+    "color": "8f8671",
+    "src_bytes": 1171755
+  },
   "discovery-of-the-positron": {
     "commons": "PositronDiscovery.jpg",
     "ar": 1.0143,
     "color": "c6c6c6",
     "src_bytes": 699407
+  },
+  "dresden-codex": {
+    "commons": "Dresden Codex pp.58-62 78.jpg",
+    "ar": 2.6458,
+    "color": "aaa093",
+    "src_bytes": 623758
   },
   "dust-storm-approaching-stratford-texas": {
     "commons": "Dust storm approaching Stratford, Texas.jpg",
@@ -287,6 +467,54 @@
     "color": "50575d",
     "src_bytes": 400285
   },
+  "garima-gospels": {
+    "commons": "Illumination-from-Abba-Garima-gospel.jpg",
+    "ar": 0.6667,
+    "color": "9b8661",
+    "src_bytes": 579690
+  },
+  "gobekli-tepe": {
+    "commons": "Göbekli Tepe, Urfa.jpg",
+    "ar": 1.5056,
+    "color": "7b7874",
+    "src_bytes": 1053944
+  },
+  "golden-rhinoceros-of-mapungubwe": {
+    "commons": "UP rhino.JPG",
+    "ar": 1.4011,
+    "color": "e1d4be",
+    "src_bytes": 200402
+  },
+  "great-pyramid-of-giza": {
+    "commons": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+    "ar": 1.7778,
+    "color": "989b9b",
+    "src_bytes": 2625174
+  },
+  "great-serpent-mound": {
+    "commons": "Serpent Mound, Peebles, Ohio 04.jpg",
+    "ar": 1.5023,
+    "color": "79834d",
+    "src_bytes": 154431
+  },
+  "great-stupa-sanchi": {
+    "commons": "East Gateway - Stupa 1 - Sanchi Hill 2013-02-21 4398.JPG",
+    "ar": 0.6642,
+    "color": "878081",
+    "src_bytes": 1207760
+  },
+  "great-wall-of-china": {
+    "commons": "The Great Wall of China at Jinshanling-edit.jpg",
+    "ar": 1.5056,
+    "color": "4a5f53",
+    "src_bytes": 836124
+  },
+  "great-zimbabwe": {
+    "commons": "Conical Tower - Great Enclosure III (33736918448).jpg",
+    "ar": 1.5,
+    "color": "686155",
+    "src_bytes": 1164136
+  },
   "hannibal-and-his-army-crossing-the-alps": {
     "commons": "Joseph Mallord William Turner 081.jpg",
     "ar": 1.6306,
@@ -299,17 +527,59 @@
     "color": "78787a",
     "src_bytes": 810902
   },
+  "horyu-ji": {
+    "commons": "Horyu-ji11s3200.jpg",
+    "ar": 1.5,
+    "color": "8b8a87",
+    "src_bytes": 616932
+  },
   "hubble-deep-field": {
     "commons": "HubbleDeepField.800px.jpg",
     "ar": 1.0207,
     "color": "141418",
     "src_bytes": 1340520
   },
+  "ife-head": {
+    "commons": "Arte yoruba, nigeria, testa da ife, 12-15mo secolo.JPG",
+    "ar": 0.4585,
+    "color": "946b5a",
+    "src_bytes": 1644806
+  },
+  "igbo-ukwu-bronzes": {
+    "commons": "Bronze ornamental staff head, 9th century, Igbo-Ukwu.JPG",
+    "ar": 0.7333,
+    "color": "705325",
+    "src_bytes": 1190240
+  },
+  "inca-quipu": {
+    "commons": "Inca Quipu.jpg",
+    "ar": 1.6447,
+    "color": "49381a",
+    "src_bytes": 351376
+  },
   "into-the-jaws-of-death-d-day": {
     "commons": "Into the Jaws of Death 23-0455M edit.jpg",
     "ar": 1.2423,
     "color": "606060",
     "src_bytes": 3699829
+  },
+  "ishango-bone": {
+    "commons": "Ishango bone (cropped).jpg",
+    "ar": 0.7244,
+    "color": "504132",
+    "src_bytes": 271622
+  },
+  "ishtar-gate": {
+    "commons": "Berlín, Museo de Pérgamo 05.jpg",
+    "ar": 1.6082,
+    "color": "72797b",
+    "src_bytes": 825178
+  },
+  "jantar-mantar-jaipur": {
+    "commons": "Jantar Mantar at Jaipur.jpg",
+    "ar": 1.5897,
+    "color": "978670",
+    "src_bytes": 586264
   },
   "joan-of-arc-at-the-coronation-of-charles-vii": {
     "commons": "Ingres coronation charles vii.jpg",
@@ -323,17 +593,65 @@
     "color": "76746c",
     "src_bytes": 824245
   },
+  "kangnido-map": {
+    "commons": "KangnidoMap.jpg",
+    "ar": 1.0791,
+    "color": "cd8752",
+    "src_bytes": 83077
+  },
+  "kerma": {
+    "commons": "Kerma city.JPG",
+    "ar": 1.3333,
+    "color": "a29689",
+    "src_bytes": 1019125
+  },
+  "kilwa-kisiwani": {
+    "commons": "Great Mosque Kilwa Interior.jpg",
+    "ar": 0.75,
+    "color": "947a6b",
+    "src_bytes": 2131753
+  },
+  "konark-sun-temple": {
+    "commons": "Konarka Temple.jpg",
+    "ar": 1.4993,
+    "color": "828781",
+    "src_bytes": 696522
+  },
+  "laas-geel-rock-paintings": {
+    "commons": "Laas Geel.jpg",
+    "ar": 1.5015,
+    "color": "684527",
+    "src_bytes": 141359
+  },
+  "laguna-copperplate-inscription": {
+    "commons": "Laguna Copperplate Inscription in the National Museum of Anthropology.jpg",
+    "ar": 1.749,
+    "color": "514f4a",
+    "src_bytes": 722957
+  },
   "landing-of-columbus": {
     "commons": "Landing of Columbus (2) (cropped).jpg",
     "ar": 1.5058,
     "color": "655a48",
     "src_bytes": 6675362
   },
+  "lanzon-of-chavin-de-huantar": {
+    "commons": "Chavin lanzon stela2 cyark.jpg",
+    "ar": 1.3357,
+    "color": "373636",
+    "src_bytes": 497075
+  },
   "last-day-of-pompeii": {
     "commons": "Karl Brullov - The Last Day of Pompeii - Google Art Project.jpg",
     "ar": 1.4243,
     "color": "473822",
     "src_bytes": 2273287
+  },
+  "leang-tedongnge-pig": {
+    "commons": "Leang Tedongnge rock art panel credit AA Oktaviana-01.jpg",
+    "ar": 1.1413,
+    "color": "b7b4b4",
+    "src_bytes": 861789
   },
   "leif-erikson-discovers-america": {
     "commons": "Leif Erikson Discovers America Hans Dahl.jpg",
@@ -347,11 +665,29 @@
     "color": "635e5d",
     "src_bytes": 2789270
   },
+  "lienzo-de-tlaxcala": {
+    "commons": "Lienzo de tlaxcala full SD.jpg",
+    "ar": 0.4554,
+    "color": "cccab9",
+    "src_bytes": 3981463
+  },
+  "lion-capital-of-ashoka": {
+    "commons": "Sarnath capital.jpg",
+    "ar": 0.5603,
+    "color": "90693f",
+    "src_bytes": 1307419
+  },
   "luther-at-the-diet-of-worms": {
     "commons": "Luther at the Diet of Worms.jpg",
     "ar": 1.8939,
     "color": "6a614f",
     "src_bytes": 90740
+  },
+  "machu-picchu": {
+    "commons": "Machu Picchu, 2023 (012).jpg",
+    "ar": 1.5,
+    "color": "666e78",
+    "src_bytes": 871475
   },
   "march-on-washington": {
     "commons": "March on Washington - Reflecting Pool.jpg",
@@ -359,11 +695,35 @@
     "color": "888888",
     "src_bytes": 768117
   },
+  "mask-of-tutankhamun": {
+    "commons": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+    "ar": 0.8,
+    "color": "574d42",
+    "src_bytes": 1362621
+  },
+  "moche-portrait-vessel": {
+    "commons": "Moche portrait ceramic Quai Branly 71.1930.19.162 n1.jpg",
+    "ar": 0.75,
+    "color": "322116",
+    "src_bytes": 370613
+  },
+  "mongol-invasion-scrolls": {
+    "commons": "Mokoshuraiekotoba.jpg",
+    "ar": 2.0625,
+    "color": "bca577",
+    "src_bytes": 630897
+  },
   "morning-of-the-streltsy-execution": {
     "commons": "Surikov streltsi.jpg",
     "ar": 1.7356,
     "color": "6a6358",
     "src_bytes": 1487037
+  },
+  "muisca-raft": {
+    "commons": "Balsa Muisca BOG 03 2018 8506.jpg",
+    "ar": 1.4968,
+    "color": "262919",
+    "src_bytes": 367092
   },
   "napoleon-crossing-the-alps": {
     "commons": "David - Napoleon crossing the Alps - Malmaison1.jpg",
@@ -377,11 +737,65 @@
     "color": "78726b",
     "src_bytes": 145896
   },
+  "narmer-palette": {
+    "commons": "Narmer Palette.jpg",
+    "ar": 1.4192,
+    "color": "46484c",
+    "src_bytes": 1158800
+  },
+  "nazca-lines": {
+    "commons": "Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 49.JPG",
+    "ar": 1.5029,
+    "color": "7f7e80",
+    "src_bytes": 5833157
+  },
+  "nok-terracotta": {
+    "commons": "Africa Nok Male Figure Kimbell.jpg",
+    "ar": 0.5997,
+    "color": "9d7b5f",
+    "src_bytes": 3965632
+  },
+  "obelisk-of-aksum": {
+    "commons": "Aksum, stele 2 (stele di roma) 07.jpg",
+    "ar": 0.6198,
+    "color": "3564c8",
+    "src_bytes": 562482
+  },
+  "olmec-colossal-heads": {
+    "commons": "San Lorenzo Monument 4 crop.jpg",
+    "ar": 0.7005,
+    "color": "a98252",
+    "src_bytes": 837941
+  },
+  "orkhon-inscriptions": {
+    "commons": "Kultigin Monument of Orkhon Inscriptions.jpeg",
+    "ar": 0.6667,
+    "color": "696d68",
+    "src_bytes": 1411978
+  },
   "pale-blue-dot": {
     "commons": "PIA23645-Earth-PaleBlueDot-6Bkm-Voyager1-orig19900214-upd20200212.jpg",
     "ar": 1.0105,
     "color": "475165",
     "src_bytes": 509903
+  },
+  "paracas-textile": {
+    "commons": "Paracas textile, British Museum.jpg",
+    "ar": 0.9494,
+    "color": "875320",
+    "src_bytes": 1559669
+  },
+  "pashupati-seal": {
+    "commons": "Shiva Pashupati.jpg",
+    "ar": 0.9935,
+    "color": "6c5433",
+    "src_bytes": 1464924
+  },
+  "persepolis": {
+    "commons": "2018-09-21 Iran, Persepolis, Tachara (from the southeast).jpg",
+    "ar": 1.5093,
+    "color": "b4a598",
+    "src_bytes": 734742
   },
   "perseverance-lowered-by-the-sky-crane": {
     "commons": "Perseverance sky crane (cropped).jpg",
@@ -394,6 +808,12 @@
     "ar": 1.2897,
     "color": "433a36",
     "src_bytes": 1529357
+  },
+  "petra-al-khazneh": {
+    "commons": "Al khazneh.jpg",
+    "ar": 1.4984,
+    "color": "521c09",
+    "src_bytes": 586002
   },
   "pillars-of-creation": {
     "commons": "Eagle nebula pillars.jpg",
@@ -412,6 +832,18 @@
     "ar": 1.351,
     "color": "5b5755",
     "src_bytes": 1275249
+  },
+  "pyramids-of-meroe": {
+    "commons": "NubianMeroePyramids30sep2005(2).jpg",
+    "ar": 2.0838,
+    "color": "d5b198",
+    "src_bytes": 66350
+  },
+  "qingming-scroll": {
+    "commons": "Bianjing city gate.JPG",
+    "ar": 1.3964,
+    "color": "856c4f",
+    "src_bytes": 1279932
   },
   "quantum-corral-of-cobalt-atoms": {
     "commons": "Co ellipse.png",
@@ -437,6 +869,18 @@
     "color": "231d12",
     "src_bytes": 196469
   },
+  "registan-samarkand": {
+    "commons": "RegistanSquare Samarkand.jpg",
+    "ar": 1.3327,
+    "color": "6e7f90",
+    "src_bytes": 562827
+  },
+  "rosetta-stone": {
+    "commons": "Rosetta Stone.JPG",
+    "ar": 0.8547,
+    "color": "393a34",
+    "src_bytes": 1360626
+  },
   "rutli-oath": {
     "commons": "Johann Heinrich Füssli 018.jpg",
     "ar": 0.6608,
@@ -455,6 +899,12 @@
     "color": "9e9e9e",
     "src_bytes": 2534499
   },
+  "sanxingdui-bronze-masks": {
+    "commons": "Gold Mask (黄金面罩).jpg",
+    "ar": 0.75,
+    "color": "2e2314",
+    "src_bytes": 527054
+  },
   "sars-cov-2-under-the-microscope": {
     "commons": "Novel Coronavirus SARS-CoV-2 (49597020648).jpg",
     "ar": 1.0,
@@ -467,11 +917,35 @@
     "color": "827364",
     "src_bytes": 2740292
   },
+  "shahnameh-shah-tahmasp": {
+    "commons": "The Court of Gayumars.jpg",
+    "ar": 0.6585,
+    "color": "b4987a",
+    "src_bytes": 2402226
+  },
+  "shang-oracle-bones": {
+    "commons": "Orakelknochen.JPG",
+    "ar": 1.0,
+    "color": "a88d77",
+    "src_bytes": 91585
+  },
+  "sigiriya": {
+    "commons": "Sigiriya (141688197).jpeg",
+    "ar": 1.5004,
+    "color": "858675",
+    "src_bytes": 660224
+  },
   "smoke-over-lower-manhattan": {
     "commons": "WTC smoking on 9-11.jpeg",
     "ar": 1.3333,
     "color": "647382",
     "src_bytes": 160823
+  },
+  "song-da-bronze-drum": {
+    "commons": "Tambour-song-da2.jpg",
+    "ar": 1.1159,
+    "color": "8a7b6d",
+    "src_bytes": 837871
   },
   "space-shuttle-challenger-breakup": {
     "commons": "Challenger explosion.jpg",
@@ -484,6 +958,12 @@
     "ar": 1.221,
     "color": "0d0c0c",
     "src_bytes": 136665
+  },
+  "standard-of-ur": {
+    "commons": "Denis Bourez - British Museum, London (8747049029) (2).jpg",
+    "ar": 1.3333,
+    "color": "56483b",
+    "src_bytes": 868778
   },
   "starship-booster-returning-to-the-tower": {
     "commons": "Starship Booster Return on Final Approach (54063904149).jpg",
@@ -521,11 +1001,41 @@
     "color": "767674",
     "src_bytes": 285285
   },
+  "taj-mahal": {
+    "commons": "Taj Mahal (Edited).jpeg",
+    "ar": 1.5208,
+    "color": "8a969c",
+    "src_bytes": 572081
+  },
+  "tale-of-genji-scroll": {
+    "commons": "Genji emaki Yadorigi.JPG",
+    "ar": 2.2631,
+    "color": "bea077",
+    "src_bytes": 504711
+  },
+  "tassili-n-ajjer-rock-art": {
+    "commons": "The Tanzoumaitak cave painting in Tassili n'ajjer.jpg",
+    "ar": 1.7779,
+    "color": "896f5b",
+    "src_bytes": 2808500
+  },
   "tennis-court-oath": {
     "commons": "Jacques Louis David - Le serment du Jeu de Paume - Google Art Project.jpg",
     "ar": 1.8294,
     "color": "b3a89a",
     "src_bytes": 1436225
+  },
+  "teotihuacan": {
+    "commons": "ZA77 Teotihuacán edo de mex Herberto de la rosa.jpg",
+    "ar": 1.504,
+    "color": "606047",
+    "src_bytes": 680094
+  },
+  "terracotta-army": {
+    "commons": "51714-Terracota-Army.jpg",
+    "ar": 1.5098,
+    "color": "7e796b",
+    "src_bytes": 639678
   },
   "thin-red-line-balaclava": {
     "commons": "Robert Gibb - The Thin Red Line.jpg",
@@ -539,11 +1049,23 @@
     "color": "483a2a",
     "src_bytes": 2180200
   },
+  "timbuktu-manuscripts": {
+    "commons": "Timbuktu-manuscripts-astronomy-mathematics.jpg",
+    "ar": 1.4993,
+    "color": "d3be91",
+    "src_bytes": 165750
+  },
   "titanic-leaving-southampton": {
     "commons": "Titanic leaving Southampton.png",
     "ar": 1.6659,
     "color": "bcb8b1",
     "src_bytes": 3057520
+  },
+  "tiwanaku-gateway-of-the-sun": {
+    "commons": "PUERTA DEL SOL TIWANAKU.jpg",
+    "ar": 1.25,
+    "color": "878a8c",
+    "src_bytes": 3537650
   },
   "total-solar-eclipse": {
     "commons": "2024 Total Solar Eclipse (NHQ202404080212).jpg",
@@ -556,6 +1078,18 @@
     "ar": 1.483,
     "color": "353535",
     "src_bytes": 219893
+  },
+  "tripitaka-koreana": {
+    "commons": "Tripitaka Koreana 02.jpg",
+    "ar": 1.4625,
+    "color": "957c64",
+    "src_bytes": 891690
+  },
+  "ulugh-beg-observatory": {
+    "commons": "Observatie Ulugbek sextant.JPG",
+    "ar": 0.75,
+    "color": "715945",
+    "src_bytes": 1167274
   },
   "valley-of-the-shadow-of-death": {
     "commons": "Valley of the shadow of death.jpg",
