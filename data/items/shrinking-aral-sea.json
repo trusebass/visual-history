@@ -1,0 +1,35 @@
+{
+  "id": "shrinking-aral-sea",
+  "title": "The Shrinking Aral Sea",
+  "type": "photo",
+  "themes": [
+    "disaster",
+    "science"
+  ],
+  "region": "central-asia",
+  "date": {
+    "start": 1964,
+    "end": 2026,
+    "label": "1964 and 2026",
+    "precision": "range"
+  },
+  "place": {
+    "name": "Aral Sea, Kazakhstan and Uzbekistan",
+    "kind": "event",
+    "lat": 45.0,
+    "lon": 59.6
+  },
+  "image": {
+    "commons": "Aral Sea 1964 vs. August 25, 2026.png",
+    "credit": "NASA (collage: Dylan240)",
+    "date": "1964 and 2026",
+    "license": "Public domain",
+    "width": 7888,
+    "height": 3847
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Aral_Sea"
+  },
+  "description": "The Aral Sea, between Kazakhstan and Uzbekistan, was once the fourth-largest lake in the world, as in the satellite image on the left from 1964. From the 1960s the Soviet Union diverted the two rivers that fed it to irrigate cotton fields, and the lake has since lost most of its area, leaving salt flats, dust storms and stranded fishing towns. A dam built by Kazakhstan in 2005 has partly revived the northern part.",
+  "wikidata": "Q35883"
+}

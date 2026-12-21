@@ -1,0 +1,34 @@
+{
+  "id": "mothers-of-the-plaza-de-mayo",
+  "title": "March of the Mothers of the Plaza de Mayo",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1982,
+    "end": 1982,
+    "label": "December 1982",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Plaza de Mayo, Buenos Aires, Argentina",
+    "kind": "event",
+    "lat": -34.6083,
+    "lon": -58.3712
+  },
+  "image": {
+    "commons": "2ª Marcha de la Resistencia 9 y 10 diciembre 1982.jpg",
+    "credit": "Archivo Hasenberg-Quaretti",
+    "date": "1982",
+    "license": "CC BY-SA 3.0",
+    "width": 441,
+    "height": 283
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Mothers_of_Plaza_de_Mayo"
+  },
+  "description": "From 1977, mothers whose children had been 'disappeared' by Argentina's military dictatorship walked every Thursday around the Plaza de Mayo in Buenos Aires, wearing white headscarves. At this 'March of Resistance' in December 1982 they demanded the return of the disappeared alive; the banner speaks of 30,000. Their protest became a symbol of human rights movements around the world, and the dictatorship ended the following year.",
+  "wikidata": "Q727121"
+}

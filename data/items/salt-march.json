@@ -1,0 +1,34 @@
+{
+  "id": "salt-march",
+  "title": "The Salt March",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1930,
+    "end": 1930,
+    "label": "March–April 1930",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Dandi, Gujarat, India (the march's goal)",
+    "kind": "event",
+    "lat": 20.889,
+    "lon": 72.8027
+  },
+  "image": {
+    "commons": "Marche sel.jpg",
+    "credit": "Unknown photographer",
+    "date": "1930",
+    "license": "Public domain",
+    "width": 3496,
+    "height": 2348
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Salt_March"
+  },
+  "description": "On 12 March 1930 Mahatma Gandhi and 78 followers set out from his ashram near Ahmedabad to walk about 390 km to the sea at Dandi, where they made salt from seawater in defiance of the British salt tax. Thousands joined along the way, and the civil disobedience campaign spread across India; more than 60,000 people were arrested. The march drew worldwide attention to the Indian independence movement.",
+  "wikidata": "Q239344"
+}

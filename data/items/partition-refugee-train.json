@@ -1,0 +1,35 @@
+{
+  "id": "partition-refugee-train",
+  "title": "Refugee Train during the Partition of India",
+  "type": "photo",
+  "themes": [
+    "politics",
+    "disaster"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1947,
+    "end": 1947,
+    "label": "1947",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Ambala railway station, Haryana, India",
+    "kind": "event",
+    "lat": 30.3782,
+    "lon": 76.7767
+  },
+  "image": {
+    "commons": "A refugee special train at Ambala Station during partition of India.jpg",
+    "credit": "Photo Division, Government of India",
+    "date": "c. 1947",
+    "license": "Public domain",
+    "width": 873,
+    "height": 576
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Partition_of_India"
+  },
+  "description": "When British India was divided into India and Pakistan in August 1947, between 10 and 20 million people crossed the new borders, Hindus and Sikhs moving to India and Muslims to Pakistan. Special trains like this one at Ambala, in Punjab, were so crowded that refugees rode on the roofs. Violence on both sides killed somewhere between several hundred thousand and two million people.",
+  "wikidata": "Q129053"
+}

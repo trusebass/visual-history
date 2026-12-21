@@ -1,0 +1,34 @@
+{
+  "id": "battle-of-chosin-reservoir",
+  "title": "Battle of Chosin Reservoir",
+  "type": "photo",
+  "themes": [
+    "war"
+  ],
+  "region": "east-asia",
+  "date": {
+    "start": 1950,
+    "end": 1950,
+    "label": "November–December 1950",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Chosin (Changjin) Reservoir, North Korea",
+    "kind": "event",
+    "lat": 40.45,
+    "lon": 127.2
+  },
+  "image": {
+    "commons": "Chosin.jpg",
+    "credit": "Cpl. Peter McDonald, US Marine Corps",
+    "date": "1950",
+    "license": "Public domain",
+    "width": 2858,
+    "height": 2294
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Korean_War"
+  },
+  "description": "In late November 1950 Chinese armies entered the Korean War in force and surrounded United Nations troops, mostly American marines and soldiers, at the Chosin Reservoir in the mountains of North Korea. In temperatures down to −30 °C the UN forces fought their way out to the coast at Hungnam over about two weeks. The battle ended the UN advance towards the Chinese border; the war ended in 1953 with an armistice that still divides Korea.",
+  "wikidata": "Q8663"
+}

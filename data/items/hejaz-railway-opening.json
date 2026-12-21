@@ -1,0 +1,35 @@
+{
+  "id": "hejaz-railway-opening",
+  "title": "Opening of the Hejaz Railway at Medina",
+  "type": "photo",
+  "themes": [
+    "trade",
+    "culture"
+  ],
+  "region": "west-asia",
+  "date": {
+    "start": 1908,
+    "end": 1908,
+    "label": "1 September 1908",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Hejaz Railway station, Medina, Saudi Arabia",
+    "kind": "event",
+    "lat": 24.4636,
+    "lon": 39.6036
+  },
+  "image": {
+    "commons": "Hicaz Demiryolu'nun açılışı, 1908.jpg",
+    "credit": "Unknown photographer",
+    "date": "1908",
+    "license": "Public domain",
+    "width": 736,
+    "height": 476
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Hejaz_railway"
+  },
+  "description": "The Ottoman Hejaz Railway, built from 1900 to 1908, ran some 1,300 km from Damascus to Medina, cutting the pilgrimage journey from weeks to a few days. It was paid for largely by donations from Muslims around the world; this photograph shows the opening at Medina on 1 September 1908. In the First World War it was repeatedly attacked during the Arab Revolt, and its southern part never reopened.",
+  "wikidata": "Q924225"
+}

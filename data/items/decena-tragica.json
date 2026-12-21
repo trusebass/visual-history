@@ -1,0 +1,35 @@
+{
+  "id": "decena-tragica",
+  "title": "The Decena Trágica in Mexico City",
+  "type": "photo",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1913,
+    "end": 1913,
+    "label": "February 1913",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Mexico City, Mexico",
+    "kind": "event",
+    "lat": 19.4326,
+    "lon": -99.1332
+  },
+  "image": {
+    "commons": "Decena trágica.JPG",
+    "credit": "Unknown photographer (file: Osuna)",
+    "date": "1913",
+    "license": "CC BY-SA 3.0",
+    "width": 6098,
+    "height": 4335
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Mexican_Revolution"
+  },
+  "description": "In February 1913 ten days of fighting, the 'Decena Trágica', shook the centre of Mexico City as army rebels fought the government of President Francisco Madero. The general sent to defeat them, Victoriano Huerta, changed sides; Madero was arrested and killed, and Huerta seized power. His dictatorship reignited the Mexican Revolution, which lasted until about 1920 and cost an estimated one million lives.",
+  "wikidata": "Q214426"
+}

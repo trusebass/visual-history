@@ -1,0 +1,35 @@
+{
+  "id": "chilean-coup-1973",
+  "title": "Bombing of La Moneda",
+  "type": "photo",
+  "themes": [
+    "politics",
+    "war"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1973,
+    "end": 1973,
+    "label": "11 September 1973",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Palacio de La Moneda, Santiago, Chile",
+    "kind": "event",
+    "lat": -33.4429,
+    "lon": -70.654
+  },
+  "image": {
+    "commons": "Golpe de Estado 1973.jpg",
+    "credit": "Biblioteca del Congreso Nacional de Chile",
+    "date": "1973",
+    "license": "CC BY 3.0 cl",
+    "width": 1024,
+    "height": 745
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/1973_Chilean_coup_d%27%C3%A9tat"
+  },
+  "description": "On 11 September 1973 the Chilean armed forces under General Augusto Pinochet overthrew the elected socialist government of Salvador Allende; air force jets bombed the presidential palace, La Moneda, where Allende died that day. The military dictatorship that followed lasted until 1990. Official commissions later documented more than 3,000 people killed or disappeared and tens of thousands imprisoned and tortured.",
+  "wikidata": "Q856670"
+}

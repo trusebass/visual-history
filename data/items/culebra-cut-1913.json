@@ -1,0 +1,35 @@
+{
+  "id": "culebra-cut-1913",
+  "title": "Steam Shovels Meet in the Culebra Cut",
+  "type": "photo",
+  "themes": [
+    "trade",
+    "science"
+  ],
+  "region": "mesoamerica",
+  "date": {
+    "start": 1913,
+    "end": 1913,
+    "label": "20 May 1913",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Culebra (Gaillard) Cut, Panama Canal, Panama",
+    "kind": "event",
+    "lat": 9.05,
+    "lon": -79.6667
+  },
+  "image": {
+    "commons": "FMIB 38668 Steam Shovels Meeting at Bottom of Culebra Cut; L K Rourke.jpg",
+    "credit": "Ernest Hallen",
+    "date": "1913",
+    "license": "Public domain",
+    "width": 1263,
+    "height": 853
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Panama_Canal"
+  },
+  "description": "Digging the Culebra Cut through the hills of the Continental Divide was the hardest part of building the Panama Canal, and landslides repeatedly filled it in again. On 20 May 1913 two steam shovels working from opposite ends met at the bottom of the cut, as in this photograph. The canal opened in 1914; tens of thousands of workers, many from the Caribbean, built it, and more than 5,000 died during the American construction years.",
+  "wikidata": "Q7350"
+}

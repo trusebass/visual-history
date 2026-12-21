@@ -1,0 +1,34 @@
+{
+  "id": "proclamation-of-indonesian-independence",
+  "title": "Proclamation of Indonesian Independence",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "southeast-asia",
+  "date": {
+    "start": 1945,
+    "end": 1945,
+    "label": "17 August 1945",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Jalan Pegangsaan Timur 56, Jakarta, Indonesia",
+    "kind": "event",
+    "lat": -6.2017,
+    "lon": 106.8436
+  },
+  "image": {
+    "commons": "Indonesia declaration of independence 17 August 1945.jpg",
+    "credit": "Frans Mendur",
+    "date": "1945",
+    "license": "Public domain",
+    "width": 2516,
+    "height": 1795
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Proclamation_of_Indonesian_Independence"
+  },
+  "description": "On 17 August 1945, two days after Japan's surrender, Sukarno read the proclamation of Indonesian independence outside his house in Jakarta, with Mohammad Hatta beside him. The Netherlands, the former colonial power, tried to restore its rule, and four years of war and negotiation followed. The Dutch recognised Indonesian sovereignty in December 1949.",
+  "wikidata": "Q1661772"
+}

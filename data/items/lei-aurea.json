@@ -1,0 +1,34 @@
+{
+  "id": "lei-aurea",
+  "title": "Lei Áurea: Brazil Abolishes Slavery",
+  "type": "artefact",
+  "themes": [
+    "politics"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1888,
+    "end": 1888,
+    "label": "13 May 1888",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Paço Imperial, Rio de Janeiro, Brazil",
+    "kind": "event",
+    "lat": -22.9035,
+    "lon": -43.1741
+  },
+  "image": {
+    "commons": "Lei Áurea (Golden Law).tif",
+    "credit": "Imperial Senate of Brazil",
+    "date": "1888",
+    "license": "Public domain",
+    "width": 8499,
+    "height": 11161
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Lei_%C3%81urea"
+  },
+  "description": "This short law, signed by Princess Isabel in Rio de Janeiro on 13 May 1888, abolished slavery in Brazil, without compensation to slave owners. Brazil was the last country in the Americas to end slavery; over three centuries it had received some 4 to 5 million enslaved Africans, more than any other country. About 700,000 people were still enslaved when the law passed, and it gave them no land or other support.",
+  "wikidata": "Q1519167"
+}

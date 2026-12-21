@@ -1,0 +1,35 @@
+{
+  "id": "anglo-zanzibar-war",
+  "title": "After the Anglo-Zanzibar War",
+  "type": "photo",
+  "themes": [
+    "war",
+    "politics"
+  ],
+  "region": "east-africa",
+  "date": {
+    "start": 1896,
+    "end": 1896,
+    "label": "27 August 1896",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Stone Town, Zanzibar, Tanzania",
+    "kind": "event",
+    "lat": -6.1606,
+    "lon": 39.1878
+  },
+  "image": {
+    "commons": "AngloZanzibarWar.jpg",
+    "credit": "Richard Mohun",
+    "date": "1896",
+    "license": "Public domain",
+    "width": 572,
+    "height": 401
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+  },
+  "description": "On 27 August 1896 British warships bombarded the palace in Zanzibar's Stone Town after Khalid bin Barghash declared himself sultan without British approval; this photograph shows the ruined buildings afterwards. The fighting lasted about 40 minutes, often called the shortest war in recorded history, yet some 500 of the sultan's defenders were killed or wounded. A sultan favoured by Britain was installed, and Zanzibar remained a British protectorate until 1963.",
+  "wikidata": "Q170850"
+}

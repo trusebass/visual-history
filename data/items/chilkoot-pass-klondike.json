@@ -1,0 +1,35 @@
+{
+  "id": "chilkoot-pass-klondike",
+  "title": "Climbing the Chilkoot Pass",
+  "type": "photo",
+  "themes": [
+    "trade",
+    "exploration"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1898,
+    "end": 1898,
+    "label": "1898",
+    "precision": "year"
+  },
+  "place": {
+    "name": "Chilkoot Pass, Alaska–British Columbia border",
+    "kind": "event",
+    "lat": 59.6956,
+    "lon": -135.2289
+  },
+  "image": {
+    "commons": "ChilkootPass steps.jpg",
+    "credit": "George G. Cantwell",
+    "date": "1898",
+    "license": "Public domain",
+    "width": 621,
+    "height": 577
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Klondike_Gold_Rush"
+  },
+  "description": "After gold was found in the Klondike region of Canada's Yukon in 1896, some 100,000 people set out for the goldfields, and only about a third arrived. Canadian police required each prospector to bring about a year's supplies, so many climbed the steep 'Golden Stairs' of the Chilkoot Pass dozens of times, as in this photograph of 1898. The rush ended within a few years, but it opened the Yukon and Alaska to settlement and mining, on lands of the Tlingit and other First Nations.",
+  "wikidata": "Q631489"
+}

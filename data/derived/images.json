@@ -35,6 +35,12 @@
     "color": "8b887c",
     "src_bytes": 631552
   },
+  "anglo-zanzibar-war": {
+    "commons": "AngloZanzibarWar.jpg",
+    "ar": 1.4264,
+    "color": "9f9f9f",
+    "src_bytes": 84063
+  },
   "anko-kiowa-calendar": {
     "commons": "Anko Kiowa Calendar.jpg",
     "ar": 1.3453,
@@ -46,6 +52,12 @@
     "ar": 1.3333,
     "color": "9a928d",
     "src_bytes": 1587716
+  },
+  "arab-revolt": {
+    "commons": "030Arab.jpg",
+    "ar": 1.433,
+    "color": "a2a2a2",
+    "src_bytes": 571197
   },
   "arrest-of-pangeran-diponegoro": {
     "commons": "Raden Saleh - Diponegoro arrest.jpg",
@@ -112,6 +124,12 @@
     "ar": 0.934,
     "color": "654a34",
     "src_bytes": 890982
+  },
+  "battle-of-chosin-reservoir": {
+    "commons": "Chosin.jpg",
+    "ar": 1.2459,
+    "color": "a4a4a4",
+    "src_bytes": 662728
   },
   "battle-of-grunwald": {
     "commons": "Jan Matejko, Bitwa pod Grunwaldem.jpg",
@@ -257,6 +275,18 @@
     "color": "2c2c2c",
     "src_bytes": 586662
   },
+  "chilean-coup-1973": {
+    "commons": "Golpe de Estado 1973.jpg",
+    "ar": 1.3745,
+    "color": "a1a1a1",
+    "src_bytes": 179129
+  },
+  "chilkoot-pass-klondike": {
+    "commons": "ChilkootPass steps.jpg",
+    "ar": 1.0763,
+    "color": "c8c8c8",
+    "src_bytes": 108436
+  },
   "choju-giga": {
     "commons": "Chouju sumo2.jpg",
     "ar": 1.5134,
@@ -347,6 +377,12 @@
     "color": "956a5f",
     "src_bytes": 1295940
   },
+  "culebra-cut-1913": {
+    "commons": "FMIB 38668 Steam Shovels Meeting at Bottom of Culebra Cut; L K Rourke.jpg",
+    "ar": 1.4807,
+    "color": "aaa394",
+    "src_bytes": 321566
+  },
   "curiositys-first-selfie-on-mars": {
     "commons": "Curiosity rover first selfie at Rocknest Sol 85 (53095922486).jpg",
     "ar": 0.75,
@@ -395,6 +431,12 @@
     "color": "3d2e1f",
     "src_bytes": 1173227
   },
+  "decena-tragica": {
+    "commons": "Decena trágica.JPG",
+    "ar": 1.4067,
+    "color": "666666",
+    "src_bytes": 565144
+  },
   "declaration-of-independence": {
     "commons": "Declaration of Independence (1819), by John Trumbull.jpg",
     "ar": 1.5228,
@@ -406,6 +448,12 @@
     "ar": 1.8087,
     "color": "644529",
     "src_bytes": 588993
+  },
+  "delhi-durbar-1911": {
+    "commons": "Delhi Durbar, 1911.jpg",
+    "ar": 1.7965,
+    "color": "9a8a6e",
+    "src_bytes": 194753
   },
   "diamond-sutra": {
     "commons": "Jingangjing.jpg",
@@ -647,6 +695,12 @@
     "color": "797f6b",
     "src_bytes": 787486
   },
+  "halifax-explosion": {
+    "commons": "Halifax Explosion blast cloud restored.jpg",
+    "ar": 0.6299,
+    "color": "b3b3b3",
+    "src_bytes": 426682
+  },
   "hamzanama": {
     "commons": "The Spy Zanbur Bringing Mahiyya to the City of Tawariq, Folio from a Hamzanama ca. 1570 (74x57.2 cm) Metmuseum N-Y.jpg",
     "ar": 0.8094,
@@ -664,6 +718,12 @@
     "ar": 1.2179,
     "color": "dcc074",
     "src_bytes": 213079
+  },
+  "hejaz-railway-opening": {
+    "commons": "Hicaz Demiryolu'nun açılışı, 1908.jpg",
+    "ar": 1.5462,
+    "color": "8f8c85",
+    "src_bytes": 64029
   },
   "hindenburg-disaster": {
     "commons": "Hindenburg disaster.jpg",
@@ -839,6 +899,12 @@
     "color": "b7b4b4",
     "src_bytes": 861789
   },
+  "lei-aurea": {
+    "commons": "Lei Áurea (Golden Law).tif",
+    "ar": 0.7615,
+    "color": "ded9d0",
+    "src_bytes": 674618
+  },
   "leif-erikson-discovers-america": {
     "commons": "Leif Erikson Discovers America Hans Dahl.jpg",
     "ar": 1.5238,
@@ -940,6 +1006,12 @@
     "ar": 1.7356,
     "color": "6a6358",
     "src_bytes": 1487037
+  },
+  "mothers-of-the-plaza-de-mayo": {
+    "commons": "2ª Marcha de la Resistencia 9 y 10 diciembre 1982.jpg",
+    "ar": 1.5583,
+    "color": "8c8c8c",
+    "src_bytes": 66860
   },
   "muisca-raft": {
     "commons": "Balsa Muisca BOG 03 2018 8506.jpg",
@@ -1055,6 +1127,12 @@
     "color": "875320",
     "src_bytes": 1559669
   },
+  "partition-refugee-train": {
+    "commons": "A refugee special train at Ambala Station during partition of India.jpg",
+    "ar": 1.5156,
+    "color": "acacac",
+    "src_bytes": 408582
+  },
   "pashupati-seal": {
     "commons": "Shiva Pashupati.jpg",
     "ar": 0.9935,
@@ -1096,6 +1174,12 @@
     "ar": 1.0,
     "color": "5f5951",
     "src_bytes": 2628931
+  },
+  "proclamation-of-indonesian-independence": {
+    "commons": "Indonesia declaration of independence 17 August 1945.jpg",
+    "ar": 1.4017,
+    "color": "6c6c6c",
+    "src_bytes": 618293
   },
   "proclamation-of-the-german-empire": {
     "commons": "A v Werner - Kaiserproklamation am 18 Januar 1871 (3. Fassung 1885).jpg",
@@ -1187,6 +1271,12 @@
     "color": "571d07",
     "src_bytes": 296293
   },
+  "salt-march": {
+    "commons": "Marche sel.jpg",
+    "ar": 1.4889,
+    "color": "7d7d7d",
+    "src_bytes": 517832
+  },
   "san-francisco-earthquake-and-fire": {
     "commons": "San Francisco Fire Sacramento Street 1906-04-18.jpg",
     "ar": 1.681,
@@ -1222,6 +1312,12 @@
     "ar": 1.0,
     "color": "a88d77",
     "src_bytes": 91585
+  },
+  "shrinking-aral-sea": {
+    "commons": "Aral Sea 1964 vs. August 25, 2026.png",
+    "ar": 2.0504,
+    "color": "938d80",
+    "src_bytes": 2441023
   },
   "siege-of-busanjin": {
     "commons": "Siege-of-Busanjin-1592.jpg",
@@ -1444,6 +1540,12 @@
     "ar": 1.3052,
     "color": "bdb3aa",
     "src_bytes": 2829231
+  },
+  "valparaiso-earthquake-1906": {
+    "commons": "Terremoto Valparaíso 1906.jpg",
+    "ar": 1.3685,
+    "color": "9e978d",
+    "src_bytes": 153066
   },
   "vera-c-rubin-observatory-first-look": {
     "commons": "Trifid and Lagoon nebulae.jpg",

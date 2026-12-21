@@ -1,0 +1,35 @@
+{
+  "id": "halifax-explosion",
+  "title": "The Halifax Explosion",
+  "type": "photo",
+  "themes": [
+    "disaster",
+    "war"
+  ],
+  "region": "north-america",
+  "date": {
+    "start": 1917,
+    "end": 1917,
+    "label": "6 December 1917",
+    "precision": "day"
+  },
+  "place": {
+    "name": "The Narrows, Halifax Harbour, Nova Scotia, Canada",
+    "kind": "event",
+    "lat": 44.669,
+    "lon": -63.61
+  },
+  "image": {
+    "commons": "Halifax Explosion blast cloud restored.jpg",
+    "credit": "Unknown photographer",
+    "date": "1917",
+    "license": "Public domain",
+    "width": 1200,
+    "height": 1905
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Halifax_Explosion"
+  },
+  "description": "On 6 December 1917 the French cargo ship Mont-Blanc, loaded with explosives for the war in Europe, collided with another ship in the harbour of Halifax, Canada, caught fire and blew up. The blast, said to have been photographed here some 15 seconds later from about two kilometres away, flattened much of the city's north end, killed about 2,000 people and injured some 9,000. It was the largest man-made explosion before the first nuclear weapons.",
+  "wikidata": "Q502073"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "delhi-durbar-1911",
+  "title": "The Delhi Durbar of 1911",
+  "type": "photo",
+  "themes": [
+    "politics"
+  ],
+  "region": "south-asia",
+  "date": {
+    "start": 1911,
+    "end": 1911,
+    "label": "12 December 1911",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Coronation Park, Delhi, India",
+    "kind": "event",
+    "lat": 28.7307,
+    "lon": 77.194
+  },
+  "image": {
+    "commons": "Delhi Durbar, 1911.jpg",
+    "credit": "Unknown photographer",
+    "date": "1911",
+    "license": "Public domain",
+    "width": 1139,
+    "height": 634
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/Delhi_Durbar"
+  },
+  "description": "On 12 December 1911 King George V and Queen Mary were proclaimed Emperor and Empress of India before a vast gathering of princes, soldiers and spectators at a camp north of Delhi, the only time a reigning British monarch attended such a durbar. At the ceremony the king announced that the capital of British India would move from Calcutta to Delhi, where New Delhi was built over the following two decades. Thirty-six years later, India became independent.",
+  "wikidata": "Q761614"
+}

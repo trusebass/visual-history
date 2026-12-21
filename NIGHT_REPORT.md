@@ -221,16 +221,29 @@ Each is a choice I made so I could keep going. All are easy to change.
     Tutankhamun mask is the object, not the mummy.
 
 
-## 5. What's next (updated 21 Dec, afternoon)
-Done since the night: the Cloudflare preview works and you tested the map on your phone (smooth); the map
-shows hills, rivers, towns and roads as you zoom in; batch-01 (approved) is in `data/items/`;
-batch-02 (48 items from Asia) is proposed in `review/batch-02.md`.
-1. **You:** review `review/batch-02.md`; strike or swap items.
-2. **You:** skim decisions 2–13 above.
+## 5. What's next (updated 21 Dec, evening)
+Done since the afternoon: batch-02 approved and merged; the header reads "Human history in N depictions"
+(N counted by the build) with your new intro; the link preview describes artworks, photographs and artefacts;
+the timeline fixes (gap labels on the axis, no overlapping overview labels, switching type keeps your
+place, no empty scrolling at the end, the background year only shows short dates).
+You asked for the remaining batches without review, so they went straight into `data/items/`:
+
+| Batch | Items | Record | Total after | Europe share |
+|---|---|---|---|---|
+| 03 Oceania, Australia, Central Africa | 26 | `review/batch-03.md` | 222 | 21% |
+| 04 Art beyond Europe | 25 | `review/batch-04.md` | 247 | 19% |
+| 05 Photographs beyond Europe and the US | 17 | `review/batch-05.md` | 264 | 17% |
+
+Each record lists what was left out and why, plus the balance before and after.
+1. **You:** skim the three records when you have time; strike an item by deleting its JSON file and rebuilding.
+   The judgement calls are at the top of each record (e.g. Gandhi and Sukarno appear in two event photos of batch 05).
+2. **You:** skim decisions 2–13 above. Delete the leftover Route `history.truijens.ch/` in Cloudflare.
 3. Merge `v2-foundation` into `main` only when you say so. Push the tag `v1-100-depictions` and set up
    `100.history.truijens.ch` (decision 3).
-4. Next batches: Oceania & Australia, art beyond Europe, photographs beyond Europe and the US.
-5. Around 300 items: propose a new header text (your call) and update the link-preview description.
+4. Still thin: Central Africa (3 items), East Africa (6), Southern Africa (6), Australia (7); photographs
+   from Africa (2) and from before 1945 outside Europe/North America. The Iranian Revolution, Ghana 1957,
+   Brasília and the 1923 Kantō earthquake failed under Wikimedia rate limits and are worth another try.
+5. Optional: the link-preview image is still v1's Leif Erikson picture; the Akbarnama and Hejaz Railway images are 500 px copies
+   (Commons refused the larger one) and could be re-fetched later.
 6. Later / optional: a "play" button that slides the map time window through history; per-item
    link previews; hosting the map tiles ourselves (PMTiles on R2) to have no third party at runtime.
-

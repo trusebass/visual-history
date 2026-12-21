@@ -1,0 +1,34 @@
+{
+  "id": "valparaiso-earthquake-1906",
+  "title": "Valparaíso after the 1906 Earthquake",
+  "type": "photo",
+  "themes": [
+    "disaster"
+  ],
+  "region": "south-america",
+  "date": {
+    "start": 1906,
+    "end": 1906,
+    "label": "16 August 1906",
+    "precision": "day"
+  },
+  "place": {
+    "name": "Valparaíso, Chile",
+    "kind": "event",
+    "lat": -33.0472,
+    "lon": -71.6127
+  },
+  "image": {
+    "commons": "Terremoto Valparaíso 1906.jpg",
+    "credit": "Unknown photographer",
+    "date": "1906",
+    "license": "Public domain",
+    "width": 635,
+    "height": 464
+  },
+  "links": {
+    "event": "https://en.wikipedia.org/wiki/1906_Valpara%C3%ADso_earthquake"
+  },
+  "description": "On the evening of 16 August 1906 a powerful earthquake struck central Chile, and fires that followed destroyed much of the port city of Valparaíso. Around 3,000 people died. Coming just four months after the San Francisco earthquake, it led Chile to set up one of the first national seismological services, in 1908.",
+  "wikidata": "Q4558563"
+}
